@@ -43,6 +43,82 @@ jobs:
           done < <(find assets/js -type f -name '*.js' -print0)
           echo "JavaScript syntax checks passed."
 
+      - name: Check local HTML links, assets, and duplicate IDs
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from urllib.parse import unquote, urlsplit
+          import sys
+
+          root = Path(".").resolve()
+          pages = sorted(root.glob("*.html"))
+
+          class PageParser(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.ids = set()
+                  self.duplicates = set()
+                  self.references = []
+
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  element_id = attrs.get("id")
+                  if element_id:
+                      if element_id in self.ids:
+                          self.duplicates.add(element_id)
+                      self.ids.add(element_id)
+                  for attribute in ("href", "src", "poster"):
+                      value = attrs.get(attribute)
+                      if value:
+                          self.references.append(value)
+
+          parsed = {}
+          errors = []
+          for page in pages:
+              parser = PageParser()
+              parser.feed(page.read_text(encoding="utf-8"))
+              parsed[page] = parser
+              for duplicate in sorted(parser.duplicates):
+                  errors.append(f"{page.relative_to(root)}: duplicate id '{duplicate}'")
+
+          ignored_schemes = {"http", "https", "mailto", "tel", "javascript", "data"}
+          for page, parser in parsed.items():
+              for reference in parser.references:
+                  parts = urlsplit(reference.strip())
+                  if parts.scheme.lower() in ignored_schemes or parts.netloc:
+                      continue
+                  raw_path = unquote(parts.path)
+                  if not raw_path:
+                      target = page
+                  elif raw_path.startswith("/"):
+                      target = root / raw_path.lstrip("/")
+                  else:
+                      target = page.parent / raw_path
+                  target = target.resolve()
+                  if not target.exists() or not target.is_file():
+                      errors.append(f"{page.relative_to(root)}: missing local target '{reference}'")
+                      continue
+                  if parts.fragment and target.suffix.lower() == ".html":
+                      target_page = parsed.get(target)
+                      if target_page is None:
+                          target_parser = PageParser()
+                          target_parser.feed(target.read_text(encoding="utf-8"))
+                          target_page = target_parser
+                      fragment = unquote(parts.fragment)
+                      if fragment not in target_page.ids:
+                          errors.append(f"{page.relative_to(root)}: missing anchor '{reference}'")
+
+          if errors:
+              print("HTML integrity checks failed:")
+              for error in errors:
+                  print(f" - {error}")
+              sys.exit(1)
+
+          print(f"HTML integrity checks passed for {len(pages)} pages.")
+          PY
+
       - name: Check public site configuration
         shell: bash
         run: |
@@ -73,7 +149,7 @@ jobs:
           {
             echo "## AIRA website source checks passed"
             echo "- Required root website files: present"
-            echo "- JavaScript syntax: passed"
+            echo "- JavaScript syntax: passed"\n            echo "- Local HTML links, assets, and duplicate IDs: passed"
             echo "- Public contact and site configuration: passed"
             echo "- Public URL placeholders: none found"
           } >> "$GITHUB_STEP_SUMMARY"
