@@ -74,7 +74,7 @@
       chipTasks: "Tasks",
       scroll: "Scroll to explore",
       ticker: {
-        chat: "Voice Interaction",
+        chat: "Voice-led Dashboard",
         voice: "Voice Assistant",
         memory: "AI Memory",
         tasks: "Smart Tasks",
@@ -109,7 +109,7 @@
       desc: "Talk directly to AIRA using your voice. Ask a question or request a supported action without typing messages into a chat.",
       b1: "Hands-free questions and follow-ups",
       b2: "A faster way to capture a thought",
-      b3: "Switch between speaking and typing"
+      b3: "Stay hands-free while speaking with AIRA"
     },
 
     f3: {
@@ -334,15 +334,15 @@
     app: {
       eyebrow: "Inside AIRA",
       title: "A calm interface for a capable assistant.",
-      lead: "Explore AIRA’s core experiences. Official app screenshots will be shown here when supplied.",
-      previewNote: "Illustrative preview — not an actual app screenshot.",
+      lead: "Explore AIRA’s voice-first experience, personal memory, smart tasks, and helpful tools.",
+      previewNote: "Illustrative interface preview — actual app screenshots will be added separately.",
       previewOf: "Preview {n} of {total}",
       tabsLabel: "Choose an interface preview",
       tabs: {
         chat: {
           tab: "Chat",
-          title: "Chat that keeps up",
-          desc: "Ask naturally, build on previous messages, and move from a question to a useful answer without losing the thread."
+          title: "Your AIRA home dashboard",
+          desc: "A quick view of AIRA’s voice assistant, shortcuts, and supported features — designed to help you get started by speaking."
         },
         voice: {
           tab: "Voice",
@@ -385,7 +385,7 @@
       suggestion3: "Set a reminder",
       chatUser: "Remind me to call home at 8 PM.",
       chatAi: "Done — I’ve set a reminder for 8:00 PM.",
-      input: "Message AIRA…",
+      input: "Tap to speak to AIRA",
       listening: "Listening…",
       voiceLine: "“What’s on my list for tomorrow?”",
       voiceHint: "Tap the orb to speak",
