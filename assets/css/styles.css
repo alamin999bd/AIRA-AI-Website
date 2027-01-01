@@ -3945,7 +3945,7 @@ body { position: relative; isolation: isolate; }
 .aira-meteor-field {
   position: fixed;
   inset: 0;
-  z-index: 0;
+  z-index: -1;
   overflow: hidden;
   pointer-events: none;
   contain: strict;
@@ -3989,12 +3989,13 @@ body { position: relative; isolation: isolate; }
 .aira-meteor:nth-child(5) { --meteor-x: 78%; --meteor-length: 115px; --meteor-speed: 10s; --meteor-delay: -6s; --meteor-opacity: .52; }
 .aira-meteor:nth-child(6) { --meteor-x: 92%; --meteor-length: 72px; --meteor-speed: 14s; --meteor-delay: -12s; --meteor-opacity: .38; }
 .aira-meteor:nth-child(7) { --meteor-x: 34%; --meteor-length: 65px; --meteor-speed: 17s; --meteor-delay: -15s; --meteor-opacity: .32; }
-.aira-meteor:nth-child(8) { --meteor-x: 70%; --meteor-length: 82px; --meteor-speed: 16s; --meteor-delay: -3s; --meteor-opacity: .34; }
-body > :not(.aira-meteor-field) { position: relative; z-index: 1; }
-@media (max-width: 768px) {
+.aira-meteor:nth-child(8) { --meteor-x: 70%; --meteor-length: 82px; --meteor-speed: 16s; --meteor-delay: -3s; --meteor-opacity: .34; }@media (max-width: 768px) {
   .aira-meteor:nth-child(n+5) { display: none; }
   .aira-meteor { box-shadow: 0 0 5px rgba(63,224,255,.55); }
 }
 @media (prefers-reduced-motion: reduce) {
   .aira-meteor-field { display: none; }
 }
+
+/* Keep meteor layer behind every interactive/content layer. */
+.aira-meteor-field { z-index: -1; }
