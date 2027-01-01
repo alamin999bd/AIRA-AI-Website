@@ -2,11 +2,11 @@ name = "aira-secure-delivery"
 main = "worker.js"
 compatibility_date = "2026-12-01"
 
+[vars]
+GITHUB_OWNER = "alamin999bd"
+GITHUB_REPO = "AIRA-Private-Releases"
+
 [[d1_databases]]
 binding = "DB"
 database_name = "aira-orders"
 database_id = "REPLACE_WITH_CLOUDFLARE_D1_DATABASE_ID"
-
-[[r2_buckets]]
-binding = "RELEASES"
-bucket_name = "aira-private-releases"
