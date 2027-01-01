@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
     paths:
+      - "README.md"
+      - "docs/**"
       - "index.html"
       - "privacy.html"
       - "terms.html"
@@ -256,6 +258,23 @@ jobs:
             exit 1
           fi
           echo "Public site configuration, SEO URLs, and contact copy checks passed."
+
+      - name: Check buyer contact, payment review, and download policy
+        shell: bash
+        run: |
+          set -euo pipefail
+          flow="docs/BUY-AND-DOWNLOAD-FLOW.md"
+          test -s "$flow"
+          grep -Fq 'WhatsApp, Telegram or email' "$flow"
+          grep -Fq 'bKash, Nagad' "$flow"
+          grep -Fq 'transaction ID and payment screenshot privately' "$flow"
+          grep -Fq 'cannot securely receive private order submissions' "$flow"
+          grep -Fq 'No secure payment-verification/download backend is currently connected' "$flow"
+          if grep -Eiq 'Intended manual payment channel: Nagad|only after the owner supplies and approves that number for public display' "$flow"; then
+            echo "Outdated Nagad-only payment instructions found."
+            exit 1
+          fi
+          echo "Buyer contact and manual payment-review policy checks passed."
 
       - name: Summarize validation
         run: |
