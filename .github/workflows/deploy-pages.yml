@@ -1,0 +1,59 @@
+name: Deploy AIRA AI Website
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "AIRA-AI-Website.zip"
+      - ".github/workflows/deploy-pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Extract website package
+        shell: bash
+        run: |
+          test -f AIRA-AI-Website.zip
+          unzip -t AIRA-AI-Website.zip
+          mkdir -p website-source
+          unzip -q AIRA-AI-Website.zip -d website-source
+          test -f website-source/aira-ai/index.html
+          test -f website-source/aira-ai/privacy.html
+          test -f website-source/aira-ai/terms.html
+          test -f website-source/aira-ai/404.html
+          test -f website-source/aira-ai/assets/css/styles.css
+          test -f website-source/aira-ai/assets/js/app.js
+          for file in website-source/aira-ai/assets/js/*.js; do node --check "$file"; done
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload website artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: website-source/aira-ai
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
