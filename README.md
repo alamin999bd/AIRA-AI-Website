@@ -66,7 +66,7 @@ Open **`assets/js/config.js`** and replace every placeholder. A value still wrap
 **Also update by hand (static crawler files):**
 
 - `robots.txt` and `sitemap.xml` already use the deployed GitHub Pages URL. Update them only if the production domain changes.
-- `privacy.html` → replace `[APP_PRIVACY_DETAILS]` inside section 5 once verified app data practices exist
+- `privacy.html` section 5 now clearly states that Android-app privacy details are pending verification; replace that notice only after the app's actual permissions and data practices have been checked
 
 Placeholder tokens also appear in the HTML as initial fallback text for config-bound cells (e.g. `[APP_VERSION]`) and as page titles/meta tags; those are overwritten automatically at runtime from `config.js`, so `config.js` stays the only file you need to edit for contact, social, app, developer and legal-date values.
 
@@ -75,7 +75,7 @@ Placeholder tokens also appear in the HTML as initial fallback text for config-b
 - App panel: `app.apkUrl`, `app.version`, `app.minAndroid`, `app.apkSize`, `app.releaseDate`, 2 × `app.releaseNotes`
 - Developer card: `developer.name`, `developer.role`, `developer.bio`
 - Contact cards: `contact.whatsapp`, `contact.telegram`, `contact.email`
-- Legal pages: `legal.effectiveDate`, plus `[APP_PRIVACY_DETAILS]` inside the Privacy Policy (must be written with verified app data practices before release)
+- Legal pages: `legal.effectiveDate` is configured. The Android-app privacy notice remains pending until actual app permissions and data practices are verified.
 - SEO files: production URLs are configured in `robots.txt` and `sitemap.xml`.
 - `social.*` handles: optional social profile URLs remain unconfigured; the site identifies these as pending rather than linking to guessed profiles.
 
@@ -130,14 +130,14 @@ The original decorative `<canvas>` elements (`#hero-stars`, `#hero-neural`, `#br
 All pages reference styles and scripts with a version query, currently:
 
 ```
-assets/css/styles.css?v=20270102
-assets/js/config.js?v=20270102
-assets/js/i18n.js?v=20270102
-assets/js/neural.js?v=20270102
-assets/js/app.js?v=20270102
+assets/css/styles.css?v=20270103
+assets/js/config.js?v=20270103
+assets/js/i18n.js?v=20270103
+assets/js/neural.js?v=20270103
+assets/js/app.js?v=20270103
 ```
 
-Whenever you change CSS or JS, bump `20270102` to a new value in **all four HTML files** (`index.html`, `privacy.html`, `terms.html`, `404.html`) so returning visitors get the update immediately. `config.js` holds your personal data — editing its values does not require a version bump, but if you edit it through a CDN with long caching, bump it too.
+Whenever you change CSS or JS, bump `20270103` to a new value in **all four HTML files** (`index.html`, `privacy.html`, `terms.html`, `404.html`) so returning visitors get the update immediately. `config.js` holds your personal data — editing its values does not require a version bump, but if you edit it through a CDN with long caching, bump it too.
 
 ---
 
@@ -160,9 +160,9 @@ Any static host works — no server-side code:
 - [ ] WhatsApp number checked in `wa.me` format; Telegram username checked at `t.me/<username>`; email checked with a test mail
 - [ ] Social URLs open the correct official profiles
 - [ ] Real app screenshots replace illustrative mockups, or the "illustrative preview" label stays
-- [ ] Privacy Policy `[APP_PRIVACY_DETAILS]` filled with verified app data practices before distributing the app
+- [ ] Privacy Policy Android-app section updated with verified permissions and actual data practices before distributing the app
 - [ ] `legal.effectiveDate` is set
-- [ ] `robots.txt` + `sitemap.xml` updated; re-submit sitemap in Google Search Console
+- [x] `robots.txt` + `sitemap.xml` use the deployed GitHub Pages URL; re-submit sitemap in Google Search Console when ready
 - [ ] Test on a real phone (Chrome + the in-app WebView), tablet and desktop; check both languages
 - [ ] Run Lighthouse (or PageSpeed Insights) on the production URL
 - [ ] Zip download of the final site re-uploaded/re-deployed after changes
