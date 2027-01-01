@@ -20,14 +20,15 @@ No PIN, OTP, bank login, card data, or payment screenshot is collected by this b
 - A phone-friendly owner dashboard source is included at `/admin/`. It asks for the Worker URL and admin token at runtime; the token is held only in page memory and is not written to browser storage. It is still only a UI until the Worker is deployed. Do not expose the admin token in website JavaScript or GitHub.
 
 ## Cloudflare setup (requires the owner's account)
-1. Create a Cloudflare account and a Worker named `aira-secure-delivery`.
-2. Create a D1 database named `aira-orders`; run `schema.sql` in its console.
+1. Create/sign in to a Cloudflare account.
+2. Create a D1 database named `aira-orders` and note its database ID.
 3. Create a **private** R2 bucket named `aira-private-releases`.
-4. Upload the final signed APK to R2 with the exact object key `releases/aira-latest.apk`.
-5. Copy `wrangler.toml.example` to `wrangler.toml`, replace the D1 database ID, and configure the D1 and R2 bindings in the Worker.
-6. Add a Worker secret named `ADMIN_TOKEN` with a randomly generated value of at least 32 characters. Never commit it.
-7. Deploy the Worker and test `GET /health`. Keep the Worker URL private until all tests pass.
-8. Add rate limiting/WAF rules in Cloudflare before public use.
+4. Do not upload an APK until the final signed release has been approved; later upload it with object key `releases/aira-latest.apk`.
+5. In GitHub repository Settings → Secrets and variables → Actions, add these repository secrets: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `CLOUDFLARE_D1_DATABASE_ID`, and `AIRA_ADMIN_TOKEN`. Never send these values in chat or commit them to the repository.
+6. Create a Cloudflare API token with the minimum required account permissions for Workers Scripts edit, D1 edit, and R2 access needed for the binding/deployment. Keep the token private.
+7. Generate a strong random `AIRA_ADMIN_TOKEN` of at least 32 characters. The dashboard uses it to authenticate admin requests.
+8. Open GitHub Actions → `Deploy AIRA Secure Delivery Worker` → Run workflow. The workflow applies `schema.sql` to D1 and deploys the Worker using the example config.
+9. After deployment, test `GET /health`, then connect the owner dashboard using the Worker URL and admin token. Add rate limiting/WAF rules before public use.
 
 ## Owner dashboard
 
