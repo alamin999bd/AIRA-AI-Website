@@ -106,39 +106,39 @@
     },
 
     f2: {
-      name: "Voice Assistant",
-      desc: "Talk directly to AIRA using your voice. Ask a question or request a supported action without typing messages into a chat.",
-      b1: "Hands-free questions and follow-ups",
-      b2: "A faster way to capture a thought",
-      b3: "Keep interacting hands-free"
+      name: "Offline Wake Word",
+      desc: "Enable local Vosk wake-word detection to activate AIRA hands-free. Wake phrases are processed on the device; after activation, a live voice session connects to Gemini Live.",
+      b1: "On-device wake-word detection",
+      b2: "Hands-free activation when enabled",
+      b3: "Turn wake-word mode on or off in settings"
     },
 
     f3: {
       name: "AI Memory",
-      desc: "Keep useful context available across voice sessions. AIRA can hold onto details you choose to share, so you spend less time repeating yourself and more time moving forward.",
-      b1: "Less repetition across sessions",
-      b2: "Personal context that stays useful",
-      b3: "Built to support continuity"
+      desc: "Persistent personal memory across sessions is in development. The current app stores preferences and your API key locally, but does not yet provide a verified long-term personal memory system.",
+      b1: "Persistent memory is being developed",
+      b2: "No claim of cross-session recall yet",
+      b3: "Future user-controlled context"
     },
 
     f4: {
-      name: "Smart Tasks",
-      desc: "Turn intentions into action. AIRA helps you organize reminders, break down to-dos, and keep track of the small things that matter during a busy day.",
-      b1: "Reminders and to-dos in one place",
-      b2: "Break bigger goals into next steps",
-      b3: "Spend less energy keeping track"
+      name: "Alarms & Timers",
+      desc: "Ask AIRA to prepare an alarm or countdown timer through Android’s Clock app. Open Clock to confirm it was actually saved or started; AIRA does not claim completion without verification.",
+      b1: "Set alarms with a spoken request",
+      b2: "Start countdown timers",
+      b3: "Verify each request in Android Clock"
     },
 
     f5: {
-      name: "AI Tools",
-      desc: "Go beyond a spoken reply. AIRA brings supported tools into your voice-led workflow — from searching and summarizing to translating — so one spoken request can lead to a useful result.",
-      b1: "Purpose-built helpers on demand",
-      b2: "Fewer app switches mid-task",
-      b3: "From question to finished output"
+      name: "System Controls",
+      desc: "Use supported voice commands to adjust media volume, control playback, toggle the flashlight, open supported apps or URLs, and request phone calls with confirmation where needed.",
+      b1: "Volume, media and flashlight controls",
+      b2: "Open supported apps and web links",
+      b3: "Confirm calls and risky actions"
     },
 
     f6: {
-      name: "Neural Agent System",
+      name: "Neural Agent Architecture",
       desc: "AIRA’s agent layer is being built to coordinate specialized capabilities — voice, memory, tasks, tools, apps, and messaging — around a single goal. It is shown here as a transparent architecture preview, not a finished release.",
       b1: "Shared context across capabilities",
       b2: "Coordinated, goal-focused workflows",
@@ -156,18 +156,18 @@
 
     f8: {
       name: "WhatsApp Assistance",
-      desc: "Ask AIRA to prepare a message, then let it open WhatsApp so you can review the text and choose to send it yourself. AIRA helps with the drafting — you stay in control of the send button.",
-      b1: "Clear, ready-to-review message drafts",
-      b2: "A smooth handoff into WhatsApp",
-      b3: "You review and send manually"
+      desc: "With Android Accessibility enabled, AIRA can use supported screen-control steps to prepare a WhatsApp message for your review. Check the recipient and text, then tap Send yourself; availability depends on WhatsApp’s screen layout and permissions.",
+      b1: "Prepare a draft by voice",
+      b2: "Review the recipient and message",
+      b3: "You send it manually"
     },
 
     f9: {
-      name: "Screen Vision",
-      desc: "Planned as a permission-based way for AIRA to understand what is on your screen and help with the context in front of you. Screen Vision is not available yet; it will only be introduced with explicit permission once the capability is ready.",
-      b1: "Understand on-screen context (planned)",
-      b2: "Permission-based by design (planned)",
-      b3: "No access today — not enabled"
+      name: "Screen Control",
+      desc: "With Accessibility explicitly enabled, AIRA can inspect visible screen labels and perform supported taps, text entry, scrolling and navigation. Identified sensitive fields are masked and known financial or credential apps are blocked. This is screen-element control, not image-based visual understanding.",
+      b1: "Requires Accessibility permission you enable",
+      b2: "Inspect and interact with supported screens",
+      b3: "Sensitive apps and inputs are protected"
     },
 
     f10: {
@@ -187,28 +187,28 @@
       },
       voice: {
         state: "Listening…",
-        line: "“Remind me to call home at 8 PM.”"
+        line: "“Set an alarm for 8 PM.”"
       },
       memory: {
         m1: "Prefers short, clear answers",
         m2: "Working on an Android app",
         m3: "Evening reminders work best",
-        tag: "Context ready"
+        tag: "In Development"
       },
       tasks: {
-        t1: "Review project notes",
-        t2: "Reminder · 8:00 PM",
-        t3: "Plan tomorrow’s top three",
-        done: "Done",
-        next: "Next"
+        t1: "Alarm request · 7:30 AM",
+        t2: "Timer request · 15 minutes",
+        t3: "Verify in Clock",
+        done: "Sent to Clock",
+        next: "Check"
       },
       tools: {
-        search: "Search",
-        write: "Write",
-        translate: "Translate",
-        summarize: "Summarize",
-        calculate: "Calculate",
-        more: "More"
+        volume: "Volume",
+        media: "Media",
+        flashlight: "Flashlight",
+        call: "Call",
+        alarms: "Alarms",
+        openUrl: "Open URL"
       },
       apps: {
         phone: "Phone",
@@ -227,8 +227,8 @@
         open: "Open WhatsApp ↗"
       },
       vision: {
-        lock: "Not active yet",
-        note: "Coming Soon"
+        lock: "Accessibility required",
+        note: "Permission-based"
       },
       future: {
         c1: "Multimodal understanding",
@@ -272,19 +272,19 @@
       memory: {
         name: "Memory Agent",
         role: "AI Memory",
-        desc: "Keeps useful details available across voice sessions to reduce repetition and support continuity.",
-        status: "available"
+        desc: "Persistent cross-session personal memory is in development; the current app stores preferences but not a verified memory profile.",
+        status: "dev"
       },
       tasks: {
-        name: "Task Agent",
-        role: "Smart Tasks",
-        desc: "Helps shape reminders, to-dos, and next steps into an organized plan for the day.",
+        name: "Clock Actions Agent",
+        role: "Alarms & Timers",
+        desc: "Prepares alarm and countdown timer requests through Android Clock; users verify the result in Clock.",
         status: "available"
       },
       tools: {
-        name: "Tools Agent",
-        role: "AI Tools",
-        desc: "Connects a request to useful capabilities such as search, writing, translation, summarization, and calculation.",
+        name: "System Controls Agent",
+        role: "System Controls",
+        desc: "Handles supported volume, media, flashlight, app launch, URL opening and confirmed calling actions.",
         status: "available"
       },
       apps: {
@@ -296,14 +296,14 @@
       whatsapp: {
         name: "WhatsApp Agent",
         role: "WhatsApp Assistance",
-        desc: "Prepares a message and opens WhatsApp for your review. You stay in control of sending.",
+        desc: "Uses supported screen-control steps to prepare a WhatsApp message; the user reviews and sends it manually.",
         status: "available"
       },
       vision: {
-        name: "Vision Agent",
-        role: "Screen Vision",
-        desc: "Planned to understand on-screen context with explicit permission. Not available yet.",
-        status: "soon"
+        name: "Screen Control Agent",
+        role: "Screen Control",
+        desc: "Inspects visible screen elements and performs supported interactions when Accessibility is enabled; protected apps and sensitive fields are blocked or masked.",
+        status: "available"
       }
     },
 
@@ -779,39 +779,39 @@
     },
 
     f2: {
-      name: "ভয়েস অ্যাসিস্ট্যান্ট",
-      desc: "AIRA-র সঙ্গে সরাসরি কণ্ঠে কথা বলুন। টাইপ না করেই প্রশ্ন করুন বা সমর্থিত কাজের অনুরোধ জানান।",
-      b1: "হাত ছাড়াই প্রশ্ন ও ফলো-আপ",
-      b2: "মনের ভাব দ্রুত প্রকাশের উপায়",
-      b3: "স্বাভাবিক ভয়েস ইন্টারঅ্যাকশন"
+      name: "অফলাইন ওয়েক ওয়ার্ড",
+      desc: "লোকাল Vosk wake-word শনাক্তকরণ চালু করে হাত ছাড়াই AIRA সক্রিয় করুন। জাগানোর শব্দ ডিভাইসেই প্রক্রিয়া হয়; সক্রিয় হলে Gemini Live-এর সঙ্গে লাইভ ভয়েস সেশন শুরু হয়।",
+      b1: "ডিভাইসেই wake-word শনাক্তকরণ",
+      b2: "চালু থাকলে হাত ছাড়াই সক্রিয়করণ",
+      b3: "সেটিংস থেকে wake-word চালু বা বন্ধ করুন"
     },
 
     f3: {
       name: "AI মেমোরি",
-      desc: "ভয়েস সেশনের মধ্যেও প্রয়োজনীয় প্রেক্ষাপট সংরক্ষিত রাখুন। আপনি যে তথ্য শেয়ার করতে চান, AIRA তা মনে রাখতে পারে—ফলে একই কথা বারবার বলতে হয় না।",
-      b1: "সেশনজুড়ে কম পুনরাবৃত্তি",
-      b2: "কাজে আসা ব্যক্তিগত প্রেক্ষাপট",
-      b3: "ধারাবাহিকতা রক্ষায় সহায়ক"
+      desc: "সেশনজুড়ে ব্যক্তিগত তথ্য মনে রাখার ব্যবস্থা এখনো তৈরি হচ্ছে। বর্তমান অ্যাপ সেটিংস ও API key ডিভাইসে সংরক্ষণ করে, তবে যাচাই করা দীর্ঘমেয়াদি ব্যক্তিগত মেমোরি এখনো দেয় না।",
+      b1: "স্থায়ী মেমোরি তৈরি হচ্ছে",
+      b2: "এখনো সেশনজুড়ে মনে রাখার দাবি নেই",
+      b3: "ভবিষ্যতে ব্যবহারকারী-নিয়ন্ত্রিত প্রেক্ষাপট"
     },
 
     f4: {
-      name: "স্মার্ট টাস্ক",
-      desc: "ইচ্ছাকে কাজে রূপ দিন। ব্যস্ত দিনে রিমাইন্ডার গোছানো, কাজের ধাপ ভাগ করা এবং ছোট ছোট গুরুত্বপূর্ণ বিষয় মনে রাখতে AIRA সহায়তা করে।",
-      b1: "রিমাইন্ডার ও কাজ এক জায়গায়",
-      b2: "বড় লক্ষ্যকে ছোট ধাপে ভাগ করুন",
-      b3: "কিছু মনে রাখতে কম শক্তি ব্যয়"
+      name: "অ্যালার্ম ও টাইমার",
+      desc: "Android Clock অ্যাপের মাধ্যমে অ্যালার্ম বা কাউন্টডাউন টাইমারের অনুরোধ করুন। সত্যিই সংরক্ষিত বা চালু হয়েছে কি না Clock অ্যাপে যাচাই করুন; যাচাই ছাড়া AIRA কাজ সম্পন্ন হয়েছে বলবে না।",
+      b1: "কণ্ঠে অ্যালার্মের অনুরোধ",
+      b2: "কাউন্টডাউন টাইমার চালু করা",
+      b3: "Android Clock-এ ফলাফল যাচাই করুন"
     },
 
     f5: {
-      name: "AI টুলস",
-      desc: "একটি কথার উত্তরের পর থামতে হয় না। খোঁজা, সারসংক্ষেপ ও অনুবাদের মতো সমর্থিত টুল ভয়েস-ভিত্তিক কাজের ধারায় ব্যবহার করা যায়।",
-      b1: "প্রয়োজনমতো কাজের সহায়ক টুল",
-      b2: "কাজের মাঝে কম অ্যাপ বদল",
-      b3: "প্রশ্ন থেকে সম্পূর্ণ ফলাফল"
+      name: "সিস্টেম কন্ট্রোল",
+      desc: "সমর্থিত ভয়েস কমান্ডে মিডিয়া ভলিউম নিয়ন্ত্রণ, প্লেব্যাক চালানো, ফ্ল্যাশলাইট চালু/বন্ধ, সমর্থিত অ্যাপ বা URL খোলা এবং নিশ্চিতকরণসহ ফোন কলের অনুরোধ করা যায়।",
+      b1: "ভলিউম, মিডিয়া ও ফ্ল্যাশলাইট নিয়ন্ত্রণ",
+      b2: "সমর্থিত অ্যাপ ও ওয়েব লিংক খোলা",
+      b3: "কল ও ঝুঁকিপূর্ণ কাজে নিশ্চিতকরণ"
     },
 
     f6: {
-      name: "নিউরাল এজেন্ট সিস্টেম",
+      name: "নিউরাল এজেন্ট আর্কিটেকচার",
       desc: "AIRA-র এজেন্ট লেয়ারটি বিশেষায়িত সক্ষমতাগুলো—ভয়েস, মেমোরি, টাস্ক, টুল, অ্যাপ ও মেসেজিং—একটি লক্ষ্যের চারপাশে সমন্বিত করার জন্য তৈরি হচ্ছে। এটি এখানে স্বচ্ছ একটি আর্কিটেকচার প্রিভিউ হিসেবে দেখানো হচ্ছে, চূড়ান্ত রিলিজ নয়।",
       b1: "সক্ষমতাগুলোর মধ্যে অভিন্ন প্রেক্ষাপট",
       b2: "সমন্বিত ও লক্ষ্যকেন্দ্রিক কাজের ধারা",
@@ -829,18 +829,18 @@
 
     f8: {
       name: "WhatsApp সহায়তা",
-      desc: "AIRA-কে একটি মেসেজ তৈরি করতে বলুন, তারপর WhatsApp খুলে দেবে—আপনি লেখাটি দেখে নিজেই পাঠানোর সিদ্ধান্ত নিতে পারবেন। ড্রাফটিংয়ে AIRA পাশে থাকে, পাঠানোর নিয়ন্ত্রণ থাকে আপনার হাতেই।",
-      b1: "স্পষ্ট, রিভিউয়ের জন্য প্রস্তুত খসড়া",
-      b2: "WhatsApp-এ সহজ হ্যান্ডঅফ",
-      b3: "আপনি নিজে দেখে পাঠাবেন"
+      desc: "Android Accessibility চালু থাকলে AIRA সমর্থিত স্ক্রিন কন্ট্রোল ব্যবহার করে WhatsApp-এ মেসেজের খসড়া তৈরি করতে পারে। প্রাপক ও লেখা যাচাই করে Send আপনাকেই চাপতে হবে; এটি WhatsApp-এর স্ক্রিন ও পারমিশনের ওপর নির্ভর করে।",
+      b1: "কণ্ঠে মেসেজের খসড়া তৈরি",
+      b2: "প্রাপক ও লেখা যাচাই করুন",
+      b3: "আপনিই নিজে পাঠাবেন"
     },
 
     f9: {
-      name: "স্ক্রিন ভিশন",
-      desc: "ভবিষ্যতে আপনার স্ক্রিনে কী আছে তা বোঝা এবং সামনের প্রেক্ষাপট অনুযায়ী সাহায্য করার একটি পারমিশন-ভিত্তিক উপায় হিসেবে এটি পরিকল্পিত। স্ক্রিন ভিশন এখনো উপলব্ধ নয়; সক্ষমতা প্রস্তুত হলে স্পষ্ট অনুমতি নিয়েই এটি চালু হবে।",
-      b1: "স্ক্রিনের প্রেক্ষাপট বোঝা (পরিকল্পিত)",
-      b2: "অনুমতিভিত্তিক হওয়ার পরিকল্পনা",
-      b3: "আজ কোনো অ্যাক্সেস নেই—চালু নয়"
+      name: "স্ক্রিন কন্ট্রোল",
+      desc: "Accessibility স্পষ্টভাবে চালু থাকলে AIRA স্ক্রিনের দৃশ্যমান লেবেল পড়তে এবং সমর্থিত ট্যাপ, লেখা, স্ক্রল ও নেভিগেশন করতে পারে। শনাক্ত করা সংবেদনশীল ফিল্ড আড়াল করা হয় এবং পরিচিত আর্থিক বা credential অ্যাপ ব্লক করা হয়। এটি স্ক্রিনের উপাদান নিয়ন্ত্রণ, ছবি দেখে বোঝা নয়।",
+      b1: "আপনার চালু করা Accessibility অনুমতি প্রয়োজন",
+      b2: "সমর্থিত স্ক্রিন পড়া ও ব্যবহার করা",
+      b3: "সংবেদনশীল অ্যাপ ও ইনপুট সুরক্ষিত"
     },
 
     f10: {
@@ -860,28 +860,28 @@
       },
       voice: {
         state: "শুনছে…",
-        line: "“রাত ৮টায় বাসায় ফোন করার কথা মনে করিয়ে দিও।”"
+        line: "“রাত ৮টার জন্য অ্যালার্ম সেট করো।”"
       },
       memory: {
         m1: "সংক্ষিপ্ত ও স্পষ্ট উত্তর পছন্দ",
         m2: "একটি Android অ্যাপ নিয়ে কাজ করছেন",
         m3: "সন্ধ্যার রিমাইন্ডারই বেশি কাজে দেয়",
-        tag: "প্রেক্ষাপট প্রস্তুত"
+        tag: "উন্নয়নাধীন"
       },
       tasks: {
-        t1: "প্রজেক্টের নোট রিভিউ করা",
-        t2: "রিমাইন্ডার · রাত ৮:০০",
-        t3: "আগামীকালের গুরুত্বপূর্ণ তিনটি কাজ",
-        done: "সম্পন্ন",
-        next: "পরবর্তী"
+        t1: "অ্যালার্ম অনুরোধ · সকাল ৭:৩০",
+        t2: "টাইমার অনুরোধ · ১৫ মিনিট",
+        t3: "Clock-এ যাচাই করুন",
+        done: "Clock-এ পাঠানো",
+        next: "যাচাই"
       },
       tools: {
-        search: "খুঁজুন",
-        write: "লিখুন",
-        translate: "অনুবাদ",
-        summarize: "সারাংশ",
-        calculate: "হিসাব",
-        more: "আরও"
+        volume: "ভলিউম",
+        media: "মিডিয়া",
+        flashlight: "ফ্ল্যাশলাইট",
+        call: "কল",
+        alarms: "অ্যালার্ম",
+        openUrl: "URL খুলুন"
       },
       apps: {
         phone: "ফোন",
@@ -900,8 +900,8 @@
         open: "WhatsApp খুলুন ↗"
       },
       vision: {
-        lock: "এখনো চালু হয়নি",
-        note: "শীঘ্রই আসছে"
+        lock: "Accessibility অনুমতি প্রয়োজন",
+        note: "অনুমতি সাপেক্ষে"
       },
       future: {
         c1: "মাল্টিমোডাল বোঝাপড়া",
@@ -945,19 +945,19 @@
       memory: {
         name: "মেমোরি এজেন্ট",
         role: "AI মেমোরি",
-        desc: "ভয়েস সেশনের মধ্যেও প্রয়োজনীয় তথ্য সংরক্ষণ করে পুনরাবৃত্তি কমায় ও ধারাবাহিকতা রাখে।",
-        status: "available"
+        desc: "সেশনজুড়ে ব্যক্তিগত মেমোরি এখনো তৈরি হচ্ছে; বর্তমান অ্যাপ সেটিংস সংরক্ষণ করে, যাচাই করা মেমোরি প্রোফাইল নয়।",
+        status: "dev"
       },
       tasks: {
-        name: "টাস্ক এজেন্ট",
-        role: "স্মার্ট টাস্ক",
-        desc: "রিমাইন্ডার, করণীয় ও পরবর্তী ধাপগুলোকে দিনের একটি গোছানো পরিকল্পনায় সাজাতে সাহায্য করে।",
+        name: "Clock অ্যাকশন এজেন্ট",
+        role: "অ্যালার্ম ও টাইমার",
+        desc: "Android Clock-এর মাধ্যমে অ্যালার্ম ও কাউন্টডাউন টাইমারের অনুরোধ প্রস্তুত করে; ব্যবহারকারী Clock-এ ফলাফল যাচাই করেন।",
         status: "available"
       },
       tools: {
-        name: "টুলস এজেন্ট",
-        role: "AI টুলস",
-        desc: "অনুরোধ অনুযায়ী খোঁজা, লেখা, অনুবাদ, সারসংক্ষেপ ও হিসাবের মতো কাজের টুলের সাথে যুক্ত করে।",
+        name: "সিস্টেম কন্ট্রোল এজেন্ট",
+        role: "সিস্টেম কন্ট্রোল",
+        desc: "সমর্থিত ভলিউম, মিডিয়া, ফ্ল্যাশলাইট, অ্যাপ খোলা, URL খোলা ও নিশ্চিতকরণসহ কলের কাজ করে।",
         status: "available"
       },
       apps: {
@@ -973,10 +973,10 @@
         status: "available"
       },
       vision: {
-        name: "ভিশন এজেন্ট",
-        role: "স্ক্রিন ভিশন",
-        desc: "স্পষ্ট অনুমতি নিয়ে স্ক্রিনের প্রেক্ষাপট বোঝার পরিকল্পনা। এখনো উপলব্ধ নয়।",
-        status: "soon"
+        name: "স্ক্রিন কন্ট্রোল এজেন্ট",
+        role: "স্ক্রিন কন্ট্রোল",
+        desc: "Accessibility চালু থাকলে স্ক্রিনের দৃশ্যমান উপাদান পড়ে ও সমর্থিত কাজ করে; সুরক্ষিত অ্যাপ ও সংবেদনশীল ফিল্ড ব্লক বা আড়াল করা হয়।",
+        status: "available"
       }
     },
 
