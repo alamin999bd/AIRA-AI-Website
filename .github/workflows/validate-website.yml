@@ -7,6 +7,7 @@ on:
       - "README.md"
       - "docs/**"
       - "backend/**"
+      - "admin/**"
       - "index.html"
       - "privacy.html"
       - "terms.html"
@@ -259,6 +260,18 @@ jobs:
             exit 1
           fi
           echo "Public site configuration, SEO URLs, and contact copy checks passed."
+
+      - name: Check owner admin dashboard
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s admin/index.html
+          grep -Fq 'noindex,nofollow' admin/index.html
+          grep -Fq 'autocomplete="off"' admin/index.html
+          grep -Fq 'Authorization:"Bearer "+token' admin/index.html
+          grep -Fq 'Approve & create link' admin/index.html
+          grep -Fq 'reject' backend/worker.js
+          echo "Owner dashboard and manual rejection route checks passed."
 
       - name: Check staged secure-delivery backend
         shell: bash
