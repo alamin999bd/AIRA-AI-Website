@@ -25,7 +25,7 @@ window.AIRA_CONFIG = {
     instagram: "[YOUR_INSTAGRAM_USERNAME]",
     youtube: "[YOUR_YOUTUBE_HANDLE]",
     linkedin: "[YOUR_LINKEDIN_USERNAME]",
-    github: "[YOUR_GITHUB_USERNAME]"
+    github: "alamin999bd"
   },
 
   app: {
