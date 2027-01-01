@@ -418,7 +418,7 @@
       step2Text: "After speaking with the developer, you may pay using the bKash, Nagad, or another payment app and method specifically confirmed by the developer. Do not use an unverified number.",
       step3Title: "Send proof and wait for approval",
       step3Text: "Send the transaction ID and payment screenshot privately to the developer. The payment will be checked manually. After approval and once official distribution is cleared, you will receive the website download instructions.",
-      safety: "Important: do not send money until the developer confirms that AIRA is cleared for distribution. This static website cannot verify payments or unlock a private download automatically. Never share your payment PIN or OTP. Google’s current Gemini API terms may restrict consumer distribution; this must be clarified before any sale or payment. The APK download will be enabled only after compliance, secure delivery, and release verification are complete.",
+      safety: "Important: this website does not accept payments directly. Do not send money until the developer confirms that AIRA is cleared for distribution. This static website cannot verify payments or unlock a private download automatically. Never share your payment PIN or OTP. Google’s current Gemini API terms may restrict consumer distribution; this must be clarified before any sale or payment. The APK download will be enabled only after compliance, secure delivery, and release verification are complete.",
       providerTerms: "Review Google Gemini API terms"
     },
 
@@ -1092,7 +1092,7 @@
       step2Text: "ডেভেলপারের সঙ্গে কথা বলার পর তাঁর কাছ থেকে নিশ্চিত করা bKash, Nagad অথবা অন্য পেমেন্ট অ্যাপ ও পদ্ধতি ব্যবহার করুন। যাচাই না করা কোনো নম্বরে টাকা পাঠাবেন না।",
       step3Title: "প্রমাণ পাঠিয়ে অনুমোদনের অপেক্ষা করুন",
       step3Text: "লেনদেনের ID ও পেমেন্টের স্ক্রিনশট ব্যক্তিগতভাবে ডেভেলপারকে পাঠান। পেমেন্ট হাতে-কলমে যাচাই করা হবে। অনুমোদন এবং অফিসিয়াল বিতরণের ছাড়পত্র পাওয়ার পর ওয়েবসাইট থেকে ডাউনলোডের নির্দেশনা দেওয়া হবে।",
-      safety: "গুরুত্বপূর্ণ: AIRA বিতরণের অনুমোদন নিশ্চিত না হওয়া পর্যন্ত টাকা পাঠাবেন না। এই সাধারণ স্ট্যাটিক ওয়েবসাইট নিজে পেমেন্ট যাচাই বা ব্যক্তিগত ডাউনলোড আনলক করতে পারে না। কখনো পেমেন্ট PIN বা OTP শেয়ার করবেন না। Google-এর বর্তমান Gemini API শর্তে সাধারণ ভোক্তার কাছে বিতরণে সীমাবদ্ধতা থাকতে পারে; বিক্রি বা পেমেন্টের আগে বিষয়টি নিশ্চিত করা জরুরি। শর্ত মেনে বিতরণ, নিরাপদ ডেলিভারি ও রিলিজ যাচাই সম্পন্ন হলেই APK ডাউনলোড চালু করা হবে।",
+      safety: "গুরুত্বপূর্ণ: এই ওয়েবসাইট পেমেন্ট নেয় না; AIRA বিতরণের অনুমোদন নিশ্চিত না হওয়া পর্যন্ত টাকা পাঠাবেন না। এই সাধারণ স্ট্যাটিক ওয়েবসাইট নিজে পেমেন্ট যাচাই বা ব্যক্তিগত ডাউনলোড আনলক করতে পারে না। কখনো পেমেন্ট PIN বা OTP শেয়ার করবেন না। Google-এর বর্তমান Gemini API শর্তে সাধারণ ভোক্তার কাছে বিতরণে সীমাবদ্ধতা থাকতে পারে; বিক্রি বা পেমেন্টের আগে বিষয়টি নিশ্চিত করা জরুরি। শর্ত মেনে বিতরণ, নিরাপদ ডেলিভারি ও রিলিজ যাচাই সম্পন্ন হলেই APK ডাউনলোড চালু করা হবে।",
       providerTerms: "Google Gemini API-এর শর্ত দেখুন"
     },
 
