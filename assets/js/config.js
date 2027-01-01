@@ -12,12 +12,12 @@
  * YouTube   : channel handle without the @
  */
 window.AIRA_CONFIG = {
-  siteUrl: "[YOUR_WEBSITE_URL]",
+  siteUrl: "https://alamin999bd.github.io/AIRA-AI-Website",
 
   contact: {
-    whatsapp: "[YOUR_WHATSAPP_NUMBER]",
-    telegram: "[YOUR_TELEGRAM_USERNAME]",
-    email: "[YOUR_EMAIL_ADDRESS]"
+    whatsapp: "+8801611983452",
+    telegram: "@unknownperson999999",
+    email: "mdalamin6757189000@gmail.com"
   },
 
   social: {
@@ -44,6 +44,6 @@ window.AIRA_CONFIG = {
   },
 
   legal: {
-    effectiveDate: "[EFFECTIVE_DATE]"
+    effectiveDate: "1 January 2027"
   }
 };
