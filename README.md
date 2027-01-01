@@ -74,7 +74,7 @@ Placeholder tokens also appear in the HTML as initial fallback text for config-b
 
 - App panel: `app.apkUrl`, `app.version`, `app.minAndroid`, `app.apkSize`, `app.releaseDate`, 2 × `app.releaseNotes`
 - Developer card: `developer.name`, `developer.role`, `developer.bio`
-- Contact cards: `contact.whatsapp`, `contact.telegram`, `contact.email`
+- Contact cards: WhatsApp, Telegram, and email are configured with the owner-provided contact details. Buyers contact the owner first; payment instructions are confirmed privately per order. No public payment number is hard-coded.
 - Legal pages: `legal.effectiveDate` is configured. The Android privacy section is based on source review; final APK/device audit remains pending. Google Gemini API terms currently specify 18+ and professional/business use, not consumer use; review AIRA's distribution model before sale.
 - SEO files: production URLs are configured in `robots.txt` and `sitemap.xml`.
 - `social.*` handles: GitHub is configured to the repository owner account (`alamin999bd`); X, Instagram, YouTube and LinkedIn remain unconfigured and are not guessed.
