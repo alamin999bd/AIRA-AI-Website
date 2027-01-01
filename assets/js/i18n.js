@@ -259,7 +259,7 @@
       chat: {
         name: "Conversation Agent",
         role: "Voice Interaction",
-        desc: "Handles natural-language questions, drafting, brainstorming, and follow-up conversation with context.",
+        desc: "Handles spoken questions, drafting requests, brainstorming, and voice follow-ups with context.",
         status: "available"
       },
       voice: {
@@ -400,7 +400,7 @@
       mem1: "Prefers concise answers",
       mem2: "Planning a weekend trip",
       mem3: "Evening reminders work best",
-      memNote: "Context ready for your next chat"
+      memNote: "Context ready for your next voice session"
     },
 
     roadmap: {
@@ -705,7 +705,7 @@
       eyebrow: "পার্সোনাল AI অ্যাসিস্ট্যান্ট · Android-এর জন্য",
       titleA: "AIRA AI-র সঙ্গে পরিচয় —",
       titleB: "আপনার বুদ্ধিমান AI সঙ্গী।",
-      subtitle: "AIRA AI হলো Android-এর জন্য একটি voice-first assistant। টেক্সট ভয়েস নয়—আপনি সরাসরি কণ্ঠে AIRA-র সঙ্গে কথা বলবেন এবং সমর্থিত কাজের অনুরোধ করবেন।",
+      subtitle: "AIRA AI হলো Android-এর জন্য একটি voice-first assistant। এখানে টাইপ করে নয়, সরাসরি কণ্ঠে AIRA-র সঙ্গে কথা বলে সমর্থিত কাজের অনুরোধ করতে পারবেন।",
       explore: "ফিচারগুলো দেখুন",
       download: "AIRA ডাউনলোড করুন",
       contact: "যোগাযোগ করুন",
