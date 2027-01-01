@@ -9,7 +9,6 @@ on:
       - "terms.html"
       - "404.html"
       - "assets/**"
-      - "admin/**"
       - "site.webmanifest"
       - "robots.txt"
       - "sitemap.xml"
@@ -75,8 +74,6 @@ jobs:
           mkdir -p public-site
           cp index.html privacy.html terms.html 404.html site.webmanifest robots.txt sitemap.xml public-site/
           cp -R assets public-site/assets
-          cp -R admin public-site/admin
-          test -s public-site/admin/index.html
           test ! -e public-site/backend
           test ! -e public-site/.github
 
