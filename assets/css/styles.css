@@ -3999,3 +3999,70 @@ body { position: relative; isolation: isolate; }
 
 /* Keep meteor layer behind every interactive/content layer. */
 .aira-meteor-field { z-index: -1; }
+
+
+/* AIRA pricing section — transparent manual-contact purchase flow */
+.pricing-layout {
+  display: grid;
+  grid-template-columns: minmax(260px, .82fr) minmax(0, 1.18fr);
+  gap: 24px;
+  align-items: stretch;
+}
+.price-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: clamp(26px, 4vw, 42px);
+  border: 1px solid rgba(94, 211, 255, .24);
+  border-radius: 26px;
+  background: linear-gradient(145deg, rgba(15, 39, 77, .9), rgba(5, 15, 34, .88));
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.07), 0 24px 64px -42px rgba(0,0,0,.9);
+}
+.price-kicker {
+  display: inline-flex;
+  padding: 7px 12px;
+  border: 1px solid rgba(82, 220, 255, .26);
+  border-radius: 999px;
+  color: #a9efff;
+  background: rgba(48, 166, 220, .1);
+  font-size: .78rem;
+  font-weight: 700;
+}
+.price-amount { display: flex; align-items: flex-start; gap: 5px; margin: 22px 0 4px; }
+.price-currency { padding-top: 9px; color: var(--cyan); font-size: 1.5rem; font-weight: 700; }
+.price-amount strong { color: #f4fbff; font-size: clamp(3.6rem, 7vw, 5.4rem); line-height: 1; letter-spacing: -.065em; }
+.price-reference { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin: 8px 0; color: var(--muted); }
+.price-reference s { color: #91a4bc; font-size: 1.05rem; }
+.price-reference span { color: #9be9f7; font-size: .82rem; font-weight: 700; }
+.price-caption { margin: 4px 0 24px; color: var(--dim); font-size: .88rem; }
+.price-cta { width: 100%; justify-content: center; }
+.pricing-details { display: flex; flex-direction: column; justify-content: center; gap: 12px; }
+.price-detail {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  gap: 14px;
+  padding: 19px 20px;
+  border: 1px solid rgba(127,180,255,.13);
+  border-radius: 18px;
+  background: rgba(9, 24, 48, .58);
+}
+.price-detail-number { color: var(--cyan); font-size: .8rem; font-weight: 800; letter-spacing: .08em; }
+.price-detail h3 { margin: 0 0 6px; color: var(--text); font-size: 1rem; }
+.price-detail p { margin: 0; color: var(--dim); font-size: .86rem; line-height: 1.75; }
+.pricing-safety {
+  margin: 4px 0 0;
+  padding: 15px 17px;
+  border-left: 3px solid rgba(255,190,92,.75);
+  border-radius: 0 12px 12px 0;
+  background: rgba(150, 93, 21, .1);
+  color: #e6d2b1;
+  font-size: .82rem;
+  line-height: 1.75;
+}
+@media (max-width: 760px) {
+  .pricing-layout { grid-template-columns: minmax(0, 1fr); }
+  .price-card { align-items: center; text-align: center; }
+  .price-reference { justify-content: center; }
+  .price-detail { padding: 16px; }
+}
