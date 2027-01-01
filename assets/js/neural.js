@@ -89,7 +89,9 @@
      ====================================================================== */
   function Scene(canvas, options) {
     this.options = options || {};
-    this.frameMs = this.options.frameMs || 32;
+    var mobilePerf = window.matchMedia && window.matchMedia("(max-width: 768px)").matches;
+    // Keep SVG animation lighter on entry-level phones.
+    this.frameMs = mobilePerf ? Math.max(this.options.frameMs || 32, 76) : (this.options.frameMs || 32);
     this.width = 0;
     this.height = 0;
     this.visible = true;
@@ -1063,9 +1065,32 @@
 
   $ready(function () {
     try {
-      if (starsCanvas) { starsScene = new StarsScene(starsCanvas); scenes.push(starsScene); }
+      var mobilePerf = window.matchMedia && window.matchMedia("(max-width: 768px)").matches;
+      // Skip the decorative starfield on small screens.
+      if (starsCanvas && !mobilePerf) { starsScene = new StarsScene(starsCanvas); scenes.push(starsScene); }
       if (heroCanvas) { orbScene = new OrbScene(heroCanvas); scenes.push(orbScene); }
-      if (brainCanvas) { brainScene = new BrainScene(brainCanvas); scenes.push(brainScene); }
+      // Defer the large Neural Core SVG graph until it approaches the viewport.
+      function mountBrain() {
+        if (!brainCanvas || brainScene) return;
+        try {
+          brainScene = new BrainScene(brainCanvas);
+          scenes.push(brainScene);
+          if (paused) brainScene.drawOnce();
+        } catch (err) {
+          if (window.console && console.warn) console.warn("AIRA Neural Core unavailable:", err);
+        }
+      }
+      if (brainCanvas && "IntersectionObserver" in window) {
+        var brainLoader = new IntersectionObserver(function (entries) {
+          if (entries.some(function (entry) { return entry.isIntersecting; })) {
+            brainLoader.disconnect();
+            mountBrain();
+          }
+        }, { rootMargin: "220px 0px", threshold: 0.01 });
+        brainLoader.observe(brainCanvas);
+      } else if (brainCanvas) {
+        mountBrain();
+      }
     } catch (err) {
       // Visuals are decorative; never let a rendering issue break the page.
       if (window.console && console.warn) console.warn("AIRA Neural visuals unavailable:", err);
