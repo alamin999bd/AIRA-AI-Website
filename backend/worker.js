@@ -1,0 +1,141 @@
+const SITE_ORIGIN = "https://alamin999bd.github.io";
+const PRICE_BDT = 1000;
+const APK_KEY = "releases/aira-latest.apk";
+
+function json(data, status = 200, headers = {}) {
+  return new Response(JSON.stringify(data), {
+    status,
+    headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", ...headers }
+  });
+}
+
+function corsHeaders(origin) {
+  if (origin !== SITE_ORIGIN) return {};
+  return {
+    "access-control-allow-origin": SITE_ORIGIN,
+    "access-control-allow-methods": "GET,POST,OPTIONS",
+    "access-control-allow-headers": "content-type,authorization",
+    "vary": "Origin"
+  };
+}
+
+async function sha256(value) {
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(value));
+  return [...new Uint8Array(digest)].map(byte => byte.toString(16).padStart(2, "0")).join("");
+}
+
+function randomToken() {
+  const bytes = crypto.getRandomValues(new Uint8Array(32));
+  return [...bytes].map(byte => byte.toString(16).padStart(2, "0")).join("");
+}
+
+function validAdmin(request, env) {
+  const supplied = request.headers.get("authorization") || "";
+  return Boolean(env.ADMIN_TOKEN && env.ADMIN_TOKEN.length >= 32 &&
+    supplied === "Bearer " + env.ADMIN_TOKEN);
+}
+
+async function handle(request, env) {
+  const url = new URL(request.url);
+  const origin = request.headers.get("origin") || "";
+  const cors = corsHeaders(origin);
+
+  if (request.method === "OPTIONS") {
+    if (origin && origin !== SITE_ORIGIN) return new Response(null, { status: 403 });
+    return new Response(null, { status: 204, headers: cors });
+  }
+
+  if (url.pathname === "/health" && request.method === "GET") {
+    return json({ ok: true, service: "AIRA secure delivery", mode: "manual-approval" }, 200, cors);
+  }
+
+  if (url.pathname.startsWith("/admin/")) {
+    if (!validAdmin(request, env)) return json({ error: "Unauthorized" }, 401, cors);
+
+    if (url.pathname === "/admin/orders" && request.method === "GET") {
+      const result = await env.DB.prepare(
+        "SELECT id, status, price_bdt, created_at, expires_at, used_at FROM orders ORDER BY created_at DESC LIMIT 100"
+      ).all();
+      return json({ orders: result.results || [] }, 200, cors);
+    }
+
+    if (url.pathname === "/admin/orders" && request.method === "POST") {
+      const id = crypto.randomUUID();
+      await env.DB.prepare(
+        "INSERT INTO orders (id, status, price_bdt, created_at) VALUES (?, 'pending', ?, ?)"
+      ).bind(id, PRICE_BDT, new Date().toISOString()).run();
+      return json({ id, status: "pending", price_bdt: PRICE_BDT }, 201, cors);
+    }
+
+    const approve = url.pathname.match(/^\/admin\/orders\/([0-9a-f-]+)\/approve$/i);
+    if (approve && request.method === "POST") {
+      const id = approve[1];
+      const order = await env.DB.prepare(
+        "SELECT id, status FROM orders WHERE id = ?"
+      ).bind(id).first();
+      if (!order) return json({ error: "Order not found" }, 404, cors);
+      if (order.status !== "pending") return json({ error: "Only pending orders can be approved" }, 409, cors);
+
+      const token = randomToken();
+      const tokenHash = await sha256(token);
+      const expiresAt = new Date(Date.now() + 24 * 60 * 60 * 1000).toISOString();
+      const updated = await env.DB.prepare(
+        "UPDATE orders SET status = 'approved', token_hash = ?, expires_at = ? WHERE id = ? AND status = 'pending'"
+      ).bind(tokenHash, expiresAt, id).run();
+      if (!updated.meta || updated.meta.changes !== 1) {
+        return json({ error: "Order changed; refresh and try again" }, 409, cors);
+      }
+      return json({
+        id, status: "approved", expires_at: expiresAt,
+        download_url: url.origin + "/download/" + token
+      }, 200, cors);
+    }
+    return json({ error: "Not found" }, 404, cors);
+  }
+
+  const download = url.pathname.match(/^\/download\/([a-f0-9]{64})$/i);
+  if (download && request.method === "GET") {
+    const tokenHash = await sha256(download[1]);
+    const order = await env.DB.prepare(
+      "SELECT id, status, expires_at, used_at FROM orders WHERE token_hash = ?"
+    ).bind(tokenHash).first();
+
+    if (!order || order.status !== "approved" || order.used_at ||
+        !order.expires_at || Date.parse(order.expires_at) <= Date.now()) {
+      return new Response("This download link is invalid, expired, or already used.", {
+        status: 410, headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "no-store" }
+      });
+    }
+
+    const object = await env.RELEASES.get(APK_KEY);
+    if (!object) return new Response("The official APK is not available yet.", { status: 503 });
+
+    const used = await env.DB.prepare(
+      "UPDATE orders SET used_at = ? WHERE id = ? AND status = 'approved' AND used_at IS NULL AND expires_at > ?"
+    ).bind(new Date().toISOString(), order.id, new Date().toISOString()).run();
+    if (!used.meta || used.meta.changes !== 1) {
+      return new Response("This download link has already been used.", { status: 410 });
+    }
+
+    const headers = new Headers();
+    object.writeHttpMetadata(headers);
+    headers.set("content-type", "application/vnd.android.package-archive");
+    headers.set("content-disposition", 'attachment; filename="AIRA-AI.apk"');
+    headers.set("cache-control", "private, no-store, max-age=0");
+    headers.set("x-content-type-options", "nosniff");
+    headers.set("content-length", String(object.size));
+    return new Response(object.body, { headers });
+  }
+
+  return json({ error: "Not found" }, 404, cors);
+}
+
+export default {
+  async fetch(request, env) {
+    try {
+      return await handle(request, env);
+    } catch {
+      return json({ error: "Internal server error" }, 500);
+    }
+  }
+};
