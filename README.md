@@ -1,18 +1,27 @@
 # AIRA AI — Official Website
 
-This repository contains the source package for the official AIRA AI website.
+This repository contains the source package and GitHub Pages deployment workflow for the official AIRA AI website.
 
-## Website source package
+## Published site
 
-Upload the supplied `AIRA-AI-Website.zip` archive to the repository root. The archive should contain the `aira-ai/` directory with `index.html`, legal pages, and the `assets/` folder.
-
-## Quality checks
-
-The GitHub Actions workflow checks archive integrity, expected website files, and JavaScript syntax before deployment work proceeds.
-
-## Publishing status
-
-The site is not published yet. Contact details, the verified APK release URL/version, and the app's actual privacy/data practices must be confirmed before public launch.
-
-Expected GitHub Pages URL after publishing:
 https://alamin999bd.github.io/AIRA-AI-Website/
+
+The site is deployed from the `AIRA-AI-Website.zip` archive by GitHub Actions. The workflow validates the archive, checks required pages and JavaScript syntax, configures GitHub Pages, and deploys the static website.
+
+## Latest deployment
+
+- Workflow: Deploy AIRA AI Website
+- Run: #4
+- Result: successful
+- Run details: https://github.com/alamin999bd/AIRA-AI-Website/actions/runs/53116280530
+
+## Before announcing a full product launch
+
+The website can be published as a preview, but product-launch details must not be guessed. The following still require verified owner-provided information:
+
+- Public contact channels and social profiles
+- Final Release APK URL, version, Android requirement, size and release notes
+- Developer name, role and approved biography
+- Actual AIRA app data collection, processing, storage, sharing and deletion practices for the Privacy page
+
+Until these are confirmed, the site must not imply that an APK download, contact channel, or privacy statement is fully configured.
