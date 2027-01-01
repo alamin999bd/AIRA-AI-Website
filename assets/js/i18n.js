@@ -411,14 +411,15 @@
       offer: "Launch offer",
       save: "Save ৳450",
       oneTime: "Current offer price",
-      contact: "Ask about purchasing",
+      contact: "Ask about the offer",
       step1Title: "Contact first",
       step1Text: "Message the developer on WhatsApp to confirm availability and the current purchase process.",
       step2Title: "Verify payment details",
       step2Text: "If a Nagad payment is requested, use only the receiving number confirmed directly by the developer.",
       step3Title: "Wait for confirmation",
       step3Text: "The payment must be checked manually before any app delivery is arranged.",
-      safety: "Important: this website does not accept payments or automatically deliver APK files. Never share your Nagad PIN or OTP. Do not send money until the official payment details have been confirmed."
+      safety: "Important: this website does not accept payments or automatically deliver APK files. Never share your Nagad PIN or OTP. Google’s current Gemini API terms require users to be 18+ and limit use to professional or business purposes, not consumer use. Confirm AIRA’s distribution model is permitted before purchasing or using the app.",
+      providerTerms: "Review Google Gemini API terms"
     },
 
     roadmap: {
@@ -1084,14 +1085,15 @@
       offer: "লঞ্চ অফার",
       save: "সাশ্রয় ৳৪৫০",
       oneTime: "বর্তমান অফার মূল্য",
-      contact: "কেনার বিষয়ে জানতে যোগাযোগ করুন",
+      contact: "অফার সম্পর্কে জানতে যোগাযোগ করুন",
       step1Title: "আগে যোগাযোগ করুন",
       step1Text: "অ্যাপের প্রাপ্যতা ও কেনার বর্তমান পদ্ধতি নিশ্চিত করতে WhatsApp-এ মেসেজ দিন।",
       step2Title: "পেমেন্টের তথ্য যাচাই করুন",
       step2Text: "Nagad-এ পেমেন্ট চাইলে শুধু ডেভেলপারের কাছ থেকে সরাসরি নিশ্চিত করা নম্বর ব্যবহার করুন।",
       step3Title: "নিশ্চিতকরণের জন্য অপেক্ষা করুন",
       step3Text: "অ্যাপ দেওয়ার ব্যবস্থা করার আগে পেমেন্ট হাতে-কলমে যাচাই করা হবে।",
-      safety: "গুরুত্বপূর্ণ: এই ওয়েবসাইটে পেমেন্ট নেওয়া বা স্বয়ংক্রিয়ভাবে APK পাঠানোর ব্যবস্থা নেই। কখনো Nagad PIN বা OTP শেয়ার করবেন না। অফিসিয়াল পেমেন্টের তথ্য নিশ্চিত না হয়ে টাকা পাঠাবেন না।"
+      safety: "গুরুত্বপূর্ণ: এই ওয়েবসাইটে পেমেন্ট নেওয়া বা স্বয়ংক্রিয়ভাবে APK পাঠানোর ব্যবস্থা নেই। কখনো Nagad PIN বা OTP শেয়ার করবেন না। Google-এর বর্তমান Gemini API শর্তে ব্যবহারকারীর বয়স ১৮+ এবং পেশাগত বা ব্যবসায়িক ব্যবহার বাধ্যতামূলক; ভোক্তা ব্যবহারের জন্য নয়। অ্যাপ কেনা বা ব্যবহারের আগে AIRA-এর বিতরণ পদ্ধতি এই শর্তে অনুমোদিত কি না নিশ্চিত করুন।",
+      providerTerms: "Google Gemini API-এর শর্ত দেখুন"
     },
 
     roadmap: {
