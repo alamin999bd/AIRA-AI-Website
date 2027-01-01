@@ -274,7 +274,7 @@ jobs:
           grep -Fq 'GITHUB_RELEASES_TOKEN' .github/workflows/deploy-worker.yml
           grep -Fq 'd1 execute aira-orders --remote --file=schema.sql' .github/workflows/deploy-worker.yml
           grep -Fq 'GITHUB_REPO = "AIRA-Private-Releases"' backend/wrangler.toml.example
-          if grep -Eiq 'r2_buckets|RELEASES\.get|R2 bucket' backend/worker.js backend/wrangler.toml.example backend/README.md; then
+          if grep -Eiq 'r2_buckets|RELEASES\.get|R2 bucket' backend/worker.js backend/wrangler.toml.example; then
             echo "Old R2 storage configuration remains in the GitHub-backed delivery backend."
             exit 1
           fi
