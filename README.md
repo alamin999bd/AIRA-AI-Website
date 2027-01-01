@@ -25,3 +25,8 @@ The website can be published as a preview, but product-launch details must not b
 - Actual AIRA app data collection, processing, storage, sharing and deletion practices for the Privacy page
 
 Until these are confirmed, the site must not imply that an APK download, contact channel, or privacy statement is fully configured.
+
+
+## Buy and APK delivery
+
+The approved offer is BDT 1,000 (reference price BDT 1,450; savings BDT 450). The intended initial payment channel is manual Nagad review because a Nagad Merchant Gateway is not currently available. The secure checkout and delivery requirements are documented in [`docs/BUY-AND-DOWNLOAD-FLOW.md`](docs/BUY-AND-DOWNLOAD-FLOW.md). No public payment number or automatic APK delivery is enabled until an owner-approved receiving number, private backend, admin verification flow, and verified signed Release APK are available.
