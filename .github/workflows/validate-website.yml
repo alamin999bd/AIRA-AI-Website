@@ -83,11 +83,36 @@ jobs:
         run: |
           set -euo pipefail
           for page in index.html privacy.html terms.html 404.html; do
-            grep -Fq 'styles.css?v=20270113' "$page"
-            grep -Fq 'i18n.js?v=20270113' "$page"
-            grep -Fq 'app.js?v=20270113' "$page"
+            grep -Fq 'styles.css?v=20270114' "$page"
+            grep -Fq 'i18n.js?v=20270114' "$page"
+            grep -Fq 'app.js?v=20270114' "$page"
           done
           echo "Shared CSS and JavaScript cache versions are synchronized."
+
+      - name: Check feature status counts and voice-only positioning
+        shell: bash
+        run: |
+          node <<'NODE'
+          const fs = require("fs");
+          const html = fs.readFileSync("index.html", "utf8");
+          const i18n = fs.readFileSync("assets/js/i18n.js", "utf8");
+          const cards = [...html.matchAll(/data-status="(available|dev|soon)" data-feature="([^"]+)"/g)];
+          const counts = cards.reduce((acc, match) => (acc[match[1]]++, acc), { available: 0, dev: 0, soon: 0 });
+          if (cards.length !== 10 || counts.available !== 7 || counts.dev !== 2 || counts.soon !== 1) {
+            throw new Error("Feature status mismatch: " + JSON.stringify(counts));
+          }
+          if (!html.includes('data-status="dev" data-feature="memory"') ||
+              !html.includes('data-status="available" data-feature="vision"') ||
+              !html.includes('data-status="dev" data-feature="neural"')) {
+            throw new Error("Memory, screen-control or agent status is incorrect.");
+          }
+          if (!i18n.includes("this app does not provide text chat") ||
+              i18n.includes("Screen Vision — Coming Soon") ||
+              i18n.includes("from searching and summarizing to translating")) {
+            throw new Error("Voice-only positioning or current capability copy is stale.");
+          }
+          console.log("Feature statuses passed: " + JSON.stringify(counts));
+          NODE
 
       - name: Check local HTML links, assets, and duplicate IDs
         shell: bash
