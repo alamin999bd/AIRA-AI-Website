@@ -43,6 +43,52 @@ jobs:
           done < <(find assets/js -type f -name '*.js' -print0)
           echo "JavaScript syntax checks passed."
 
+      - name: Check bilingual translation parity
+        shell: bash
+        run: |
+          node <<'NODE'
+          global.window = {};
+          require("./assets/js/i18n.js");
+          const { en, bn } = window.AIRA_I18N;
+          function flatten(value, prefix = "", out = new Map()) {
+            if (Array.isArray(value)) {
+              value.forEach((item, index) => flatten(item, prefix + "." + index, out));
+            } else if (value && typeof value === "object") {
+              Object.keys(value).sort().forEach(key => flatten(value[key], prefix ? prefix + "." + key : key, out));
+            } else if (typeof value === "string") {
+              if (!value.trim()) throw new Error("Empty translation: " + prefix);
+              out.set(prefix, value);
+            }
+            return out;
+          }
+          const enKeys = flatten(en);
+          const bnKeys = flatten(bn);
+          const missingBn = [...enKeys.keys()].filter(key => !bnKeys.has(key));
+          const missingEn = [...bnKeys.keys()].filter(key => !enKeys.has(key));
+          if (missingBn.length || missingEn.length) {
+            console.error({ missingBn, missingEn });
+            process.exit(1);
+          }
+          if (!en.nav.pricing || !bn.nav.pricing || !en.pricing || !bn.pricing) {
+            throw new Error("Bilingual pricing navigation or section translations are missing.");
+          }
+          if (!en.f1.desc.toLowerCase().includes("does not provide text chat")) {
+            throw new Error("AIRA positioning must remain voice-first, without text chat.");
+          }
+          console.log("English/Bangla translation parity passed: " + enKeys.size + " strings.");
+          NODE
+
+      - name: Check website asset cache versions
+        shell: bash
+        run: |
+          set -euo pipefail
+          for page in index.html privacy.html terms.html 404.html; do
+            grep -Fq 'styles.css?v=20270107' "$page"
+            grep -Fq 'i18n.js?v=20270107' "$page"
+            grep -Fq 'app.js?v=20270107' "$page"
+          done
+          echo "Shared CSS and JavaScript cache versions are synchronized."
+
       - name: Check local HTML links, assets, and duplicate IDs
         shell: bash
         run: |
