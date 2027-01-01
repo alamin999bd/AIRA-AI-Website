@@ -89,7 +89,7 @@
     features: {
       eyebrow: "Capabilities",
       title: "One companion. Many ways to move your day forward.",
-      lead: "From a quick question to a multi-step task, AIRA is designed to work across the moments that fill your day. Every feature is clearly labeled by its current status.",
+      lead: "From a spoken question to a supported phone action, AIRA is designed to help throughout your day. Features still in development are clearly labeled.",
       filterLabel: "Filter features by availability",
       all: "All features",
       legend: "Availability note: features marked In Development or Coming Soon are not yet fully available. Feature availability may vary by app version and region.",
@@ -310,7 +310,7 @@
     about: {
       eyebrow: "About AIRA",
       title: "More than answers. A companion built around your day.",
-      lead: "AIRA AI is a personal AI assistant designed for Android — a single, calm place to ask, plan, remember, and act. It is built to make everyday technology feel more natural and less fragmented.",
+      lead: "AIRA AI is a voice-led Android assistant for live conversations and supported phone actions. It brings voice, wake-word activation, app launching, system controls, and permission-based screen interaction into one experience; persistent memory is still being developed.",
       p1: "Too many everyday tasks are scattered across apps, notes, and reminders. AIRA was created to close that gap: one intelligent companion that understands what you need and helps you move to the next step.",
       p2: "The vision is simple: an assistant that is genuinely useful, honest about what it can do, and respectful of the person using it. The future roadmap focuses on deeper understanding, smoother automation, and experiences that make Android feel more personal.",
       statement: "Designed with intent. Labeled with honesty.",
@@ -322,20 +322,20 @@
       },
       pillars: {
         p1t: "What AIRA is",
-        p1d: "A voice-first personal AI assistant for Android that brings voice interaction, memory, tasks, tools, app launching, and WhatsApp assistance into one connected experience.",
+        p1d: "A voice-first Android assistant with live Gemini voice sessions, on-device wake-word detection, supported system controls, app launching, screen control, and user-reviewed WhatsApp actions. Persistent memory and broader agent workflows remain in development.",
         p2t: "Why it was created",
         p2d: "To reduce the friction between having an intention and getting it done — and to make helpful AI feel approachable in everyday life, not complicated.",
         p3t: "The vision",
         p3d: "An assistant that understands context, grows more helpful over time, and stays transparent about its abilities and limitations.",
         p4t: "Everyday help",
-        p4d: "From a quick question at breakfast to planning a task-filled afternoon, AIRA is designed to be the companion you can reach for throughout the day."
+        p4d: "Use spoken requests to open supported apps, adjust controls, prepare alarms and timers, and navigate supported screens when you enable the required permission."
       }
     },
 
     app: {
       eyebrow: "Inside AIRA",
       title: "A calm interface for a capable assistant.",
-      lead: "Explore AIRA’s voice-first experience, personal memory, smart tasks, and helpful tools.",
+      lead: "Explore AIRA’s live voice experience, on-device wake-word activation, supported phone controls, and app launching. Persistent memory is still in development.",
       previewNote: "Illustrative interface preview — actual app screenshots will be added separately.",
       previewOf: "Preview {n} of {total}",
       tabsLabel: "Choose an interface preview",
@@ -352,13 +352,13 @@
         },
         tasks: {
           tab: "Tasks",
-          title: "A clearer view of what’s next",
-          desc: "See reminders and to-dos in a simple list, so the next step is always easy to find."
+          title: "Alarm and timer requests",
+          desc: "AIRA can send supported alarm and timer requests to Android Clock. Open Clock to verify the result."
         },
         memory: {
           tab: "Memory",
-          title: "Context that carries forward",
-          desc: "Useful details stay close, helping AIRA pick up where you left off."
+          title: "Personal memory in development",
+          desc: "This is an illustrative preview of planned memory features. The current build does not yet provide persistent cross-session personal memory."
         }
       },
       dlTitle: "Download AIRA for Android",
@@ -390,18 +390,18 @@
       listening: "Listening…",
       voiceLine: "“What’s on my list for tomorrow?”",
       voiceHint: "Tap the orb to speak",
-      tasksTitle: "Today",
-      task1: "Review project notes",
-      task2: "Call home · 8:00 PM",
-      task3: "Draft weekend plan",
-      taskDone1: "Done",
-      taskDone2: "Reminder set",
-      taskOpen: "Next",
+      tasksTitle: "Clock",
+      task1: "Alarm request · 7:30 AM",
+      task2: "Timer request · 15 minutes",
+      task3: "Open Clock to verify",
+      taskDone1: "Request sent",
+      taskDone2: "Verify in Clock",
+      taskOpen: "Open Clock",
       memoryTitle: "Memory",
       mem1: "Prefers concise answers",
       mem2: "Planning a weekend trip",
       mem3: "Evening reminders work best",
-      memNote: "Context ready for your next voice session"
+      memNote: "Personal memory is in development"
     },
 
     pricing: {
@@ -532,18 +532,18 @@
     faq: {
       eyebrow: "FAQ",
       title: "Questions, answered plainly.",
-      lead: "Everything you need to know about AIRA AI before you download or reach out.",
+      lead: "What to know about AIRA AI, its current capabilities, and its release status.",
       ctaTitle: "Still have a question?",
       ctaText: "Reach out through the contact channels or send feedback directly.",
       ctaBtn: "Contact us",
       items: [
         {
           q: "What is AIRA AI?",
-          a: "AIRA AI is a voice-first personal assistant designed for Android. Users interact with AIRA by speaking; the app does not offer text chat. It also includes memory, smart tasks, AI tools, app launching, and WhatsApp assistance. Each feature is labeled with its current status."
+          a: "AIRA AI is a voice-first Android assistant. Users speak to AIRA; the app does not offer text chat. Current source supports live voice, offline wake-word activation, supported phone controls, app launching, screen control with Accessibility, and user-reviewed WhatsApp actions. Persistent memory and the broader agent system remain in development."
         },
         {
           q: "What can AIRA AI do?",
-          a: "Based on the features listed on this site, AIRA can respond to voice input, remember useful context, help organize tasks, use AI tools, open supported Android apps on request, and prepare WhatsApp messages for you to review and send. AIRA is voice-first and does not provide text chat. The Neural Agent System is in development, while Screen Vision and future capabilities are not yet available."
+          a: "AIRA can answer spoken questions, activate through the on-device wake-word engine when enabled, adjust supported phone controls, open apps and URLs, prepare alarm/timer requests through Android Clock, inspect and interact with supported screens when Accessibility is enabled, and prepare WhatsApp drafts for you to review. You must verify Clock requests and send messages yourself. Persistent memory and the Neural Agent Architecture are in development."
         },
         {
           q: "Is AIRA AI available for Android?",
@@ -559,7 +559,7 @@
         },
         {
           q: "How does AIRA AI protect user privacy?",
-          a: "We do not make privacy claims that have not been verified. This website itself uses no analytics or advertising trackers and stores only your language and motion preferences in your browser. The AIRA Android app’s permissions, data handling, and privacy practices must be documented separately before release; see the Privacy Policy for the current disclosure."
+          a: "The current Android source has been reviewed and the Privacy Policy lists its declared permissions and known data flows. This is a source-code disclosure, not a completed device audit. Microphone audio and, when requested, screen context can be sent to Google Gemini. Google’s data handling depends on whether the user’s API project is Unpaid or Paid; review the Privacy Policy and Google terms before use."
         },
         {
           q: "How can I contact the developer?",
@@ -983,7 +983,7 @@
     about: {
       eyebrow: "AIRA সম্পর্কে",
       title: "শুধু উত্তর নয়—আপনার পুরো দিনকে ঘিরে গড়া এক সঙ্গী।",
-      lead: "AIRA AI হলো Android-এর জন্য তৈরি একটি পারসোনাল AI অ্যাসিস্ট্যান্ট—জিজ্ঞাসা, পরিকল্পনা, মনে রাখা ও কাজ করার জন্য এক শান্ত, গোছানো জায়গা। দৈনন্দিন প্রযুক্তিকে আরও স্বাভাবিক ও কম বিচ্ছিন্ন করে তোলার জন্যই এর নির্মাণ।",
+      lead: "AIRA AI হলো লাইভ ভয়েস কথোপকথন ও সমর্থিত ফোনের কাজের জন্য তৈরি Android অ্যাসিস্ট্যান্ট। এতে ভয়েস, wake-word, অ্যাপ লঞ্চিং, সিস্টেম কন্ট্রোল ও অনুমতিভিত্তিক স্ক্রিন ইন্টারঅ্যাকশন রয়েছে; স্থায়ী মেমোরি এখনো তৈরি হচ্ছে।",
       p1: "আমাদের দৈনন্দিন অনেক কাজ বিভিন্ন অ্যাপ, নোট ও রিমাইন্ডারে ছড়িয়ে থাকে। এই দূরত্ব কমাতেই AIRA-র জন্ম—এমন একজন বুদ্ধিমান সঙ্গী, যে আপনার প্রয়োজন বোঝে এবং পরের ধাপে যেতে সাহায্য করে।",
       p2: "স্বপ্নটা সহজ: এমন একজন অ্যাসিস্ট্যান্ট, যে সত্যিকার অর্থে কাজে আসে, নিজের সক্ষমতা নিয়ে সৎ থাকে এবং ব্যবহারকারীকে সম্মান করে। ভবিষ্যতের রোডম্যাপে রয়েছে আরও গভীর বোঝাপড়া, সহজ অটোমেশন এবং Android-কে আরও ব্যক্তিগত করে তোলার অভিজ্ঞতা।",
       statement: "উদ্দেশ্য নিয়ে গড়া। সততার সাথে চিহ্নিত।",
@@ -995,20 +995,20 @@
       },
       pillars: {
         p1t: "AIRA কী",
-        p1d: "Android-এর জন্য একটি voice-first পারসোনাল AI অ্যাসিস্ট্যান্ট, যা ভয়েস, মেমোরি, টাস্ক, টুল, অ্যাপ লঞ্চিং ও WhatsApp সহায়তাকে এক সংযুক্ত অভিজ্ঞতায় আনে।",
+        p1d: "Android-এর জন্য voice-first অ্যাসিস্ট্যান্ট, যাতে লাইভ Gemini ভয়েস সেশন, ডিভাইসে wake-word শনাক্তকরণ, সমর্থিত সিস্টেম কন্ট্রোল, অ্যাপ লঞ্চিং, স্ক্রিন কন্ট্রোল ও ব্যবহারকারী-রিভিউ করা WhatsApp কাজ রয়েছে। স্থায়ী মেমোরি ও বিস্তৃত এজেন্ট ওয়ার্কফ্লো উন্নয়নাধীন।",
         p2t: "কেন তৈরি",
         p2d: "ইচ্ছা পোষণ করা আর কাজটি শেষ করার মধ্যকার ঝামেলা কমানো—এবং দৈনন্দিন জীবনে সহায়ক AI-কে জটিল নয়, সহজলভ্য করে তোলা।",
         p3t: "ভিশন",
         p3d: "এমন একজন সহায়ক, যে প্রেক্ষাপট বোঝে, সময়ের সাথে আরও কাজে আসে এবং নিজের সক্ষমতা ও সীমাবদ্ধতা নিয়ে স্বচ্ছ থাকে।",
         p4t: "দৈনন্দিন সহায়তা",
-        p4d: "সকালের নাস্তায় ছোট্ট একটি প্রশ্ন থেকে ব্যস্ত দুপুরের কাজ সাজানো—দিনভর AIRA-কে পাশে পাওয়ার জন্যই এর নকশা।"
+        p4d: "কণ্ঠে অনুরোধ করে সমর্থিত অ্যাপ খুলুন, ফোনের কন্ট্রোল বদলান, অ্যালার্ম বা টাইমারের অনুরোধ পাঠান এবং প্রয়োজনীয় অনুমতি দিলে সমর্থিত স্ক্রিন ব্যবহার করুন।"
       }
     },
 
     app: {
       eyebrow: "AIRA-র ভেতরে",
       title: "সক্ষম সহায়কের জন্য এক শান্ত ইন্টারফেস।",
-      lead: "AIRA-র ভয়েস-ভিত্তিক অভিজ্ঞতা, ব্যক্তিগত মেমোরি, স্মার্ট টাস্ক এবং সহায়ক টুলগুলো সম্পর্কে জানুন।",
+      lead: "AIRA-র লাইভ ভয়েস, ডিভাইসে wake-word সক্রিয়করণ, সমর্থিত ফোন কন্ট্রোল ও অ্যাপ লঞ্চিং সম্পর্কে জানুন। স্থায়ী মেমোরি এখনো উন্নয়নাধীন।",
       previewNote: "চিত্রণমূলক প্রিভিউ—প্রকৃত অ্যাপ স্ক্রিনশট নয়।",
       previewOf: "{total}-টির মধ্যে প্রিভিউ {n}",
       tabsLabel: "একটি ইন্টারফেস প্রিভিউ বেছে নিন",
@@ -1025,13 +1025,13 @@
         },
         tasks: {
           tab: "টাস্ক",
-          title: "পরবর্তী কাজের স্পষ্ট ছবি",
-          desc: "রিমাইন্ডার ও করণীয়গুলো সহজ তালিকায় দেখুন, যাতে পরের ধাপটি খুঁজে পেতে কষ্ট না হয়।"
+          title: "অ্যালার্ম ও টাইমারের অনুরোধ",
+          desc: "AIRA Android Clock-এ সমর্থিত অ্যালার্ম ও টাইমারের অনুরোধ পাঠাতে পারে। ফলাফল যাচাই করতে Clock খুলুন।"
         },
         memory: {
           tab: "মেমোরি",
-          title: "সাথে চলা প্রেক্ষাপট",
-          desc: "প্রয়োজনীয় তথ্য ভয়েস সেশনজুড়ে থাকে, ফলে একই কথা বারবার বলতে হয় না।"
+          title: "ব্যক্তিগত মেমোরি উন্নয়নাধীন",
+          desc: "এটি পরিকল্পিত মেমোরি ফিচারের একটি চিত্রণমূলক প্রিভিউ। বর্তমান বিল্ডে সেশনজুড়ে স্থায়ী ব্যক্তিগত মেমোরি নেই।"
         }
       },
       dlTitle: "Android-এর জন্য AIRA ডাউনলোড করুন",
@@ -1063,18 +1063,18 @@
       listening: "শুনছে…",
       voiceLine: "“আগামীকালের তালিকায় কী আছে?”",
       voiceHint: "কথা বলতে অর্বে ট্যাপ করুন",
-      tasksTitle: "আজ",
-      task1: "প্রজেক্টের নোট রিভিউ",
-      task2: "বাসায় ফোন · রাত ৮:০০",
-      task3: "সপ্তাহান্তের পরিকল্পনা লিখুন",
-      taskDone1: "সম্পন্ন",
-      taskDone2: "রিমাইন্ডার সেট",
-      taskOpen: "পরবর্তী",
+      tasksTitle: "Clock",
+      task1: "অ্যালার্ম অনুরোধ · সকাল ৭:৩০",
+      task2: "টাইমার অনুরোধ · ১৫ মিনিট",
+      task3: "যাচাই করতে Clock খুলুন",
+      taskDone1: "অনুরোধ পাঠানো",
+      taskDone2: "Clock-এ যাচাই করুন",
+      taskOpen: "Clock খুলুন",
       memoryTitle: "মেমোরি",
       mem1: "সংক্ষিপ্ত উত্তর পছন্দ",
       mem2: "সপ্তাহান্তের ট্রিপের পরিকল্পনা",
       mem3: "সন্ধ্যার রিমাইন্ডার বেশি কাজে দেয়",
-      memNote: "পরবর্তী ভয়েস সেশনের জন্য প্রেক্ষাপট প্রস্তুত"
+      memNote: "ব্যক্তিগত মেমোরি উন্নয়নাধীন"
     },
 
     pricing: {
@@ -1205,18 +1205,18 @@
     faq: {
       eyebrow: "সচরচর জিজ্ঞাসা",
       title: "প্রশ্নগুলো, সহজ ভাষায় উত্তর।",
-      lead: "ডাউনলোড বা যোগাযোগের আগে AIRA AI সম্পর্কে যা জানা দরকার।",
+      lead: "AIRA AI-এর বর্তমান সক্ষমতা, সীমাবদ্ধতা ও রিলিজ সম্পর্কে প্রয়োজনীয় তথ্য।",
       ctaTitle: "আরও কিছু জানতে চান?",
       ctaText: "যোগাযোগের মাধ্যমগুলোতে পৌঁছান বা সরাসরি ফিডব্যাক পাঠান।",
       ctaBtn: "যোগাযোগ করুন",
       items: [
         {
           q: "AIRA AI কী?",
-          a: "AIRA AI হলো Android-এর জন্য তৈরি একটি পারসোনাল AI অ্যাসিস্ট্যান্ট। ভয়েস ইন্টারঅ্যাকশন, মেমোরি, স্মার্ট টাস্ক, AI টুল, অ্যাপ লঞ্চিং ও WhatsApp সহায়তাকে এটি এক সঙ্গী-সুলভ অ্যাপে একত্র করে। সব সক্ষমতা এখনো উপলব্ধ নয়; এই সাইটে প্রতিটি ফিচারের বর্তমান অবস্থা স্পষ্টভাবে উল্লেখ করা আছে।"
+          a: "AIRA AI হলো Android-এর জন্য তৈরি একটি voice-first অ্যাসিস্ট্যান্ট। ব্যবহারকারী কণ্ঠে কথা বলেন; অ্যাপে টেক্সট চ্যাট নেই। বর্তমান সোর্সে লাইভ ভয়েস, অফলাইন wake-word, সমর্থিত ফোন কন্ট্রোল, অ্যাপ লঞ্চিং, Accessibility-সহ স্ক্রিন কন্ট্রোল এবং ব্যবহারকারী-রিভিউ করা WhatsApp কাজ রয়েছে। স্থায়ী মেমোরি ও বিস্তৃত এজেন্ট সিস্টেম উন্নয়নাধীন।"
         },
         {
           q: "AIRA AI কী কী করতে পারে?",
-          a: "এই সাইটে উল্লিখিত ফিচার অনুযায়ী, AIRA কথোপকথন চালাতে, ভয়েস ইনপুট নিতে, প্রয়োজনীয় প্রেক্ষাপট মনে রাখতে, কাজ গোছাতে, AI টুল ব্যবহার করতে, অনুরোধে সমর্থিত Android অ্যাপ খুলতে এবং WhatsApp মেসেজ তৈরি করে আপনার রিভিউ ও পাঠানোর জন্য দিতে পারে। নিউরাল এজেন্ট সিস্টেম উন্নয়নাধীন, আর স্ক্রিন ভিশন ও ভবিষ্যতের সক্ষমতাগুলো এখনো উপলব্ধ নয়।"
+          a: "AIRA কণ্ঠে করা প্রশ্নের উত্তর দিতে, চালু থাকলে ডিভাইসের wake-word শনাক্তকরণে সক্রিয় হতে, সমর্থিত ফোন কন্ট্রোল চালাতে, অ্যাপ ও URL খুলতে, Android Clock-এ অ্যালার্ম/টাইমারের অনুরোধ পাঠাতে, Accessibility চালু থাকলে সমর্থিত স্ক্রিন পড়তে ও ব্যবহার করতে এবং WhatsApp-এ খসড়া তৈরি করতে পারে। Clock-এ ফলাফল যাচাই ও মেসেজ পাঠানোর কাজ আপনাকেই করতে হবে। স্থায়ী মেমোরি ও নিউরাল এজেন্ট আর্কিটেকচার এখনো উন্নয়নাধীন।"
         },
         {
           q: "AIRA AI কি Android-এ পাওয়া যায়?",
@@ -1232,7 +1232,7 @@
         },
         {
           q: "AIRA AI ব্যবহারকারীর প্রাইভেসি কীভাবে সুরক্ষিত রাখে?",
-          a: "যাচাই না করা কোনো প্রাইভেসি দাবি আমরা করি না। এই ওয়েবসাইটে কোনো অ্যানালিটিক্স বা বিজ্ঞাপন ট্র্যাকার নেই এবং শুধু আপনার ভাষা ও মোশন পছন্দ ব্রাউজারে সংরক্ষণ করে। AIRA Android অ্যাপের পারমিশন, ডেটা হ্যান্ডলিং ও প্রাইভেসি চর্চা রিলিজের আগে আলাদাভাবে নথিভুক্ত করতে হবে; বর্তমান বিবরণের জন্য প্রাইভেসি পলিসি দেখুন।"
+          a: "বর্তমান Android সোর্স পর্যালোচনা করে প্রাইভেসি পলিসিতে ঘোষিত পারমিশন ও জানা ডেটা প্রবাহ লেখা হয়েছে। এটি সোর্স কোডের বিবরণ, সম্পূর্ণ ডিভাইস অডিট নয়। মাইক্রোফোনের অডিও এবং অনুরোধ করলে স্ক্রিনের তথ্য Google Gemini-তে পাঠানো হতে পারে। API প্রকল্প Unpaid না Paid—তার ওপর Google-এর ডেটা ব্যবহারের নিয়ম নির্ভর করে; ব্যবহারের আগে প্রাইভেসি পলিসি ও Google-এর শর্ত পড়ুন।"
         },
         {
           q: "ডেভেলপারের সাথে কীভাবে যোগাযোগ করব?",
