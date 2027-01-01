@@ -165,6 +165,11 @@ jobs:
           grep -Fq '@unknownperson999999' assets/js/config.js
           grep -Fq 'mdalamin6757189000@gmail.com' assets/js/config.js
           grep -Fq '1 January 2027' assets/js/config.js
+          grep -Fq 'id="pricing"' index.html
+          grep -Fq '1,000' index.html
+          grep -Fq '1,450' index.html
+          grep -Fq 'does not accept payments' assets/js/i18n.js
+          grep -Fq 'পেমেন্ট নেয় না' assets/js/i18n.js
           if grep -Fq '[YOUR_WEBSITE_URL]' index.html privacy.html terms.html 404.html robots.txt sitemap.xml; then
             echo "Unreplaced public website URL placeholder found."
             exit 1
@@ -190,5 +195,6 @@ jobs:
             echo "- Local HTML links, assets, and duplicate IDs: passed"
             echo "- PWA manifest and icon assets: passed"
             echo "- Public contact and site configuration: passed"
+            echo "- Bilingual pricing section and safe manual-contact purchase notice: passed"
             echo "- Public URL placeholders: none found"
           } >> "$GITHUB_STEP_SUMMARY"
