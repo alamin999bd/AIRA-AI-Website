@@ -149,7 +149,7 @@ Any static host works — no server-side code:
 - **Netlify / Cloudflare Pages / Vercel** → drag the `aira-ai` folder or connect the repo; no build command, publish directory `.`.
 - **cPanel / shared hosting** → upload everything in `aira-ai/` to `public_html`.
 - Make `404.html` the host's custom error page (GitHub Pages and Netlify pick it up automatically).
-- Serve over **HTTPS**. After deploying, set `config.siteUrl` to the final origin and replace `[YOUR_WEBSITE_URL]` in `robots.txt` and `sitemap.xml`.
+- Serve over **HTTPS**. The current `config.siteUrl`, `robots.txt`, and `sitemap.xml` already point to the deployed GitHub Pages origin; update them together only if the production domain changes.
 
 ---
 
