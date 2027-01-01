@@ -186,7 +186,9 @@ jobs:
           {
             echo "## AIRA website source checks passed"
             echo "- Required root website files: present"
-            echo "- JavaScript syntax: passed"\n            echo "- Local HTML links, assets, and duplicate IDs: passed"
+            echo "- JavaScript syntax: passed"
+            echo "- Local HTML links, assets, and duplicate IDs: passed"
+            echo "- PWA manifest and icon assets: passed"
             echo "- Public contact and site configuration: passed"
             echo "- Public URL placeholders: none found"
           } >> "$GITHUB_STEP_SUMMARY"
