@@ -25,12 +25,14 @@ jobs:
           CF_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CF_D1_ID: ${{ secrets.CLOUDFLARE_D1_DATABASE_ID }}
           AIRA_ADMIN_TOKEN: ${{ secrets.AIRA_ADMIN_TOKEN }}
+          GH_RELEASES_TOKEN: ${{ secrets.GITHUB_RELEASES_TOKEN }}
         run: |
           set -euo pipefail
           test -n "$CF_API_TOKEN" || { echo "::error::Missing CLOUDFLARE_API_TOKEN"; exit 1; }
           test -n "$CF_ACCOUNT_ID" || { echo "::error::Missing CLOUDFLARE_ACCOUNT_ID"; exit 1; }
           test -n "$CF_D1_ID" || { echo "::error::Missing CLOUDFLARE_D1_DATABASE_ID"; exit 1; }
           test "${#AIRA_ADMIN_TOKEN}" -ge 32 || { echo "::error::AIRA_ADMIN_TOKEN must be at least 32 characters"; exit 1; }
+          test -n "$GH_RELEASES_TOKEN" || { echo "::error::Missing GITHUB_RELEASES_TOKEN"; exit 1; }
 
       - name: Prepare Wrangler config
         shell: bash
@@ -40,7 +42,6 @@ jobs:
           set -euo pipefail
           sed "s/REPLACE_WITH_CLOUDFLARE_D1_DATABASE_ID/$CF_D1_ID/" backend/wrangler.toml.example > backend/wrangler.toml
           grep -Fq "$CF_D1_ID" backend/wrangler.toml
-          test ! -f backend/wrangler.toml.example || true
 
       - name: Apply D1 schema and deploy Worker
         uses: cloudflare/wrangler-action@v4
@@ -53,5 +54,7 @@ jobs:
             deploy --config wrangler.toml
           secrets: |
             ADMIN_TOKEN
+            GITHUB_RELEASES_TOKEN
         env:
           ADMIN_TOKEN: ${{ secrets.AIRA_ADMIN_TOKEN }}
+          GITHUB_RELEASES_TOKEN: ${{ secrets.GITHUB_RELEASES_TOKEN }}
