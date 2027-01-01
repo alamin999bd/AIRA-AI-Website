@@ -273,7 +273,7 @@ jobs:
           grep -Fq 'token_hash' backend/worker.js
           grep -Fq 'expires_at' backend/worker.js
           grep -Fq 'used_at IS NULL' backend/worker.js
-          grep -Fq 'The backend is source code only' backend/README.md
+          grep -Fq 'This backend is source code only' backend/README.md
           echo "Staged backend source and one-time token checks passed."
 
       - name: Check buyer contact, payment review, and download policy
