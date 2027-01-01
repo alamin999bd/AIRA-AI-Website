@@ -6,8 +6,6 @@ on:
     paths:
       - "README.md"
       - "docs/**"
-      - "backend/**"
-      - "admin/**"
       - "index.html"
       - "privacy.html"
       - "terms.html"
@@ -261,55 +259,16 @@ jobs:
           fi
           echo "Public site configuration, SEO URLs, and contact copy checks passed."
 
-      - name: Check manual Cloudflare deployment workflow
+      - name: Check that no Cloudflare backend is required
         shell: bash
         run: |
           set -euo pipefail
-          test -s .github/workflows/deploy-worker.yml
-          grep -Fq 'workflow_dispatch:' .github/workflows/deploy-worker.yml
-          grep -Fq 'cloudflare/wrangler-action@v4' .github/workflows/deploy-worker.yml
-          grep -Fq 'CLOUDFLARE_API_TOKEN' .github/workflows/deploy-worker.yml
-          grep -Fq 'CLOUDFLARE_D1_DATABASE_ID' .github/workflows/deploy-worker.yml
-          grep -Fq 'AIRA_ADMIN_TOKEN' .github/workflows/deploy-worker.yml
-          grep -Fq 'GITHUB_RELEASES_TOKEN' .github/workflows/deploy-worker.yml
-          grep -Fq 'd1 execute aira-orders --remote --file=schema.sql' .github/workflows/deploy-worker.yml
-          grep -Fq 'GITHUB_REPO = "AIRA-Private-Releases"' backend/wrangler.toml.example
-          if grep -Eiq 'r2_buckets|RELEASES\.get|R2 bucket' backend/worker.js backend/wrangler.toml.example; then
-            echo "Old R2 storage configuration remains in the GitHub-backed delivery backend."
-            exit 1
-          fi
-          echo "Manual Cloudflare + private GitHub Releases deployment checks passed."
-
-      - name: Check owner admin dashboard
-        shell: bash
-        run: |
-          set -euo pipefail
-          test -s admin/index.html
-          grep -Fq 'noindex,nofollow' admin/index.html
-          grep -Fq 'autocomplete="off"' admin/index.html
-          grep -Fq 'Authorization:"Bearer "+token' admin/index.html
-          grep -Fq 'Approve & create link' admin/index.html
-          grep -Fq 'reject' backend/worker.js
-          echo "Owner dashboard and manual rejection route checks passed."
-
-      - name: Check staged secure-delivery backend
-        shell: bash
-        run: |
-          set -euo pipefail
-          test -s backend/worker.js
-          test -s backend/schema.sql
-          test -s backend/wrangler.toml.example
-          node --check backend/worker.js
-          grep -Fq 'CREATE TABLE IF NOT EXISTS orders' backend/schema.sql
-          grep -Fq 'ADMIN_TOKEN' backend/worker.js
-          grep -Fq 'token_hash' backend/worker.js
-          grep -Fq 'expires_at' backend/worker.js
-          grep -Fq 'used_at IS NULL' backend/worker.js
-          grep -Fq 'releases/latest' backend/worker.js
-          grep -Fq 'application/octet-stream' backend/worker.js
-          grep -Fq 'GITHUB_RELEASES_TOKEN' backend/worker.js
-          grep -Fq 'This is a Cloudflare Workers + D1 + **private GitHub Releases** backend' backend/README.md
-          echo "Staged backend source and one-time token checks passed."
+          test ! -e .github/workflows/deploy-worker.yml
+          test ! -e backend/worker.js
+          test ! -e backend/wrangler.toml.example
+          test ! -e admin/index.html
+          ! grep -R -Eiq 'CLOUDFLARE_API_TOKEN|CLOUDFLARE_D1_DATABASE_ID|cloudflare/wrangler-action|workers.dev' index.html assets/js docs README.md .github/workflows/deploy-pages.yml
+          echo "Static GitHub Pages deployment has no Cloudflare setup dependency."
 
       - name: Check buyer contact, payment review, and download policy
         shell: bash
@@ -320,8 +279,9 @@ jobs:
           grep -Fq 'WhatsApp, Telegram or email' "$flow"
           grep -Fq 'bKash, Nagad' "$flow"
           grep -Fq 'transaction ID and payment screenshot privately' "$flow"
-          grep -Fq 'cannot securely receive private order submissions' "$flow"
-          grep -Fq 'No secure payment-verification/download backend is currently connected' "$flow"
+          grep -Fq 'There is no automated order database' "$flow"
+          grep -Fq 'privately sends the final APK' "$flow"
+          grep -Fq 'Cloudflare Workers, D1, R2' "$flow"
           if grep -Eiq 'Intended manual payment channel: Nagad|only after the owner supplies and approves that number for public display' "$flow"; then
             echo "Outdated Nagad-only payment instructions found."
             exit 1
