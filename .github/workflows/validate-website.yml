@@ -119,6 +119,43 @@ jobs:
           print(f"HTML integrity checks passed for {len(pages)} pages.")
           PY
 
+      - name: Validate PWA manifest and icon assets
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          import struct
+          from pathlib import Path
+
+          manifest = json.loads(Path("site.webmanifest").read_text(encoding="utf-8"))
+          description = manifest.get("description", "").lower()
+          if "voice-first" not in description or "voice interaction" not in description:
+              raise SystemExit("PWA description must accurately describe AIRA as voice-first.")
+          if "ai chat" in description or "text chat" in description:
+              raise SystemExit("PWA description must not imply text-chat functionality.")
+
+          icons = manifest.get("icons", [])
+          required = {"192x192": "assets/img/icon-192.png", "512x512": "assets/img/icon-512.png"}
+          for size, expected_path in required.items():
+              matches = [item for item in icons if item.get("sizes") == size]
+              if not matches:
+                  raise SystemExit(f"Missing PWA manifest icon declaration: {size}")
+              for item in matches:
+                  path = Path(item.get("src", ""))
+                  if not path.is_file():
+                      raise SystemExit(f"Missing PWA icon file: {path}")
+                  with path.open("rb") as image:
+                      header = image.read(24)
+                  if len(header) < 24 or header[:8] != b"\\x89PNG\\r\\n\\x1a\\n":
+                      raise SystemExit(f"Invalid PNG icon: {path}")
+                  width, height = struct.unpack(">II", header[16:24])
+                  expected = int(size.split("x")[0])
+                  if (width, height) != (expected, expected):
+                      raise SystemExit(f"Unexpected dimensions for {path}: {width}x{height}")
+
+          print("PWA manifest, voice-first metadata, and icon dimensions passed.")
+          PY
+
       - name: Check public site configuration
         shell: bash
         run: |
