@@ -4066,3 +4066,13 @@ body { position: relative; isolation: isolate; }
   .price-reference { justify-content: center; }
   .price-detail { padding: 16px; }
 }
+
+.pricing-provider-link {
+  display: inline-flex;
+  align-self: flex-start;
+  color: #a9efff;
+  font-size: .84rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.pricing-provider-link:hover { color: #ffffff; }
