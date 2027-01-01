@@ -454,7 +454,7 @@
     contact: {
       eyebrow: "Contact & Social",
       title: "Let’s talk about AIRA.",
-      lead: "Questions, ideas, bug reports, or collaboration proposals — choose the channel that works for you. Official contact details are being finalized, so the buttons below are clearly labeled as placeholders for now.",
+      lead: "Questions, ideas, bug reports, or collaboration proposals — choose the channel that works for you. WhatsApp, Telegram, and email are available contact channels. Social profile links will be added when their official URLs are confirmed.",
       whatsapp: {
         label: "WhatsApp",
         desc: "Contact the developer about AIRA, report an issue, or ask a question.",
@@ -545,7 +545,7 @@
         },
         {
           q: "How can I contact the developer?",
-          a: "Use the WhatsApp, Telegram, or email buttons in the Contact section, or send feedback through the form. Official contact details are being finalized, so those channels are currently shown as placeholders."
+          a: "Use the WhatsApp, Telegram, or email buttons in the Contact section, or send feedback through the form. WhatsApp, Telegram, and email are available contact channels."
         }
       ]
     },
@@ -612,7 +612,7 @@
       s7t: "7. Changes to this policy",
       s7p: "If this policy changes, the updated version will be posted on this page with a new effective date. Material changes should be reviewed before they take effect.",
       s8t: "8. Contact",
-      s8p: "For privacy questions, use the contact channels in the Contact section of the homepage. Official contact details are placeholders until they are added."
+      s8p: "For privacy questions, use the contact channels in the Contact section of the homepage. WhatsApp, Telegram, and email are listed in the Contact section."
     },
 
     terms: {
@@ -1100,7 +1100,7 @@
     contact: {
       eyebrow: "যোগাযোগ ও সোশ্যাল",
       title: "চলুন AIRA নিয়ে কথা বলি।",
-      lead: "প্রশ্ন, আইডিয়া, বাগ রিপোর্ট বা সহযোগিতার প্রস্তাব—আপনার পছন্দের মাধ্যমে যোগাযোগ করুন। অফিসিয়াল যোগাযোগের তথ্য চূড়ান্ত হচ্ছে, তাই নিচের বাটনগুলো আপাতত প্লেসহোল্ডার হিসেবে চিহ্নিত।",
+      lead: "প্রশ্ন, আইডিয়া, বাগ রিপোর্ট বা সহযোগিতার প্রস্তাব—আপনার পছন্দের মাধ্যমে যোগাযোগ করুন। WhatsApp, Telegram ও ইমেইলের মাধ্যমে যোগাযোগ করা যাবে। সোশ্যাল প্রোফাইলের অফিসিয়াল লিংক নিশ্চিত হলে যোগ করা হবে।",
       whatsapp: {
         label: "WhatsApp",
         desc: "AIRA নিয়ে কথা বলুন, সমস্যা জানান বা প্রশ্ন করুন।",
@@ -1191,7 +1191,7 @@
         },
         {
           q: "ডেভেলপারের সাথে কীভাবে যোগাযোগ করব?",
-          a: "Contact সেকশনের WhatsApp, Telegram বা ইমেইল বাটন ব্যবহার করুন, অথবা ফর্মের মাধ্যমে ফিডব্যাক পাঠান। অফিসিয়াল যোগাযোগের তথ্য চূড়ান্ত হচ্ছে, তাই চ্যানেলগুলো আপাতত প্লেসহোল্ডার হিসেবে দেখানো হচ্ছে।"
+          a: "Contact সেকশনের WhatsApp, Telegram বা ইমেইল বাটন ব্যবহার করুন, অথবা ফর্মের মাধ্যমে ফিডব্যাক পাঠান। WhatsApp, Telegram ও ইমেইলের মাধ্যমে যোগাযোগ করতে পারবেন।"
         }
       ]
     },
