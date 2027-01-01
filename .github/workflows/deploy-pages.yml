@@ -9,6 +9,9 @@ on:
       - "terms.html"
       - "404.html"
       - "assets/**"
+      - "site.webmanifest"
+      - "robots.txt"
+      - "sitemap.xml"
       - ".github/workflows/deploy-pages.yml"
   workflow_dispatch:
 
