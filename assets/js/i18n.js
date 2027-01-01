@@ -181,7 +181,7 @@
       chat: {
         user: "Plan a relaxed weekend in Dhaka",
         ai: "Here’s a simple two-day plan with food stops, quiet places, and time to rest.",
-        input: "Ask AIRA anything…",
+        input: "Tap to speak to AIRA",
         chip: "Context carried"
       },
       voice: {
@@ -606,7 +606,7 @@
       s4p: "WhatsApp, Telegram, email, and social media buttons open third-party services. Their privacy policies and terms apply to anything you do there. Information you choose to send through an official AIRA AI channel is handled according to the practices of the platform you use and the developer’s response process.",
       s5t: "5. AIRA Android app privacy",
       s5p: "The AIRA Android app is not distributed through this site until a verified Release APK link is supplied. Before release, this section must be completed with verified details about permissions, data collection, storage, sharing, retention, and user controls. AIRA AI does not claim privacy practices that have not been confirmed.",
-      s5ph: "[APP_PRIVACY_DETAILS]",
+      s5ph: "App-specific privacy details have not yet been published. This website does not claim what the Android app collects, processes, stores, or shares. This section will be updated after the app permissions and actual data practices are verified.",
       s6t: "6. Your choices",
       s6p: "You can clear stored language and motion preferences at any time by clearing this site’s data in your browser. You can choose not to use third-party contact links or the email-based feedback form.",
       s7t: "7. Changes to this policy",
@@ -623,7 +623,7 @@
       s1t: "1. Informational purpose",
       s1p: "This website provides information about AIRA AI, a personal AI assistant for Android. Content is provided for general information and may be updated, corrected, or changed without notice.",
       s2t: "2. Feature availability and placeholders",
-      s2p: "Feature statuses (Available, In Development, Coming Soon) describe the current plan and do not guarantee that a feature will be released on a particular date or at all. Version details, release notes, download links, screenshots, contact details, and other items marked as placeholders are not final offers or commitments.",
+      s2p: "Feature statuses (Available, In Development, Coming Soon) describe the current plan and do not guarantee that a feature will be released on a particular date or at all. Version details, release notes, download links, screenshots, social links, developer details, and other items marked as pending are not final offers or commitments.",
       s3t: "3. No pricing or payment",
       s3p: "No pricing is announced on this website, and the site does not process payments or collect billing information. Any future pricing will be published through official channels.",
       s4t: "4. Downloads and third-party services",
@@ -642,7 +642,7 @@
       s9t: "9. Changes to these terms",
       s9p: "We may update these terms as the website and product evolve. Continued use of the site after changes are posted means you accept the revised terms.",
       s10t: "10. Contact",
-      s10p: "Questions about these terms can be sent through the contact channels on the homepage. Official contact details are placeholders until they are added.",
+      s10p: "Questions about these terms can be sent through the WhatsApp, Telegram, or email contact channels listed on the homepage.",
       trademark: "Android is a trademark of Google LLC. WhatsApp is a trademark of Meta Platforms, Inc. AIRA AI is an independent product and is not affiliated with or endorsed by these companies."
     },
 
@@ -1252,13 +1252,13 @@
       s4p: "WhatsApp, Telegram, ইমেইল ও সোশ্যাল মিডিয়া বাটন তৃতীয় পক্ষের সেবা খোলে। সেখানে আপনার কার্যক্রমের জন্য সেই সেবার নিজস্ব প্রাইভেসি পলিসি ও শর্ত প্রযোজ্য। অফিসিয়াল AIRA AI চ্যানেলে আপনি যা পাঠাবেন, তা আপনার ব্যবহৃত প্ল্যাটফর্মের নীতি ও ডেভেলপারের সাড়া দেওয়ার প্রক্রিয়া অনুযায়ী সামলানো হবে।",
       s5t: "৫. AIRA Android অ্যাপের প্রাইভেসি",
       s5p: "যাচাই করা Release APK লিংক দেওয়া না হওয়া পর্যন্ত এই সাইট থেকে AIRA Android অ্যাপ বিতরণ করা হয় না। রিলিজের আগে পারমিশন, ডেটা সংগ্রহ, সংরক্ষণ, শেয়ারিং, ধরে রাখার সময় ও ব্যবহারকারীর নিয়ন্ত্রণ সম্পর্কে যাচাই করা তথ্য দিয়ে এই অংশটি পূরণ করতে হবে। যাচাই না করা কোনো প্রাইভেসি চর্চার দাবি AIRA AI করে না।",
-      s5ph: "[APP_PRIVACY_DETAILS]",
+      s5ph: "Android অ্যাপের নিজস্ব প্রাইভেসি-সংক্রান্ত বিস্তারিত এখনো প্রকাশ করা হয়নি। অ্যাপটি কী তথ্য সংগ্রহ, প্রক্রিয়া, সংরক্ষণ বা শেয়ার করে—এই ওয়েবসাইট সে বিষয়ে কোনো অনুমানভিত্তিক দাবি করছে না। অ্যাপের পারমিশন ও প্রকৃত ডেটা ব্যবহারের পদ্ধতি যাচাই করার পর এই অংশ হালনাগাদ করা হবে।",
       s6t: "৬. আপনার পছন্দ",
       s6p: "ব্রাউজারে এই সাইটের ডেটা মুছে দিয়ে যেকোনো সময় সংরক্ষিত ভাষা ও মোশন পছন্দ মুছে ফেলতে পারেন। তৃতীয় পক্ষের যোগাযোগ লিংক বা ইমেইলভিত্তিক ফিডব্যাক ফর্ম ব্যবহার না করার স্বাধীনতাও আপনার আছে।",
       s7t: "৭. এই নীতিমালার পরিবর্তন",
       s7p: "এই নীতিমালা পরিবর্তিত হলে নতুন কার্যকর তারিখসহ হালনাগাদ সংস্করণ এই পৃষ্ঠায় প্রকাশ করা হবে। গুরুত্বপূর্ণ পরিবর্তন কার্যকর হওয়ার আগে রিভিউ করা উচিত।",
       s8t: "৮. যোগাযোগ",
-      s8p: "প্রাইভেসি সংক্রান্ত প্রশ্নের জন্য হোমপেজের Contact সেকশনে দেওয়া চ্যানেলগুলো ব্যবহার করুন। অফিসিয়াল যোগাযোগের তথ্য যোগ না হওয়া পর্যন্ত সেগুলো প্লেসহোল্ডার হিসেবে থাকবে।"
+      s8p: "প্রাইভেসি সংক্রান্ত প্রশ্নের জন্য হোমপেজে দেওয়া WhatsApp, Telegram বা ইমেইল যোগাযোগের মাধ্যম ব্যবহার করুন।"
     },
 
     terms: {
@@ -1269,7 +1269,7 @@
       s1t: "১. তথ্যমূলক উদ্দেশ্য",
       s1p: "এই ওয়েবসাইট Android-এর জন্য একটি পারসোনাল AI অ্যাসিস্ট্যান্ট AIRA AI সম্পর্কে তথ্য দেয়। বিষয়বস্তু সাধারণ তথ্যের জন্য এবং নোটিশ ছাড়াই হালনাগাদ, সংশোধন বা পরিবর্তন করা হতে পারে।",
       s2t: "২. ফিচারের প্রাপ্যতা ও প্লেসহোল্ডার",
-      s2p: "ফিচারের অবস্থা (উপলব্ধ, উন্নয়নাধীন, শীঘ্রই আসছে) বর্তমান পরিকল্পনা বোঝায়; নির্দিষ্ট তারিখে বা আদৌ কোনো ফিচার প্রকাশ পাবে—তা এর নিশ্চয়তা নয়। ভার্সনের বিবরণ, রিলিজ নোট, ডাউনলোড লিংক, স্ক্রিনশট, যোগাযোগের তথ্য এবং প্লেসহোল্ডার হিসেবে চিহ্নিত অন্য বিষয়গুলো চূড়ান্ত প্রস্তাব বা অঙ্গীকার নয়।",
+      s2p: "ফিচারের অবস্থা (উপলব্ধ, উন্নয়নাধীন, শীঘ্রই আসছে) বর্তমান পরিকল্পনা বোঝায়; নির্দিষ্ট তারিখে বা আদৌ কোনো ফিচার প্রকাশ পাবে—তা এর নিশ্চয়তা নয়। ভার্সনের বিবরণ, রিলিজ নোট, ডাউনলোড লিংক, স্ক্রিনশট, সোশ্যাল লিংক, ডেভেলপার তথ্য এবং অপেক্ষমাণ হিসেবে চিহ্নিত বিষয়গুলো চূড়ান্ত প্রস্তাব বা অঙ্গীকার নয়।",
       s3t: "৩. মূল্য বা পেমেন্ট নেই",
       s3p: "এই ওয়েবসাইটে কোনো মূল্য ঘোষণা করা হয়নি এবং সাইটটি পেমেন্ট প্রক্রিয়া করে না বা বিলিং তথ্য সংগ্রহ করে না। ভবিষ্যতে মূল্য নির্ধারিত হলে অফিসিয়াল চ্যানেলে প্রকাশ করা হবে।",
       s4t: "৪. ডাউনলোড ও তৃতীয় পক্ষের সেবা",
@@ -1288,7 +1288,7 @@
       s9t: "৯. এই শর্তাবলির পরিবর্তন",
       s9p: "ওয়েবসাইট ও প্রোডাক্টের অগ্রগতির সাথে আমরা এই শর্তাবলি হালনাগাদ করতে পারি। পরিবর্তন প্রকাশের পর সাইট ব্যবহার চালিয়ে গেলে আপনি সংশোধিত শর্তাবলি মেনে নিচ্ছেন বলে ধরা হবে।",
       s10t: "১০. যোগাযোগ",
-      s10p: "এই শর্তাবলি সম্পর্কে প্রশ্ন হোমপেজের যোগাযোগ চ্যানেলে পাঠাতে পারেন। অফিসিয়াল যোগাযোগের তথ্য যোগ না হওয়া পর্যন্ত সেগুলো প্লেসহোল্ডার হিসেবে থাকবে।",
+      s10p: "এই শর্তাবলি সম্পর্কে প্রশ্ন হোমপেজে দেওয়া WhatsApp, Telegram বা ইমেইল যোগাযোগের মাধ্যমে পাঠাতে পারেন।",
       trademark: "Android হলো Google LLC-র ট্রেডমার্ক। WhatsApp হলো Meta Platforms, Inc.-র ট্রেডমার্ক। AIRA AI একটি স্বাধীন প্রোডাক্ট এবং এই কোম্পানিগুলোর সাথে সম্পর্কিত বা তাদের দ্বারা অনুমোদিত নয়।"
     },
 
