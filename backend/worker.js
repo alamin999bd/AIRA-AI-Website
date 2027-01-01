@@ -29,10 +29,17 @@ function randomToken() {
   return [...bytes].map(byte => byte.toString(16).padStart(2, "0")).join("");
 }
 
-function validAdmin(request, env) {
+async function validAdmin(request, env) {
   const supplied = request.headers.get("authorization") || "";
-  return Boolean(env.ADMIN_TOKEN && env.ADMIN_TOKEN.length >= 32 &&
-    supplied === "Bearer " + env.ADMIN_TOKEN);
+  const expected = env.ADMIN_TOKEN || "";
+  if (expected.length < 32 || supplied.length !== expected.length + 7 || !supplied.startsWith("Bearer ")) return false;
+  const left = new TextEncoder().encode(supplied.slice(7));
+  const right = new TextEncoder().encode(expected);
+  const a = new Uint8Array(await crypto.subtle.digest("SHA-256", left));
+  const b = new Uint8Array(await crypto.subtle.digest("SHA-256", right));
+  let diff = 0;
+  for (let i = 0; i < a.length; i++) diff |= a[i] ^ b[i];
+  return diff === 0;
 }
 
 async function handle(request, env) {
@@ -50,7 +57,7 @@ async function handle(request, env) {
   }
 
   if (url.pathname.startsWith("/admin/")) {
-    if (!validAdmin(request, env)) return json({ error: "Unauthorized" }, 401, cors);
+    if (!(await validAdmin(request, env))) return json({ error: "Unauthorized" }, 401, cors);
 
     if (url.pathname === "/admin/orders" && request.method === "GET") {
       const result = await env.DB.prepare(
