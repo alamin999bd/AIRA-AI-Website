@@ -1,10 +1,17 @@
-name: AIRA Website Package Check
+name: AIRA Website Source Validation
 
 on:
   push:
     branches: [main]
     paths:
-      - "AIRA-AI-Website.zip"
+      - "index.html"
+      - "privacy.html"
+      - "terms.html"
+      - "404.html"
+      - "assets/**"
+      - "site.webmanifest"
+      - "robots.txt"
+      - "sitemap.xml"
       - ".github/workflows/validate-website.yml"
   workflow_dispatch:
 
@@ -15,52 +22,48 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
+      - name: Check out website source
         uses: actions/checkout@v4
 
-      - name: Check for the website archive
-        id: archive
+      - name: Verify required website files
         shell: bash
         run: |
-          if [ ! -f "AIRA-AI-Website.zip" ]; then
-            echo "present=false" >> "$GITHUB_OUTPUT"
-            {
-              echo "## Waiting for website source archive"
-              echo "Upload `AIRA-AI-Website.zip` to the repository root. The workflow will validate it automatically."
-            } >> "$GITHUB_STEP_SUMMARY"
-            exit 0
-          fi
-          echo "present=true" >> "$GITHUB_OUTPUT"
-
-      - name: Verify archive integrity and required files
-        if: steps.archive.outputs.present == 'true'
-        shell: bash
-        run: |
-          unzip -t AIRA-AI-Website.zip
-          mkdir -p website-source
-          unzip -q AIRA-AI-Website.zip -d website-source
-          test -f website-source/aira-ai/index.html
-          test -f website-source/aira-ai/privacy.html
-          test -f website-source/aira-ai/terms.html
-          test -f website-source/aira-ai/assets/css/styles.css
-          test -f website-source/aira-ai/assets/js/app.js
-          test -f website-source/aira-ai/assets/js/config.js
-          test -f website-source/aira-ai/assets/js/i18n.js
-          test -f website-source/aira-ai/assets/js/neural.js
-          echo "Required website files are present."
+          set -euo pipefail
+          for file in index.html privacy.html terms.html 404.html assets/css/styles.css assets/js/app.js assets/js/config.js assets/js/i18n.js assets/js/neural.js site.webmanifest robots.txt sitemap.xml; do
+            test -s "$file" || { echo "Missing or empty required file: $file"; exit 1; }
+          done
+          echo "All required website files are present."
 
       - name: Check JavaScript syntax
-        if: steps.archive.outputs.present == 'true'
         shell: bash
         run: |
-          for file in website-source/aira-ai/assets/js/*.js; do
+          set -euo pipefail
+          while IFS= read -r -d '' file; do
             node --check "$file"
-          done
+          done < <(find assets/js -type f -name '*.js' -print0)
+          echo "JavaScript syntax checks passed."
+
+      - name: Check public site configuration
+        shell: bash
+        run: |
+          set -euo pipefail
+          grep -Fq 'https://alamin999bd.github.io/AIRA-AI-Website' assets/js/config.js
+          grep -Fq '+8801611983452' assets/js/config.js
+          grep -Fq '@unknownperson999999' assets/js/config.js
+          grep -Fq 'mdalamin6757189000@gmail.com' assets/js/config.js
+          grep -Fq '1 January 2027' assets/js/config.js
+          if grep -Fq '[YOUR_WEBSITE_URL]' index.html privacy.html terms.html 404.html; then
+            echo "Unreplaced public website URL placeholder found."
+            exit 1
+          fi
+          echo "Public site configuration checks passed."
 
       - name: Summarize validation
-        if: steps.archive.outputs.present == 'true'
         run: |
-          echo "## Website package checks passed" >> "$GITHUB_STEP_SUMMARY"
-          echo "- ZIP integrity: passed" >> "$GITHUB_STEP_SUMMARY"
-          echo "- Required HTML, CSS and JS files: present" >> "$GITHUB_STEP_SUMMARY"
-          echo "- JavaScript syntax: passed" >> "$GITHUB_STEP_SUMMARY"
+          {
+            echo "## AIRA website source checks passed"
+            echo "- Required root website files: present"
+            echo "- JavaScript syntax: passed"
+            echo "- Public contact and site configuration: passed"
+            echo "- Public URL placeholders: none found"
+          } >> "$GITHUB_STEP_SUMMARY"
