@@ -2,7 +2,7 @@
 
 A premium, static, bilingual (English / বাংলা) marketing website for **AIRA AI**, an Android personal AI assistant. Built with hand-written HTML, CSS and vanilla JavaScript — no frameworks, no build step, no external requests. Every visual (including the 3D neural core and neural brain) is rendered with HTML, CSS, SVG and JavaScript.
 
-> **Status:** ready to publish once the placeholders in `assets/js/config.js` (and the three URL lines in `robots.txt` / `sitemap.xml`) are replaced with verified information. Nothing on the site pretends to be finished product information.
+> **Status:** deployed on GitHub Pages. The production site URL, sitemap, robots.txt, and WhatsApp / Telegram / email contact channels are configured. Product-specific details that have not yet been verified (APK release information, app privacy practices, original app screenshots, social profile URLs, and developer profile copy) remain clearly marked or pending.
 
 ---
 
@@ -65,8 +65,7 @@ Open **`assets/js/config.js`** and replace every placeholder. A value still wrap
 
 **Also update by hand (static crawler files):**
 
-- `robots.txt` → replace `[YOUR_WEBSITE_URL]` in the `Sitemap:` line
-- `sitemap.xml` → replace all three `[YOUR_WEBSITE_URL]` occurrences
+- `robots.txt` and `sitemap.xml` already use the deployed GitHub Pages URL. Update them only if the production domain changes.
 - `privacy.html` → replace `[APP_PRIVACY_DETAILS]` inside section 5 once verified app data practices exist
 
 Placeholder tokens also appear in the HTML as initial fallback text for config-bound cells (e.g. `[APP_VERSION]`) and as page titles/meta tags; those are overwritten automatically at runtime from `config.js`, so `config.js` stays the only file you need to edit for contact, social, app, developer and legal-date values.
@@ -77,8 +76,8 @@ Placeholder tokens also appear in the HTML as initial fallback text for config-b
 - Developer card: `developer.name`, `developer.role`, `developer.bio`
 - Contact cards: `contact.whatsapp`, `contact.telegram`, `contact.email`
 - Legal pages: `legal.effectiveDate`, plus `[APP_PRIVACY_DETAILS]` inside the Privacy Policy (must be written with verified app data practices before release)
-- SEO files: `robots.txt`, `sitemap.xml`
-- `social.*` handles: the Contact section shows a "Social profiles are placeholders" note and 10 social buttons open the placeholder dialog until configured
+- SEO files: production URLs are configured in `robots.txt` and `sitemap.xml`.
+- `social.*` handles: optional social profile URLs remain unconfigured; the site identifies these as pending rather than linking to guessed profiles.
 
 All phone mockups in the App section are **illustrative interface previews** — they are labeled on-page as *"Illustrative preview — not an actual app screenshot."* Replace them with real screenshots (or keep the label) only when genuine assets exist.
 
