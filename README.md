@@ -89,11 +89,11 @@ Nothing unfinished is presented as working. Each of the 10 feature cards carries
 
 | Status | Count | Features |
 | --- | --- | --- |
-| **Available** | 7 | AI Smart Chat, Voice Assistant, AI Memory, Smart Tasks, AI Tools, App Launching, WhatsApp Assistance |
-| **In Development** | 1 | Neural Agent System (architecture preview — no release date promised) |
-| **Coming Soon** | 2 | Screen Vision, Future AI Capabilities |
+| **Available** | 7 | Voice Interaction, Offline Wake Word, Alarms & Timers, System Controls, App Launching, WhatsApp Assistance, Screen Control |
+| **In Development** | 2 | AI Memory, Neural Agent Architecture (no release date promised) |
+| **Coming Soon** | 1 | Future AI Capabilities |
 
-- **Screen Vision** is explicitly described as *not available yet* and only planned as permission-based; its neural node shows a **Coming Soon** badge, and the Vision preview markup stays hidden/illustrative.
+- **Screen Control** is available only after the user enables Android Accessibility. It reads screen element labels and performs supported interactions; sensitive fields are masked and known financial/credential apps are blocked. It is not image-based visual understanding.
 - Pricing is displayed transparently as a ৳1,000 launch offer against a ৳1,450 reference price. The site does not process payments or promise automatic APK delivery; buyers must confirm availability and verified payment instructions directly with the developer. No fake statistics, testimonials, or invented privacy guarantees.
 - The roadmap states that items are indicative, not commitments, and deliberately omits dates.
 
@@ -130,7 +130,7 @@ The original decorative `<canvas>` elements (`#hero-stars`, `#hero-neural`, `#br
 All pages reference styles and scripts with a version query, currently:
 
 ```
-assets/css/styles.css?v=20270112
+assets/css/styles.css?v=20270113
 assets/js/config.js?v=20270112
 assets/js/i18n.js?v=20270112
 assets/js/neural.js?v=20270112
@@ -182,9 +182,9 @@ All checks were run against a local HTTP server with both Android WebView (live 
 | Static audit of 4 HTML pages | 0 missing i18n keys, 0 broken local refs/anchors, 0 duplicate IDs, 0 images without `alt`, 0 unlabeled inputs, 0 empty buttons/links |
 | CSS `url()` references | 6 referenced assets, 0 missing |
 | Console / network errors | 0 console errors, 0 network errors on all four pages |
-| Feature statuses & filters | `all` 10 · `available` 7 · `dev` 1 · `soon` 2 (Vision + Future) |
+| Feature statuses & filters | `all` 10 · `available` 7 · `dev` 2 (Memory + Agent Architecture) · `soon` 1 (Future) |
 | Hero headline | "Meet AIRA AI — Your Intelligent AI Companion." (desktop 2 lines, mobile wraps cleanly; gradient line visible in both languages) |
-| Neural brain | 8 nodes clickable; node name/role/status/icon/counter, `aria-pressed`, single active node and `AiraNeural.getActive()` all update; Vision → "Coming Soon"; motion toggle stores `aira-motion` |
+| Neural brain | 8 nodes clickable; node name/role/status/icon/counter, `aria-pressed`, single active node and `AiraNeural.getActive()` all update; Screen Control status is available; motion toggle stores `aira-motion` |
 | App preview tabs | 4 tabs cycle title/desc/screen/float counter; roving tabindex + ArrowRight keyboard navigation work |
 | FAQ accordion | 7 items, single-open behaviour, `aria-expanded`/`hidden` in sync |
 | Contact placeholders | WhatsApp/Telegram/Email/social buttons open the correct dialog (icon, title, body, action link), close restores focus and removes `body.modal-open`; Escape/backdrop/second close button verified |
@@ -215,7 +215,7 @@ All checks were run against a local HTTP server with both Android WebView (live 
 
 ## 13. Legal & brand notes
 
-- `privacy.html` describes only what is true for this static website (no analytics, local storage only, feedback form prepares a local email, third-party services have their own policies, app data practices must be documented separately before release).
+- `privacy.html` describes the static website and current Android source review (permissions, local preferences/API-key storage, microphone streaming, Accessibility screen context, contacts, and Google Gemini data handling); final APK/device audit remains pending.
 - `terms.html` states feature availability is indicative, no pricing/payment is processed, AI outputs may be wrong, and includes acceptable-use, IP, disclaimer and trademark notices: *Android is a trademark of Google LLC. WhatsApp is a trademark of Meta Platforms, Inc. AIRA AI is an independent product and is not affiliated with or endorsed by these companies.*
 - Design direction drew broad inspiration from the visual polish of modern AI product websites (OpenAI, Anthropic, Midjourney, Perplexity, Runway, DeepSeek, xAI, Mistral, ElevenLabs, Adobe, Microsoft, Notion). No logos, copy, imagery, fonts or code from those brands are used, and no affiliation or endorsement is implied.
 - Fonts: **Sora**, **Manrope** and **Hind Siliguri** are distributed under the **SIL Open Font License 1.1**.
