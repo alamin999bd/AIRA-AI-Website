@@ -30,7 +30,7 @@ Opening `index.html` directly from disk also works, but a local server is recomm
 | `404.html` | Branded "lost in the network" page with helpful links |
 | `assets/css/styles.css` | Complete design system: tokens, dark navy/electric blue/cyan palette, glassmorphism, glows, responsive layouts, Bangla typography rules, reduced-motion support |
 | `assets/js/config.js` | **Single source of truth for all editable details** (contact, social, app info, developer, legal date, site URL) |
-| `assets/js/i18n.js` | English + Bangla dictionary (451 translated strings per language / 445 top-level entries incl. the 7-item FAQ array, full parity) for every page |
+| `assets/js/i18n.js` | English + Bangla dictionary (482 translated strings per language with automated key parity checks) for every page |
 | `assets/js/neural.js` | Zero-dependency SVG particle/neural renderer (`StarsScene`, `OrbScene`, `BrainScene`), exposes `window.AiraNeural` |
 | `assets/js/app.js` | Language switching, config hydration, link resolution + placeholder dialogs, accessible modal, toasts, mobile menu, scroll-spy, reveal animations, feature filters, preview tabs, neural node explorer, motion toggle, FAQ accordion, feedback form validation |
 | `assets/fonts/` | Self-hosted WOFF2 fonts: Sora (variable), Manrope (variable), Hind Siliguri 400–700 (Bangla) |
@@ -178,7 +178,7 @@ All checks were run against a local HTTP server with both Android WebView (live 
 
 | Area | Result |
 | --- | --- |
-| EN/BN dictionary parity | 451 leaf strings each (445 top-level entries incl. 7-item FAQ array), 0 missing/extra/empty |
+| EN/BN dictionary parity | 482 leaf strings each, 0 missing/extra/empty |
 | Static audit of 4 HTML pages | 0 missing i18n keys, 0 broken local refs/anchors, 0 duplicate IDs, 0 images without `alt`, 0 unlabeled inputs, 0 empty buttons/links |
 | CSS `url()` references | 6 referenced assets, 0 missing |
 | Console / network errors | 0 console errors, 0 network errors on all four pages |
