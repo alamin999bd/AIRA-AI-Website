@@ -351,7 +351,7 @@
           desc: "A focused voice space for questions, reminders, and hands-free follow-ups."
         },
         tasks: {
-          tab: "Tasks",
+          tab: "Clock",
           title: "Alarm and timer requests",
           desc: "AIRA can send supported alarm and timer requests to Android Clock. Open Clock to verify the result."
         },
@@ -383,12 +383,12 @@
       greetingSub: "How can I help today?",
       suggestion1: "Plan my evening",
       suggestion2: "Summarize a note",
-      suggestion3: "Set a reminder",
+      suggestion3: "Set an alarm",
       chatUser: "Voice assistant ready",
       chatAi: "Tap the microphone and speak to AIRA.",
       input: "Tap to speak to AIRA",
       listening: "Listening…",
-      voiceLine: "“What’s on my list for tomorrow?”",
+      voiceLine: "“Set an alarm for 7:30 AM.”",
       voiceHint: "Tap the orb to speak",
       tasksTitle: "Clock",
       task1: "Alarm request · 7:30 AM",
@@ -1025,7 +1025,7 @@
           desc: "প্রশ্ন, রিমাইন্ডার ও হাত ছাড়া ফলো-আপের জন্য গোছানো ভয়েস অভিজ্ঞতা।"
         },
         tasks: {
-          tab: "টাস্ক",
+          tab: "Clock",
           title: "অ্যালার্ম ও টাইমারের অনুরোধ",
           desc: "AIRA Android Clock-এ সমর্থিত অ্যালার্ম ও টাইমারের অনুরোধ পাঠাতে পারে। ফলাফল যাচাই করতে Clock খুলুন।"
         },
@@ -1057,12 +1057,12 @@
       greetingSub: "আজ কীভাবে সাহায্য করতে পারি?",
       suggestion1: "সন্ধ্যা সাজাও",
       suggestion2: "নোটের সারাংশ",
-      suggestion3: "রিমাইন্ডার দাও",
+      suggestion3: "অ্যালার্ম সেট করুন",
       chatUser: "ভয়েস অ্যাসিস্ট্যান্ট প্রস্তুত",
       chatAi: "মাইক্রোফোনে ট্যাপ করে AIRA-র সঙ্গে কথা বলুন।",
       input: "AIRA-র সঙ্গে কথা বলতে ট্যাপ করুন",
       listening: "শুনছে…",
-      voiceLine: "“আগামীকালের তালিকায় কী আছে?”",
+      voiceLine: "“সকাল ৭:৩০টার জন্য অ্যালার্ম সেট করো।”",
       voiceHint: "কথা বলতে অর্বে ট্যাপ করুন",
       tasksTitle: "Clock",
       task1: "অ্যালার্ম অনুরোধ · সকাল ৭:৩০",
