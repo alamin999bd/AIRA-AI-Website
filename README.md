@@ -24,7 +24,7 @@ Opening `index.html` directly from disk also works, but a local server is recomm
 
 | Page / file | Purpose |
 | --- | --- |
-| `index.html` | Home page: hero with animated neural core, 10 feature cards with status filters, interactive 3D neural brain (8 agent nodes), About, app showcase (illustrative phone mockups + preview tabs + download panel + release notes), bilingual pricing section (৳1,000 offer / ৳1,450 reference price with manual-contact safety notice), roadmap, latest updates, developer info, contact channels, feedback form, 7-question FAQ, footer |
+| `index.html` | Home page: hero with animated neural core, 10 feature cards with status filters, interactive 3D neural brain (8 agent nodes), About, app showcase (illustrative phone mockups + preview tabs + download panel + release notes), bilingual pricing section (৳1,000 offer / ৳1,450 reference price with manual-contact and Gemini API eligibility notice), roadmap, latest updates, developer info, contact channels, feedback form, 7-question FAQ, footer |
 | `privacy.html` | Privacy Policy with sticky table of contents and disclaimer |
 | `terms.html` | Terms & Conditions with sticky table of contents and disclaimer |
 | `404.html` | Branded "lost in the network" page with helpful links |
@@ -131,13 +131,13 @@ All pages reference styles and scripts with a version query, currently:
 
 ```
 assets/css/styles.css?v=20270117
-assets/js/config.js?v=20270112
-assets/js/i18n.js?v=20270112
-assets/js/neural.js?v=20270112
-assets/js/app.js?v=20270112
+assets/js/config.js?v=20270117
+assets/js/i18n.js?v=20270117
+assets/js/neural.js?v=20270117
+assets/js/app.js?v=20270117
 ```
 
-Whenever you change CSS or JS, bump `20270112` to a new value in **all four HTML files** (`index.html`, `privacy.html`, `terms.html`, `404.html`) so returning visitors get the update immediately. `config.js` holds your personal data — editing its values does not require a version bump, but if you edit it through a CDN with long caching, bump it too.
+Whenever you change CSS or JS, bump `20270117` to a new value in **all four HTML files** (`index.html`, `privacy.html`, `terms.html`, `404.html`) so returning visitors get the update immediately. `config.js` holds your personal data — editing its values does not require a version bump, but if you edit it through a CDN with long caching, bump it too.
 
 ---
 
@@ -216,7 +216,7 @@ All checks were run against a local HTTP server with both Android WebView (live 
 ## 13. Legal & brand notes
 
 - `privacy.html` describes the static website and current Android source review (permissions, local preferences/API-key storage, microphone streaming, Accessibility screen context, contacts, and Google Gemini data handling); final APK/device audit remains pending.
-- `terms.html` states feature availability is indicative, no pricing/payment is processed, AI outputs may be wrong, and includes acceptable-use, IP, disclaimer and trademark notices: *Android is a trademark of Google LLC. WhatsApp is a trademark of Meta Platforms, Inc. AIRA AI is an independent product and is not affiliated with or endorsed by these companies.*
+- `terms.html` states feature availability is indicative, no payment is processed, AI outputs may be wrong, and includes acceptable-use, IP, disclaimer and trademark notices: *Android is a trademark of Google LLC. WhatsApp is a trademark of Meta Platforms, Inc. AIRA AI is an independent product and is not affiliated with or endorsed by these companies.*
 - Design direction drew broad inspiration from the visual polish of modern AI product websites (OpenAI, Anthropic, Midjourney, Perplexity, Runway, DeepSeek, xAI, Mistral, ElevenLabs, Adobe, Microsoft, Notion). No logos, copy, imagery, fonts or code from those brands are used, and no affiliation or endorsement is implied.
 - Fonts: **Sora**, **Manrope** and **Hind Siliguri** are distributed under the **SIL Open Font License 1.1**.
 - Icons: original SVG geometry / Lucide-style shapes authored for this project.
