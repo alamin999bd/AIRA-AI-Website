@@ -328,24 +328,24 @@
           <!-- 01 · Voice Interaction · Available -->
           <article class="feature-card glass-card span-7" data-status="available" data-feature="chat" data-reveal>
             <div class="feature-top">
-              <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat"/></svg></span>
+              <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mic"/></svg></span>
               <span class="status status--available"><i aria-hidden="true"></i><span data-i18n="status.available">Available</span></span>
               <span class="feature-num" aria-hidden="true">01</span>
             </div>
             <h3 class="feature-title" data-i18n="f1.name">Voice Interaction</h3>
             <p class="feature-desc" data-i18n="f1.desc">Speak naturally to AIRA to ask questions and request supported actions. AIRA is designed around voice interaction; this app does not provide text chat.</p>
-            <div class="feature-visual fv fv-chat" aria-hidden="true">
-              <div class="chat-window">
-                <div class="chat-top">
-                  <span class="chat-avatar">A</span>
-                  <div class="chat-id"><b>AIRA</b><i>AI companion</i></div>
-                  <span class="chat-dots"><i></i><i></i><i></i></span>
-                </div>
-                <div class="bubble bubble--user"><span data-i18n="demo.chat.user">Plan a relaxed weekend in Dhaka</span></div>
-                <div class="bubble bubble--ai"><span class="ai-mark">A</span><span data-i18n="demo.chat.ai">Here’s a simple two-day plan with food stops, quiet places, and time to rest.</span></div>
-                <div class="chat-input"><span data-i18n="demo.chat.input">Ask AIRA anything…</span><span class="chat-send"><svg class="icon" viewBox="0 0 24 24"><use href="#i-arrow-up"/></svg></span></div>
+            <div class="feature-visual fv fv-voice" aria-hidden="true">
+              <div class="voice-orb">
+                <span class="voice-halo"></span>
+                <span class="voice-core"></span>
+                <span class="voice-bars">
+                  <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                </span>
               </div>
-              <span class="demo-chip demo-chip--chat"><svg class="icon" viewBox="0 0 24 24"><use href="#i-sparkle"/></svg><span data-i18n="demo.chat.chip">Context carried</span></span>
+              <div class="voice-readout">
+                <span class="voice-state"><i class="pulse-dot pulse-dot--cyan"></i><span data-i18n="demo.voice.state">Listening…</span></span>
+                <span class="voice-line" data-i18n="demo.voice.line">“Remind me to call home at 8 PM.”</span>
+              </div>
             </div>
             <div class="benefits">
               <span class="benefits-label" data-i18n="features.benefits">Why it helps</span>
@@ -853,8 +853,8 @@
             </div>
 
             <div class="preview-detail" aria-live="polite">
-              <h3 id="preview-title">Chat that keeps up</h3>
-              <p id="preview-desc">Ask naturally, build on previous messages, and move from a question to a useful answer without losing the thread.</p>
+              <h3 id="preview-title">A dashboard built around voice</h3>
+              <p id="preview-desc">See your assistant at a glance, then tap to speak and request supported actions.</p>
             </div>
 
             <p class="preview-note">
