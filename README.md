@@ -2,7 +2,7 @@
 
 A premium, static, bilingual (English / বাংলা) marketing website for **AIRA AI**, an Android personal AI assistant. Built with hand-written HTML, CSS and vanilla JavaScript — no frameworks, no build step, no external requests. Every visual (including the 3D neural core and neural brain) is rendered with HTML, CSS, SVG and JavaScript.
 
-> **Status:** deployed on GitHub Pages. The production site URL, sitemap, robots.txt, and WhatsApp / Telegram / email contact channels are configured. Product-specific details that still need final verification (public APK delivery, physical-device privacy audit, original app screenshots, social profile URLs, and developer profile copy) remain clearly marked or pending. The current Android source has been reviewed for permissions and data flows.
+> **Status:** deployed on GitHub Pages. The production site URL, sitemap, robots.txt, and WhatsApp / Telegram / email contact channels are configured. Product-specific details that still need final verification (public APK delivery, physical-device privacy audit, original app screenshots, remaining social profile URLs and developer profile copy) remain clearly marked or pending. The current Android source has been reviewed for permissions and data flows.
 
 ---
 
@@ -77,7 +77,7 @@ Placeholder tokens also appear in the HTML as initial fallback text for config-b
 - Contact cards: `contact.whatsapp`, `contact.telegram`, `contact.email`
 - Legal pages: `legal.effectiveDate` is configured. The Android privacy section is based on source review; final APK/device audit remains pending. Google Gemini API terms currently specify 18+ and professional/business use, not consumer use; review AIRA's distribution model before sale.
 - SEO files: production URLs are configured in `robots.txt` and `sitemap.xml`.
-- `social.*` handles: optional social profile URLs remain unconfigured; the site identifies these as pending rather than linking to guessed profiles.
+- `social.*` handles: GitHub is configured to the repository owner account (`alamin999bd`); X, Instagram, YouTube and LinkedIn remain unconfigured and are not guessed.
 
 All phone mockups in the App section are **illustrative interface previews** — they are labeled on-page as *"Illustrative preview — not an actual app screenshot."* Replace them with real screenshots (or keep the label) only when genuine assets exist.
 
@@ -130,14 +130,14 @@ The original decorative `<canvas>` elements (`#hero-stars`, `#hero-neural`, `#br
 All pages reference styles and scripts with a version query, currently:
 
 ```
-assets/css/styles.css?v=20270109
-assets/js/config.js?v=20270109
-assets/js/i18n.js?v=20270109
-assets/js/neural.js?v=20270109
-assets/js/app.js?v=20270109
+assets/css/styles.css?v=20270110
+assets/js/config.js?v=20270110
+assets/js/i18n.js?v=20270110
+assets/js/neural.js?v=20270110
+assets/js/app.js?v=20270110
 ```
 
-Whenever you change CSS or JS, bump `20270109` to a new value in **all four HTML files** (`index.html`, `privacy.html`, `terms.html`, `404.html`) so returning visitors get the update immediately. `config.js` holds your personal data — editing its values does not require a version bump, but if you edit it through a CDN with long caching, bump it too.
+Whenever you change CSS or JS, bump `20270110` to a new value in **all four HTML files** (`index.html`, `privacy.html`, `terms.html`, `404.html`) so returning visitors get the update immediately. `config.js` holds your personal data — editing its values does not require a version bump, but if you edit it through a CDN with long caching, bump it too.
 
 ---
 
