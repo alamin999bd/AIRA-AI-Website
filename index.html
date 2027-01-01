@@ -1,0 +1,1494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AIRA AI — Your Intelligent AI Companion | Android Personal AI Assistant</title>
+  <meta name="description" content="Meet AIRA AI, a personal AI assistant built for Android. Explore AI chat, voice, memory, smart tasks, tools, app launching, WhatsApp assistance, and what's coming next.">
+  <meta name="theme-color" content="#030712">
+  <meta name="color-scheme" content="dark">
+  <meta name="author" content="AIRA AI">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="[YOUR_WEBSITE_URL]/">
+
+  <!-- Open Graph / social previews. Replace [YOUR_WEBSITE_URL] before publishing. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AIRA AI">
+  <meta property="og:title" content="AIRA AI — Your Intelligent AI Companion">
+  <meta property="og:description" content="A personal AI assistant for Android. Explore AI chat, voice, memory, smart tasks, tools, app launching, WhatsApp assistance, and what's next.">
+  <meta property="og:url" content="[YOUR_WEBSITE_URL]/">
+  <meta property="og:image" content="[YOUR_WEBSITE_URL]/assets/img/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AIRA AI — Your Intelligent AI Companion">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="bn_BD">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AIRA AI — Your Intelligent AI Companion">
+  <meta name="twitter:description" content="A personal AI assistant for Android. Explore chat, voice, memory, smart tasks, tools, and more.">
+  <meta name="twitter:image" content="[YOUR_WEBSITE_URL]/assets/img/og-cover.png">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preload" href="assets/fonts/sora-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css?v=20270102">
+
+  <script>document.documentElement.classList.add("js");</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "[YOUR_WEBSITE_URL]/#organization",
+        "name": "AIRA AI",
+        "url": "[YOUR_WEBSITE_URL]/",
+        "logo": "[YOUR_WEBSITE_URL]/assets/img/icon-512.png",
+        "description": "AIRA AI is a personal AI assistant built for Android."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "[YOUR_WEBSITE_URL]/#website",
+        "url": "[YOUR_WEBSITE_URL]/",
+        "name": "AIRA AI",
+        "publisher": { "@id": "[YOUR_WEBSITE_URL]/#organization" },
+        "inLanguage": ["en", "bn"]
+      },
+      {
+        "@type": "MobileApplication",
+        "name": "AIRA AI",
+        "operatingSystem": "Android",
+        "applicationCategory": "UtilitiesApplication",
+        "description": "A personal AI assistant for Android with AI chat, voice, memory, smart tasks, tools, app launching, and WhatsApp assistance.",
+        "publisher": { "@id": "[YOUR_WEBSITE_URL]/#organization" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+
+  <!-- Icon sprite: every icon is original or Lucide-style geometry, stored once. -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="markGrad" x1="0" y1="1" x2="1" y2="0">
+        <stop offset="0" stop-color="#2f7dff"/><stop offset="1" stop-color="#3fe0ff"/>
+      </linearGradient>
+      <radialGradient id="markGlow" cx="50%" cy="22%" r="60%">
+        <stop offset="0" stop-color="#3fe0ff" stop-opacity=".5"/><stop offset="1" stop-color="#3fe0ff" stop-opacity="0"/>
+      </radialGradient>
+      <symbol id="i-logo" viewBox="0 0 64 64">
+        <rect x="2" y="2" width="60" height="60" rx="18" fill="#07142c"/>
+        <rect x="2" y="2" width="60" height="60" rx="18" fill="url(#markGlow)"/>
+        <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="17.25" fill="none" stroke="#7fdcff" stroke-opacity=".28" stroke-width="1.5"/>
+        <ellipse cx="32" cy="32" rx="21" ry="8.5" fill="none" stroke="#3fe0ff" stroke-opacity=".26" stroke-width="1.5" transform="rotate(-24 32 32)"/>
+        <path d="M18 46 L32 16 L46 46" fill="none" stroke="url(#markGrad)" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M24.2 36.8 H39.8" fill="none" stroke="#9af2ff" stroke-width="4.2" stroke-linecap="round"/>
+        <circle cx="32" cy="16" r="7" fill="#3fe0ff" opacity=".22"/>
+        <circle cx="32" cy="16" r="3.4" fill="#f2feff"/>
+      </symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 11l5 5 5-5M5 21h14"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.3 4.3L19 6.8"/></symbol>
+      <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2"/><path d="m8 12.2 2.7 2.7 5.3-5.5"/></symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6.5" y="5" width="4" height="14" rx="1.2" fill="currentColor" stroke="none"/><rect x="13.5" y="5" width="4" height="14" rx="1.2" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12z" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="m11 3 1.9 5.1L18 10l-5.1 1.9L11 17l-1.9-5.1L4 10l5.1-1.9z"/><path d="m18.5 14 .9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z"/></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 14.5a2.5 2.5 0 0 1-2.5 2.5H8l-5 4V5.5A2.5 2.5 0 0 1 5.5 3h13A2.5 2.5 0 0 1 21 5.5z"/><path d="M8 8.5h8M8 12h5"/></symbol>
+      <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8"/></symbol>
+      <symbol id="i-memory" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2.4"/><rect x="9.4" y="9.4" width="5.2" height="5.2" rx="1"/><path d="M9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5"/></symbol>
+      <symbol id="i-tasks" viewBox="0 0 24 24"><path d="m3 7.5 2 2 4-4M3 16.5l2 2 4-4M13 7h8M13 12h8M13 17h8"/></symbol>
+      <symbol id="i-tools" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><path d="M17 13.5v7M13.5 17h7"/></symbol>
+      <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.7"/><circle cx="12" cy="3.8" r="2"/><circle cx="4" cy="18" r="2"/><circle cx="20" cy="18" r="2"/><path d="M12 5.8V9.3M10.2 13.7 5.8 16.5M13.8 13.7l4.4 2.8"/></symbol>
+      <symbol id="i-smartphone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.6"/><path d="M10.5 18.5h3"/></symbol>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/><path d="M9 9.5c.3 2.3 2.2 4.2 4.5 4.5l1.2-1.3 1.8.7v1.4c-2.8.5-6.7-3.4-6.2-6.2h1.4l.7 1.8z" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.2 12s3.5-6.8 9.8-6.8S21.8 12 21.8 12s-3.5 6.8-9.8 6.8S2.2 12 2.2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+      <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M3 3l18 18M10.6 5.4A10.6 10.6 0 0 1 12 5.2c6.3 0 9.8 6.8 9.8 6.8a17.8 17.8 0 0 1-3.2 4.1M6.4 6.8A17 17 0 0 0 2.2 12s3.5 6.8 9.8 6.8c1.6 0 3-.4 4.3-1M9.9 9.9a3 3 0 0 0 4.2 4.2"/></symbol>
+      <symbol id="i-future" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.3"/><ellipse cx="12" cy="12" rx="9.6" ry="4.2" transform="rotate(35 12 12)"/><ellipse cx="12" cy="12" rx="9.6" ry="4.2" transform="rotate(-35 12 12)"/><circle cx="19.4" cy="5.8" r="1.4" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-3.8 8-9.8V5.2L12 2 4 5.2v7C4 18.2 12 22 12 22z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2"/><ellipse cx="12" cy="12" rx="4" ry="9.2"/><path d="M3 12h18"/></symbol>
+      <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.4 5.4 0 0 0-7.6 0L12 5.8l-1.2-1.2a5.4 5.4 0 0 0-7.6 7.6L12 21l8.8-8.8a5.4 5.4 0 0 0 0-7.6z"/></symbol>
+      <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2"/><path d="m15.6 8.4-2 5.2-5.2 2 2-5.2z"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2.5 9 4.8-9 4.8-9-4.8zM3 12.2l9 4.8 9-4.8M3 16.8l9 4.8 9-4.8"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10.5" width="16" height="10.5" rx="2.4"/><path d="M8 10.5V7.2a4 4 0 0 1 8 0v3.3M12 15v2"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7.2"/><path d="m20.5 20.5-4-4"/></symbol>
+      <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7.5 18.5 3 20l1.5-4.5z"/></symbol>
+      <symbol id="i-translate" viewBox="0 0 24 24"><path d="M4 5h10M9 3v2M6 5c.5 3.5 3 6.5 6 8M11.5 5c-.7 3.2-2.7 6-5.5 8M15 22l4.5-10L24 22M16.8 18.5h5.4"/></symbol>
+      <symbol id="i-summarize" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h8M8 9h2"/></symbol>
+      <symbol id="i-calculator" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2.4"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h.01M12 19h.01M16 19h.01" stroke-width="2.4"/></symbol>
+      <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="19" cy="12" r="1.6" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+      <symbol id="i-camera" viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3.5l2-3h5l2 3H20a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></symbol>
+      <symbol id="i-maps" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+      <symbol id="i-notes" viewBox="0 0 24 24"><path d="M15.5 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5zM15 3v6h6M8 13h8M8 17h5"/></symbol>
+      <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1.5 14h5M9.5 8h5M17.5 16h5"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2.6"/><path d="m22 7-10 6L2 7"/></symbol>
+      <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4zM22 2 11 13"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2"/><path d="M12 6.5V12l4 2.3"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+      <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2"/><path d="M12 11v6M12 7.2h.01" stroke-width="2.4"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.22-6.82-5.97 6.82H1.67l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.8 3.8 0 0 1-1.38-.9 3.8 3.8 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.72-2.13 1.38A5.9 5.9 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.13a5.9 5.9 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.9 5.9 0 0 0 2.13-1.38 5.9 5.9 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.9 5.9 0 0 0-1.38-2.13A5.9 5.9 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm7.85-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0z"/></symbol>
+      <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.51A3.02 3.02 0 0 0 .5 6.2 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.8 3.02 3.02 0 0 0 2.12 2.14c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.8zM9.55 15.57V8.43L15.82 12z"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.82-.26.82-.58v-2.04c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.1-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.08 1.84 2.82 1.31 3.5 1 .1-.77.42-1.3.76-1.6-2.66-.3-5.46-1.33-5.46-5.92 0-1.3.47-2.38 1.24-3.22-.13-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.92 1.23 3.22 0 4.6-2.8 5.61-5.48 5.91.43.37.82 1.1.82 2.22v3.29c0 .32.21.7.83.58A12 12 0 0 0 12 .3z"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" data-i18n-aria="a11y.home" aria-label="AIRA AI — home">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-logo"/></svg>
+        <span class="brand-word"><span class="brand-name">AIRA</span><span class="brand-ai">AI</span></span>
+      </a>
+
+      <nav class="primary-nav" data-i18n-aria="a11y.primaryNav" aria-label="Primary navigation">
+        <a class="nav-link" href="#features" data-i18n="nav.features">Features</a>
+        <a class="nav-link" href="#neural" data-i18n="nav.neural">Neural Core</a>
+        <a class="nav-link" href="#about" data-i18n="nav.about">About</a>
+        <a class="nav-link" href="#app" data-i18n="nav.app">App</a>
+        <a class="nav-link" href="#roadmap" data-i18n="nav.roadmap">Roadmap</a>
+        <a class="nav-link" href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a class="nav-link" href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" data-i18n-aria="a11y.langLabel" aria-label="Choose language">
+          <button class="lang-btn is-active" type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+          <button class="lang-btn" type="button" data-lang="bn" aria-pressed="false" lang="bn">বাংলা</button>
+        </div>
+        <a class="btn btn-primary btn-sm header-cta" href="#app">
+          <span data-i18n="nav.get">Get AIRA</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false" data-i18n-aria="a11y.openMenu" aria-label="Open navigation menu">
+          <svg class="icon icon-open" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-menu"/></svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile navigation drawer -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <p class="mobile-menu-label" data-i18n="a11y.primaryNav">Primary navigation</p>
+      <nav class="mobile-nav" data-i18n-aria="a11y.primaryNav" aria-label="Primary navigation">
+        <a class="mobile-link" href="#features"><span>01</span><b data-i18n="nav.features">Features</b></a>
+        <a class="mobile-link" href="#neural"><span>02</span><b data-i18n="nav.neural">Neural Core</b></a>
+        <a class="mobile-link" href="#about"><span>03</span><b data-i18n="nav.about">About</b></a>
+        <a class="mobile-link" href="#app"><span>04</span><b data-i18n="nav.app">App</b></a>
+        <a class="mobile-link" href="#roadmap"><span>05</span><b data-i18n="nav.roadmap">Roadmap</b></a>
+        <a class="mobile-link" href="#updates"><span>06</span><b data-i18n="nav.updates">Updates</b></a>
+        <a class="mobile-link" href="#faq"><span>07</span><b data-i18n="nav.faq">FAQ</b></a>
+        <a class="mobile-link" href="#contact"><span>08</span><b data-i18n="nav.contact">Contact</b></a>
+      </nav>
+      <div class="mobile-foot">
+        <div class="lang-switch lang-switch--mobile" role="group" data-i18n-aria="a11y.langLabel" aria-label="Choose language">
+          <button class="lang-btn is-active" type="button" data-lang="en" aria-pressed="true" lang="en">English</button>
+          <button class="lang-btn" type="button" data-lang="bn" aria-pressed="false" lang="bn">বাংলা</button>
+        </div>
+        <a class="btn btn-primary btn-block" href="#app">
+          <span data-i18n="hero.download">Download AIRA</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-download"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ================================ HERO ================================ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="hero-glow hero-glow--a"></div>
+        <div class="hero-glow hero-glow--b"></div>
+        <canvas id="hero-stars" class="hero-stars" aria-hidden="true"></canvas>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow"><span class="pulse-dot" aria-hidden="true"></span><span data-i18n="hero.eyebrow">Personal AI assistant · Built for Android</span></p>
+          <h1 class="hero-title" id="hero-title">
+            <span class="hero-line"><span data-i18n="hero.titleA">Meet AIRA AI —</span></span>
+            <span class="hero-line"><span class="grad-text" data-i18n="hero.titleB">Your Intelligent AI Companion.</span></span>
+          </h1>
+          <p class="hero-sub" data-i18n="hero.subtitle">AIRA AI brings conversation, voice, memory, and everyday task support into one focused Android experience — so you can think, plan, and get things done with less friction.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#features">
+              <span data-i18n="hero.explore">Explore Features</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+            </a>
+            <a class="btn btn-glass btn-lg" href="#app">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-download"/></svg>
+              <span data-i18n="hero.download">Download AIRA</span>
+            </a>
+            <a class="btn btn-quiet btn-lg" href="#contact">
+              <span data-i18n="hero.contact">Contact Us</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            </a>
+          </div>
+
+          <ul class="hero-meta" role="list">
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check-circle"/></svg><span data-i18n="hero.meta1">Android-first</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check-circle"/></svg><span data-i18n="hero.meta2">Voice + text</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check-circle"/></svg><span data-i18n="hero.meta3">Memory-aware</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="false">
+          <div class="stage-card">
+            <div class="stage-top">
+              <span class="stage-label"><span class="pulse-dot pulse-dot--cyan" aria-hidden="true"></span><span data-i18n="hero.stageLabel">AIRA Neural Core</span></span>
+              <span class="stage-code">AIRA · 01</span>
+            </div>
+            <div class="stage-canvas-wrap" id="hero-stage" role="img" aria-label="Animated 3D neural core with glowing blue connections">
+              <div class="core-halo" aria-hidden="true"></div>
+              <div class="orbit-ring orbit-ring--1" aria-hidden="true"></div>
+              <div class="orbit-ring orbit-ring--2" aria-hidden="true"></div>
+              <div class="orbit-ring orbit-ring--3" aria-hidden="true"></div>
+              <canvas id="hero-neural" class="stage-canvas" aria-hidden="true"></canvas>
+              <span class="float-chip float-chip--voice"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mic"/></svg><span data-i18n="hero.chipVoice">Voice</span><i class="chip-dot"></i></span>
+              <span class="float-chip float-chip--memory"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-memory"/></svg><span data-i18n="hero.chipMemory">Memory</span><i class="chip-dot"></i></span>
+              <span class="float-chip float-chip--tools"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tools"/></svg><span data-i18n="hero.chipTools">Tools</span><i class="chip-dot"></i></span>
+              <span class="float-chip float-chip--tasks"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tasks"/></svg><span data-i18n="hero.chipTasks">Tasks</span><i class="chip-dot"></i></span>
+            </div>
+            <div class="stage-bottom">
+              <span class="stage-hint" data-i18n="hero.stageHint">A living network of capability</span>
+              <span class="stage-signal" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+            </div>
+          </div>
+          <div class="scroll-cue" aria-hidden="true">
+            <span class="scroll-mouse"><i></i></span>
+            <span data-i18n="hero.scroll">Scroll to explore</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capability ticker (decorative, duplicates hidden from assistive tech) -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span data-i18n="hero.ticker.chat">AI Smart Chat</span><i>✦</i>
+        <span data-i18n="hero.ticker.voice">Voice Assistant</span><i>✦</i>
+        <span data-i18n="hero.ticker.memory">AI Memory</span><i>✦</i>
+        <span data-i18n="hero.ticker.tasks">Smart Tasks</span><i>✦</i>
+        <span data-i18n="hero.ticker.tools">AI Tools</span><i>✦</i>
+        <span data-i18n="hero.ticker.apps">App Launching</span><i>✦</i>
+        <span data-i18n="hero.ticker.whatsapp">WhatsApp Assistance</span><i>✦</i>
+        <span data-i18n="hero.ticker.vision">Screen Vision — Coming Soon</span><i>✦</i>
+        <span data-i18n="hero.ticker.chat">AI Smart Chat</span><i>✦</i>
+        <span data-i18n="hero.ticker.voice">Voice Assistant</span><i>✦</i>
+        <span data-i18n="hero.ticker.memory">AI Memory</span><i>✦</i>
+        <span data-i18n="hero.ticker.tasks">Smart Tasks</span><i>✦</i>
+        <span data-i18n="hero.ticker.tools">AI Tools</span><i>✦</i>
+        <span data-i18n="hero.ticker.apps">App Launching</span><i>✦</i>
+        <span data-i18n="hero.ticker.whatsapp">WhatsApp Assistance</span><i>✦</i>
+        <span data-i18n="hero.ticker.vision">Screen Vision — Coming Soon</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============================== FEATURES ============================== -->
+    <section class="section features" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span data-i18n="features.eyebrow">Capabilities</span></p>
+            <h2 class="section-title" id="features-title" data-i18n="features.title">One companion. Many ways to move your day forward.</h2>
+          </div>
+          <p class="section-lead" data-i18n="features.lead">From a quick question to a multi-step task, AIRA is designed to work across the moments that fill your day. Every feature is clearly labeled by its current status.</p>
+        </div>
+
+        <div class="features-toolbar" data-reveal>
+          <div class="filter-group" role="group" data-i18n-aria="features.filterLabel" aria-label="Filter features by availability">
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true"><span data-i18n="features.all">All features</span><span class="filter-count" data-count="10">10</span></button>
+            <button class="filter-btn" type="button" data-filter="available" aria-pressed="false"><i class="status-dot status-dot--available" aria-hidden="true"></i><span data-i18n="status.available">Available</span><span class="filter-count" data-count="7">7</span></button>
+            <button class="filter-btn" type="button" data-filter="dev" aria-pressed="false"><i class="status-dot status-dot--dev" aria-hidden="true"></i><span data-i18n="status.dev">In Development</span><span class="filter-count" data-count="1">1</span></button>
+            <button class="filter-btn" type="button" data-filter="soon" aria-pressed="false"><i class="status-dot status-dot--soon" aria-hidden="true"></i><span data-i18n="status.soon">Coming Soon</span><span class="filter-count" data-count="2">2</span></button>
+          </div>
+          <p class="filter-status" id="filter-status" role="status" aria-live="polite" data-i18n="features.showing">Showing 10 of 10 features</p>
+        </div>
+
+        <div class="features-grid" id="features-grid">
+          <!-- 01 · AI Smart Chat · Available -->
+          <article class="feature-card glass-card span-7" data-status="available" data-feature="chat" data-reveal>
+            <div class="feature-top">
+              <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat"/></svg></span>
+              <span class="status status--available"><i aria-hidden="true"></i><span data-i18n="status.available">Available</span></span>
+              <span class="feature-num" aria-hidden="true">01</span>
+            </div>
+            <h3 class="feature-title" data-i18n="f1.name">AI Smart Chat</h3>
+            <p class="feature-desc" data-i18n="f1.desc">Ask questions, brainstorm ideas, draft text, or think through a problem in a natural conversation. AIRA keeps the exchange focused and easy to follow, from a single question to a longer discussion.</p>
+            <div class="feature-visual fv fv-chat" aria-hidden="true">
+              <div class="chat-window">
+                <div class="chat-top">
+                  <span class="chat-avatar">A</span>
+                  <div class="chat-id"><b>AIRA</b><i>AI companion</i></div>
+                  <span class="chat-dots"><i></i><i></i><i></i></span>
+                </div>
+                <div class="bubble bubble--user"><span data-i18n="demo.chat.user">Plan a relaxed weekend in Dhaka</span></div>
+                <div class="bubble bubble--ai"><span class="ai-mark">A</span><span data-i18n="demo.chat.ai">Here’s a simple two-day plan with food stops, quiet places, and time to rest.</span></div>
+                <div class="chat-input"><span data-i18n="demo.chat.input">Ask AIRA anything…</span><span class="chat-send"><svg class="icon" viewBox="0 0 24 24"><use href="#i-arrow-up"/></svg></span></div>
+              </div>
+              <span class="demo-chip demo-chip--chat"><svg class="icon" viewBox="0 0 24 24"><use href="#i-sparkle"/></svg><span data-i18n="demo.chat.chip">Context carried</span></span>
+            </div>
+            <div class="benefits">
+              <span class="benefits-label" data-i18n="features.benefits">Why it helps</span>
+              <ul role="list">
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f1.b1">Clear, context-aware replies</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f1.b2">Help with writing, learning, and planning</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f1.b3">A conversation that follows your flow</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 02 · Voice Assistant · Available -->
+          <article class="feature-card glass-card span-5" data-status="available" data-feature="voice" data-reveal style="--reveal-delay:80ms">
+            <div class="feature-top">
+              <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mic"/></svg></span>
+              <span class="status status--available"><i aria-hidden="true"></i><span data-i18n="status.available">Available</span></span>
+              <span class="feature-num" aria-hidden="true">02</span>
+            </div>
+            <h3 class="feature-title" data-i18n="f2.name">Voice Assistant</h3>
+            <p class="feature-desc" data-i18n="f2.desc">Talk to AIRA when typing is not convenient. Use your voice to ask a question, set something in motion, or continue a conversation while your hands are busy.</p>
+            <div class="feature-visual fv fv-voice" aria-hidden="true">
+              <div class="voice-orb">
+                <span class="voice-halo"></span>
+                <span class="voice-core"></span>
+                <span class="voice-bars">
+                  <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                </span>
+              </div>
+              <div class="voice-readout">
+                <span class="voice-state"><i class="pulse-dot pulse-dot--cyan"></i><span data-i18n="demo.voice.state">Listening…</span></span>
+                <span class="voice-line" data-i18n="demo.voice.line">“Remind me to call home at 8 PM.”</span>
+              </div>
+            </div>
+            <div class="benefits">
+              <span class="benefits-label" data-i18n="features.benefits">Why it helps</span>
+              <ul role="list">
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f2.b1">Hands-free questions and follow-ups</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f2.b2">A faster way to capture a thought</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f2.b3">Switch between speaking and typing</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 03 · AI Memory · Available -->
+          <article class="feature-card glass-card span-4" data-status="available" data-feature="memory" data-reveal>
+            <div class="feature-top">
+              <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-memory"/></svg></span>
+              <span class="status status--available"><i aria-hidden="true"></i><span data-i18n="status.available">Available</span></span>
+              <span class="feature-num" aria-hidden="true">03</span>
+            </div>
+            <h3 class="feature-title" data-i18n="f3.name">AI Memory</h3>
+            <p class="feature-desc" data-i18n="f3.desc">Keep useful context available across conversations. AIRA can hold onto details you choose to share, so you spend less time repeating yourself and more time moving forward.</p>
+            <div class="feature-visual fv fv-memory" aria-hidden="true">
+              <div class="memory-stack">
+                <div class="memory-item"><span class="memory-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-user"/></svg></span><span data-i18n="demo.memory.m1">Prefers short, clear answers</span></div>
+                <div class="memory-item"><span class="memory-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-code"/></svg></span><span data-i18n="demo.memory.m2">Working on an Android app</span></div>
+                <div class="memory-item"><span class="memory-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-clock"/></svg></span><span data-i18n="demo.memory.m3">Evening reminders work best</span></div>
+              </div>
+              <div class="memory-spine"><i></i><i></i><i></i><span class="memory-node"></span></div>
+              <span class="fv-tag fv-tag--ok"><i class="pulse-dot"></i><span data-i18n="demo.memory.tag">Context ready</span></span>
+            </div>
+            <div class="benefits">
+              <span class="benefits-label" data-i18n="features.benefits">Why it helps</span>
+              <ul role="list">
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f3.b1">Less repetition across chats</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f3.b2">Personal context that stays useful</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f3.b3">Built to support continuity</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 04 · Smart Tasks · Available -->
+          <article class="feature-card glass-card span-4" data-status="available" data-feature="tasks" data-reveal style="--reveal-delay:80ms">
+            <div class="feature-top">
+              <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tasks"/></svg></span>
+              <span class="status status--available"><i aria-hidden="true"></i><span data-i18n="status.available">Available</span></span>
+              <span class="feature-num" aria-hidden="true">04</span>
+            </div>
+            <h3 class="feature-title" data-i18n="f4.name">Smart Tasks</h3>
+            <p class="feature-desc" data-i18n="f4.desc">Turn intentions into action. AIRA helps you organize reminders, break down to-dos, and keep track of the small things that matter during a busy day.</p>
+            <div class="feature-visual fv fv-tasks" aria-hidden="true">
+              <div class="task-list">
+                <div class="task-row is-done"><span class="task-check"><svg class="icon" viewBox="0 0 24 24"><use href="#i-check"/></svg></span><span class="task-label" data-i18n="demo.tasks.t1">Review project notes</span><span class="task-state" data-i18n="demo.tasks.done">Done</span></div>
+                <div class="task-row is-done"><span class="task-check"><svg class="icon" viewBox="0 0 24 24"><use href="#i-check"/></svg></span><span class="task-label" data-i18n="demo.tasks.t2">Reminder · 8:00 PM</span><span class="task-state" data-i18n="demo.tasks.done">Done</span></div>
+                <div class="task-row is-next"><span class="task-check"></span><span class="task-label" data-i18n="demo.tasks.t3">Plan tomorrow’s top three</span><span class="task-state" data-i18n="demo.tasks.next">Next</span></div>
+              </div>
+            </div>
+            <div class="benefits">
+              <span class="benefits-label" data-i18n="features.benefits">Why it helps</span>
+              <ul role="list">
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f4.b1">Reminders and to-dos in one place</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f4.b2">Break bigger goals into next steps</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f4.b3">Spend less energy keeping track</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 05 · AI Tools · Available -->
+          <article class="feature-card glass-card span-4" data-status="available" data-feature="tools" data-reveal style="--reveal-delay:160ms">
+            <div class="feature-top">
+              <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tools"/></svg></span>
+              <span class="status status--available"><i aria-hidden="true"></i><span data-i18n="status.available">Available</span></span>
+              <span class="feature-num" aria-hidden="true">05</span>
+            </div>
+            <h3 class="feature-title" data-i18n="f5.name">AI Tools</h3>
+            <p class="feature-desc" data-i18n="f5.desc">Go beyond a single reply. AIRA brings useful tools into the conversation — from searching and summarizing to translating and drafting — so one request can lead to a finished result.</p>
+            <div class="feature-visual fv fv-tools" aria-hidden="true">
+              <div class="tool-grid">
+                <div class="tool-tile"><span class="tool-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-search"/></svg></span><span data-i18n="demo.tools.search">Search</span></div>
+                <div class="tool-tile"><span class="tool-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-pen"/></svg></span><span data-i18n="demo.tools.write">Write</span></div>
+                <div class="tool-tile"><span class="tool-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-translate"/></svg></span><span data-i18n="demo.tools.translate">Translate</span></div>
+                <div class="tool-tile"><span class="tool-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-summarize"/></svg></span><span data-i18n="demo.tools.summarize">Summarize</span></div>
+                <div class="tool-tile"><span class="tool-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-calculator"/></svg></span><span data-i18n="demo.tools.calculate">Calculate</span></div>
+                <div class="tool-tile"><span class="tool-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-more"/></svg></span><span data-i18n="demo.tools.more">More</span></div>
+              </div>
+            </div>
+            <div class="benefits">
+              <span class="benefits-label" data-i18n="features.benefits">Why it helps</span>
+              <ul role="list">
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f5.b1">Purpose-built helpers on demand</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f5.b2">Fewer app switches mid-task</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f5.b3">From question to finished output</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 06 · Neural Agent System · In Development -->
+          <article class="feature-card glass-card span-5 feature-card--dev" data-status="dev" data-feature="neural" data-reveal>
+            <div class="feature-top">
+              <span class="feature-icon feature-icon--dev"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-network"/></svg></span>
+              <span class="status status--dev"><i aria-hidden="true"></i><span data-i18n="status.dev">In Development</span></span>
+              <span class="feature-num" aria-hidden="true">06</span>
+            </div>
+            <h3 class="feature-title" data-i18n="f6.name">Neural Agent System</h3>
+            <p class="feature-desc" data-i18n="f6.desc">AIRA’s agent layer is being built to coordinate specialized capabilities — conversation, voice, memory, tasks, tools, apps, and messaging — around a single goal. It is shown here as a transparent architecture preview, not a finished release.</p>
+            <div class="feature-visual fv fv-neural" aria-hidden="true">
+              <span class="fv-tag fv-tag--dev"><i class="pulse-dot pulse-dot--amber"></i><span data-i18n="f6.tag">Architecture preview</span></span>
+              <div class="mini-neural">
+                <svg class="mini-graph" viewBox="0 0 440 200" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="miniEdge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3fe0ff" stop-opacity=".15"/><stop offset=".5" stop-color="#66c7ff" stop-opacity=".8"/><stop offset="1" stop-color="#3b82ff" stop-opacity=".15"/></linearGradient>
+                    <radialGradient id="miniCore" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#3fe0ff" stop-opacity=".95"/><stop offset=".5" stop-color="#2f7dff" stop-opacity=".45"/><stop offset="1" stop-color="#2f7dff" stop-opacity="0"/></radialGradient>
+                  </defs>
+                  <g fill="none" stroke="url(#miniEdge)" stroke-width="1.3" stroke-dasharray="5 7">
+                    <path d="M220 100 78 44"/><path d="M220 100 356 38"/><path d="M220 100 44 132"/><path d="M220 100 398 126"/><path d="M220 100 132 172"/><path d="M220 100 304 174"/>
+                  </g>
+                  <circle cx="220" cy="100" r="72" fill="url(#miniCore)"/>
+                  <g fill="#08172f" stroke="#63d9ff" stroke-width="1.6">
+                    <circle cx="78" cy="44" r="13"/><circle cx="356" cy="38" r="13"/><circle cx="44" cy="132" r="13"/><circle cx="398" cy="126" r="13"/><circle cx="132" cy="172" r="13"/><circle cx="304" cy="174" r="13"/>
+                  </g>
+                  <g fill="#b9f3ff">
+                    <circle cx="78" cy="44" r="3"/><circle cx="356" cy="38" r="3"/><circle cx="44" cy="132" r="3"/><circle cx="398" cy="126" r="3"/><circle cx="132" cy="172" r="3"/><circle cx="304" cy="174" r="3"/>
+                  </g>
+                </svg>
+                <span class="mini-core"><span>A</span></span>
+              </div>
+            </div>
+            <div class="benefits">
+              <span class="benefits-label" data-i18n="features.benefits">Why it helps</span>
+              <ul role="list">
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f6.b1">Shared context across capabilities</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f6.b2">Coordinated, goal-focused workflows</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f6.b3">Designed for transparent handoffs</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 07 · App Launching · Available -->
+          <article class="feature-card glass-card span-3" data-status="available" data-feature="apps" data-reveal style="--reveal-delay:80ms">
+            <div class="feature-top">
+              <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-smartphone"/></svg></span>
+              <span class="status status--available"><i aria-hidden="true"></i><span data-i18n="status.available">Available</span></span>
+              <span class="feature-num" aria-hidden="true">07</span>
+            </div>
+            <h3 class="feature-title" data-i18n="f7.name">App Launching</h3>
+            <p class="feature-desc" data-i18n="f7.desc">Move from intent to the right app with less tapping. AIRA can open supported Android applications when you ask, helping you get to the screen you need without hunting through your home screen.</p>
+            <div class="feature-visual fv fv-apps" aria-hidden="true">
+              <div class="app-grid">
+                <div class="app-tile is-opening"><span class="app-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-phone"/></svg></span><span data-i18n="demo.apps.phone">Phone</span><em class="app-opening" data-i18n="demo.apps.opening">Opening…</em></div>
+                <div class="app-tile"><span class="app-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-camera"/></svg></span><span data-i18n="demo.apps.camera">Camera</span></div>
+                <div class="app-tile"><span class="app-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-maps"/></svg></span><span data-i18n="demo.apps.maps">Maps</span></div>
+                <div class="app-tile"><span class="app-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-music"/></svg></span><span data-i18n="demo.apps.music">Music</span></div>
+                <div class="app-tile"><span class="app-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-notes"/></svg></span><span data-i18n="demo.apps.notes">Notes</span></div>
+                <div class="app-tile"><span class="app-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-settings"/></svg></span><span data-i18n="demo.apps.settings">Settings</span></div>
+              </div>
+            </div>
+            <div class="benefits">
+              <span class="benefits-label" data-i18n="features.benefits">Why it helps</span>
+              <ul role="list">
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f7.b1">Open supported apps by request</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f7.b2">Fewer taps to get started</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f7.b3">Useful when your hands are full</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 08 · WhatsApp Assistance · Available -->
+          <article class="feature-card glass-card span-4" data-status="available" data-feature="whatsapp" data-reveal style="--reveal-delay:160ms">
+            <div class="feature-top">
+              <span class="feature-icon feature-icon--green"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-whatsapp"/></svg></span>
+              <span class="status status--available"><i aria-hidden="true"></i><span data-i18n="status.available">Available</span></span>
+              <span class="feature-num" aria-hidden="true">08</span>
+            </div>
+            <h3 class="feature-title" data-i18n="f8.name">WhatsApp Assistance</h3>
+            <p class="feature-desc" data-i18n="f8.desc">Ask AIRA to prepare a message, then let it open WhatsApp so you can review the text and choose to send it yourself. AIRA helps with the drafting — you stay in control of the send button.</p>
+            <div class="feature-visual fv fv-whatsapp" aria-hidden="true">
+              <div class="wa-card">
+                <div class="wa-head">
+                  <span class="wa-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-whatsapp"/></svg></span>
+                  <div class="wa-title"><b data-i18n="demo.whatsapp.title">Message draft</b><i data-i18n="demo.whatsapp.sub">Ready for your review</i></div>
+                  <span class="wa-badge"><i class="pulse-dot"></i></span>
+                </div>
+                <div class="wa-bubble" data-i18n="demo.whatsapp.bubble">Hi! I’d like to confirm tomorrow’s appointment at 5 PM.</div>
+                <div class="wa-foot">
+                  <span class="wa-review"><svg class="icon" viewBox="0 0 24 24"><use href="#i-check"/></svg><span data-i18n="demo.whatsapp.review">Review first</span></span>
+                  <span class="wa-open" data-i18n="demo.whatsapp.open">Open WhatsApp ↗</span>
+                </div>
+              </div>
+            </div>
+            <div class="benefits">
+              <span class="benefits-label" data-i18n="features.benefits">Why it helps</span>
+              <ul role="list">
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f8.b1">Clear, ready-to-review message drafts</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f8.b2">A smooth handoff into WhatsApp</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f8.b3">You review and send manually</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 09 · Screen Vision · Coming Soon -->
+          <article class="feature-card glass-card span-6 feature-card--soon" data-status="soon" data-feature="vision" data-reveal>
+            <div class="feature-top">
+              <span class="feature-icon feature-icon--soon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-eye"/></svg></span>
+              <span class="status status--soon"><i aria-hidden="true"></i><span data-i18n="status.soon">Coming Soon</span></span>
+              <span class="feature-num" aria-hidden="true">09</span>
+            </div>
+            <h3 class="feature-title" data-i18n="f9.name">Screen Vision</h3>
+            <p class="feature-desc" data-i18n="f9.desc">Planned as a permission-based way for AIRA to understand what is on your screen and help with the context in front of you. Screen Vision is not available yet; it will only be introduced with explicit permission once the capability is ready.</p>
+            <div class="feature-visual fv fv-vision" aria-hidden="true">
+              <div class="vision-phone">
+                <div class="vision-notch"></div>
+                <div class="vision-row"><span class="vb vb--sm"></span><span class="vb vb--lg"></span></div>
+                <div class="vision-card"><span class="vb vb--md"></span><span class="vb vb--lg"></span><span class="vb vb--sm"></span></div>
+                <div class="vision-card"><span class="vb vb--sm"></span><span class="vb vb--md"></span></div>
+                <div class="vision-row"><span class="vb vb--lg"></span><span class="vb vb--sm"></span></div>
+                <span class="scan-line"></span>
+                <div class="vision-lock"><span class="vision-lock-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-eye-off"/></svg></span><span data-i18n="demo.vision.lock">Not active yet</span></div>
+              </div>
+              <div class="vision-side">
+                <span class="vision-orbit"><svg class="icon" viewBox="0 0 24 24"><use href="#i-lock"/></svg></span>
+                <span class="vision-side-label" data-i18n="demo.vision.note">Coming Soon</span>
+                <span class="vision-side-line"></span>
+                <span class="vision-side-line vision-side-line--short"></span>
+              </div>
+            </div>
+            <div class="benefits">
+              <span class="benefits-label" data-i18n="features.benefits">Why it helps</span>
+              <ul role="list">
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f9.b1">Understand on-screen context (planned)</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f9.b2">Permission-based by design (planned)</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f9.b3">No access today — not enabled</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 10 · Future AI Capabilities · Coming Soon (exploratory) -->
+          <article class="feature-card glass-card span-6 feature-card--soon" data-status="soon" data-feature="future" data-reveal style="--reveal-delay:80ms">
+            <div class="feature-top">
+              <span class="feature-icon feature-icon--soon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-future"/></svg></span>
+              <span class="status status--soon"><i aria-hidden="true"></i><span data-i18n="status.soon">Coming Soon</span></span>
+              <span class="feature-num" aria-hidden="true">10</span>
+            </div>
+            <h3 class="feature-title" data-i18n="f10.name">Future AI Capabilities</h3>
+            <p class="feature-desc" data-i18n="f10.desc">AIRA is a product in motion. The road ahead explores richer multimodal understanding, more proactive help, deeper automation, and smarter on-device experiences. These are exploratory directions, not released features or dated promises.</p>
+            <div class="feature-visual fv fv-future" aria-hidden="true">
+              <span class="future-orbit-ring" aria-hidden="true"></span>
+              <div class="future-grid">
+                <div class="future-item"><span class="future-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-layers"/></svg></span><span data-i18n="demo.future.c1">Multimodal understanding</span></div>
+                <div class="future-item"><span class="future-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-bolt"/></svg></span><span data-i18n="demo.future.c2">Proactive assistance</span></div>
+                <div class="future-item"><span class="future-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-network"/></svg></span><span data-i18n="demo.future.c3">Deeper automation</span></div>
+                <div class="future-item"><span class="future-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-memory"/></svg></span><span data-i18n="demo.future.c4">On-device intelligence</span></div>
+              </div>
+              <span class="fv-tag fv-tag--soon"><svg class="icon" viewBox="0 0 24 24"><use href="#i-compass"/></svg><span data-i18n="demo.future.tag">Exploratory roadmap</span></span>
+            </div>
+            <div class="benefits">
+              <span class="benefits-label" data-i18n="features.benefits">Why it helps</span>
+              <ul role="list">
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f10.b1">Multimodal understanding</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f10.b2">More proactive assistance</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="f10.b3">Deeper everyday automation</span></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <p class="features-legend" data-reveal>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-info"/></svg>
+          <span data-i18n="features.legend">Availability note: features marked In Development or Coming Soon are not yet fully available. Feature availability may vary by app version and region.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================== NEURAL CORE ============================== -->
+    <section class="section neural-section" id="neural" aria-labelledby="neural-title">
+      <div class="neural-bg" aria-hidden="true">
+        <div class="neural-aurora neural-aurora--a"></div>
+        <div class="neural-aurora neural-aurora--b"></div>
+        <div class="neural-grid"></div>
+      </div>
+      <div class="container">
+        <div class="section-head section-head--wide" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span data-i18n="neural.eyebrow">Neural Core</span></p>
+            <h2 class="section-title" id="neural-title" data-i18n="neural.title">A living map of your AI companion.</h2>
+          </div>
+          <p class="section-lead" data-i18n="neural.lead">Eight capability nodes, one connected core. Explore how AIRA’s assistant architecture brings conversation, voice, memory, tasks, tools, apps, messaging, and future vision together. Tap a node to see what it does.</p>
+        </div>
+
+        <div class="neural-layout">
+          <div class="brain-stage" id="brain-stage" data-reveal>
+            <canvas id="brain-neural" class="brain-canvas" aria-hidden="true"></canvas>
+            <div class="brain-aura" aria-hidden="true"></div>
+            <div class="brain-core-badge" aria-hidden="true"><span class="brain-core-ring"></span><b>A</b><i>AIRA CORE</i></div>
+
+            <button class="agent-node agent-node--1 is-active" type="button" data-agent="chat" data-index="0" aria-pressed="true">
+              <span class="agent-node-ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat"/></svg></span>
+              <span class="agent-node-text"><b data-i18n="agents.chat.role">AI Smart Chat</b><i><span class="status-dot status-dot--available" aria-hidden="true"></span><span data-i18n="status.available">Available</span></i></span>
+            </button>
+            <button class="agent-node agent-node--2" type="button" data-agent="voice" data-index="1" aria-pressed="false">
+              <span class="agent-node-ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mic"/></svg></span>
+              <span class="agent-node-text"><b data-i18n="agents.voice.role">Voice Assistant</b><i><span class="status-dot status-dot--available" aria-hidden="true"></span><span data-i18n="status.available">Available</span></i></span>
+            </button>
+            <button class="agent-node agent-node--3" type="button" data-agent="memory" data-index="2" aria-pressed="false">
+              <span class="agent-node-ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-memory"/></svg></span>
+              <span class="agent-node-text"><b data-i18n="agents.memory.role">AI Memory</b><i><span class="status-dot status-dot--available" aria-hidden="true"></span><span data-i18n="status.available">Available</span></i></span>
+            </button>
+            <button class="agent-node agent-node--4" type="button" data-agent="tools" data-index="3" aria-pressed="false">
+              <span class="agent-node-ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tools"/></svg></span>
+              <span class="agent-node-text"><b data-i18n="agents.tools.role">AI Tools</b><i><span class="status-dot status-dot--available" aria-hidden="true"></span><span data-i18n="status.available">Available</span></i></span>
+            </button>
+            <button class="agent-node agent-node--5" type="button" data-agent="tasks" data-index="4" aria-pressed="false">
+              <span class="agent-node-ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tasks"/></svg></span>
+              <span class="agent-node-text"><b data-i18n="agents.tasks.role">Smart Tasks</b><i><span class="status-dot status-dot--available" aria-hidden="true"></span><span data-i18n="status.available">Available</span></i></span>
+            </button>
+            <button class="agent-node agent-node--6" type="button" data-agent="apps" data-index="5" aria-pressed="false">
+              <span class="agent-node-ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-smartphone"/></svg></span>
+              <span class="agent-node-text"><b data-i18n="agents.apps.role">App Launching</b><i><span class="status-dot status-dot--available" aria-hidden="true"></span><span data-i18n="status.available">Available</span></i></span>
+            </button>
+            <button class="agent-node agent-node--7" type="button" data-agent="whatsapp" data-index="6" aria-pressed="false">
+              <span class="agent-node-ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-whatsapp"/></svg></span>
+              <span class="agent-node-text"><b data-i18n="agents.whatsapp.role">WhatsApp Assistance</b><i><span class="status-dot status-dot--available" aria-hidden="true"></span><span data-i18n="status.available">Available</span></i></span>
+            </button>
+            <button class="agent-node agent-node--8 is-soon" type="button" data-agent="vision" data-index="7" aria-pressed="false">
+              <span class="agent-node-ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-eye"/></svg></span>
+              <span class="agent-node-text"><b data-i18n="agents.vision.role">Screen Vision</b><i><span class="status-dot status-dot--soon" aria-hidden="true"></span><span data-i18n="status.soon">Coming Soon</span></i></span>
+            </button>
+          </div>
+
+          <aside class="neural-panel glass-card" data-reveal style="--reveal-delay:100ms">
+            <div class="panel-head">
+              <p class="eyebrow eyebrow--sm"><span data-i18n="neural.statusTitle">Core status</span></p>
+              <span class="panel-tag">AIRA / 8N</span>
+            </div>
+            <ul class="core-status-grid" role="list">
+              <li><span class="core-status-ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mic"/></svg></span><span class="core-status-text"><b data-i18n="neural.statusVoice">Voice</b><i><span class="status-dot status-dot--available"></span><span data-i18n="status.available">Available</span></i></span></li>
+              <li><span class="core-status-ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-memory"/></svg></span><span class="core-status-text"><b data-i18n="neural.statusMemory">Memory</b><i><span class="status-dot status-dot--available"></span><span data-i18n="status.available">Available</span></i></span></li>
+              <li><span class="core-status-ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tools"/></svg></span><span class="core-status-text"><b data-i18n="neural.statusTools">Tools</b><i><span class="status-dot status-dot--available"></span><span data-i18n="status.available">Available</span></i></span></li>
+              <li><span class="core-status-ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tasks"/></svg></span><span class="core-status-text"><b data-i18n="neural.statusTasks">Tasks</b><i><span class="status-dot status-dot--available"></span><span data-i18n="status.available">Available</span></i></span></li>
+            </ul>
+
+            <div class="agent-detail" id="agent-detail" aria-live="polite">
+              <div class="agent-detail-top">
+                <span class="agent-index" id="agent-index">Node 01 of 08</span>
+                <span class="status status--available" id="agent-status"><i aria-hidden="true"></i><span id="agent-status-text">Available</span></span>
+              </div>
+              <div class="agent-detail-title">
+                <span class="agent-detail-ic" id="agent-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat"/></svg></span>
+                <div>
+                  <h3 id="agent-name">Conversation Agent</h3>
+                  <p class="agent-role" id="agent-role">AI Smart Chat</p>
+                </div>
+              </div>
+              <p class="agent-desc" id="agent-desc">Handles natural-language questions, drafting, brainstorming, and follow-up conversation with context.</p>
+            </div>
+
+            <div class="neural-controls">
+              <button class="motion-btn" id="brain-motion" type="button" aria-pressed="false">
+                <svg class="icon icon-pause" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pause"/></svg>
+                <svg class="icon icon-play" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg>
+                <span id="brain-motion-label" data-i18n="neural.pause">Pause motion</span>
+              </button>
+              <span class="neural-hint"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-compass"/></svg><span data-i18n="neural.hint">Tap a node to explore</span></span>
+            </div>
+          </aside>
+        </div>
+
+        <p class="neural-note" data-reveal>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-info"/></svg>
+          <span data-i18n="neural.stageNote">Illustrative visualization · Not a live diagnostic</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ================================ ABOUT ================================ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-top">
+          <div class="about-copy" data-reveal>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span data-i18n="about.eyebrow">About AIRA</span></p>
+            <h2 class="section-title" id="about-title" data-i18n="about.title">More than answers. A companion built around your day.</h2>
+            <p class="about-lead" data-i18n="about.lead">AIRA AI is a personal AI assistant designed for Android — a single, calm place to ask, plan, remember, and act. It is built to make everyday technology feel more natural and less fragmented.</p>
+            <p class="about-body" data-i18n="about.p1">Too many everyday tasks are scattered across apps, notes, reminders, and chat windows. AIRA was created to close that gap: one intelligent companion that understands what you need and helps you move to the next step.</p>
+            <p class="about-body" data-i18n="about.p2">The vision is simple: an assistant that is genuinely useful, honest about what it can do, and respectful of the person using it. The future roadmap focuses on deeper understanding, smoother automation, and experiences that make Android feel more personal.</p>
+            <blockquote class="about-quote glass-card">
+              <svg class="icon quote-mark" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg>
+              <p data-i18n="about.statement">Designed with intent. Labeled with honesty.</p>
+              <span class="quote-line" aria-hidden="true"></span>
+            </blockquote>
+          </div>
+
+          <div class="about-art" data-reveal style="--reveal-delay:100ms" aria-hidden="true">
+            <div class="about-aurora"></div>
+            <div class="about-orbit about-orbit--1"></div>
+            <div class="about-orbit about-orbit--2"></div>
+            <div class="about-orbit about-orbit--3"></div>
+            <div class="about-core">
+              <span class="about-core-halo"></span>
+              <svg class="about-logo" viewBox="0 0 64 64"><use href="#i-logo"/></svg>
+              <b>AIRA AI</b>
+              <i>Personal AI Companion</i>
+            </div>
+            <span class="about-sat about-sat--ask"><svg class="icon" viewBox="0 0 24 24"><use href="#i-chat"/></svg><span data-i18n="about.orbit.ask">Ask</span></span>
+            <span class="about-sat about-sat--plan"><svg class="icon" viewBox="0 0 24 24"><use href="#i-compass"/></svg><span data-i18n="about.orbit.plan">Plan</span></span>
+            <span class="about-sat about-sat--remember"><svg class="icon" viewBox="0 0 24 24"><use href="#i-memory"/></svg><span data-i18n="about.orbit.remember">Remember</span></span>
+            <span class="about-sat about-sat--act"><svg class="icon" viewBox="0 0 24 24"><use href="#i-bolt"/></svg><span data-i18n="about.orbit.act">Act</span></span>
+            <span class="about-ring-dot about-ring-dot--a"></span>
+            <span class="about-ring-dot about-ring-dot--b"></span>
+            <span class="about-ring-dot about-ring-dot--c"></span>
+          </div>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card glass-card" data-reveal>
+            <span class="pillar-num" aria-hidden="true">01</span>
+            <span class="pillar-ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg></span>
+            <h3 data-i18n="about.pillars.p1t">What AIRA is</h3>
+            <p data-i18n="about.pillars.p1d">A personal AI assistant for Android that brings conversation, voice, memory, tasks, tools, app launching, and WhatsApp assistance into one connected experience.</p>
+          </article>
+          <article class="pillar-card glass-card" data-reveal style="--reveal-delay:70ms">
+            <span class="pillar-num" aria-hidden="true">02</span>
+            <span class="pillar-ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-heart"/></svg></span>
+            <h3 data-i18n="about.pillars.p2t">Why it was created</h3>
+            <p data-i18n="about.pillars.p2d">To reduce the friction between having an intention and getting it done — and to make helpful AI feel approachable in everyday life, not complicated.</p>
+          </article>
+          <article class="pillar-card glass-card" data-reveal style="--reveal-delay:140ms">
+            <span class="pillar-num" aria-hidden="true">03</span>
+            <span class="pillar-ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-compass"/></svg></span>
+            <h3 data-i18n="about.pillars.p3t">The vision</h3>
+            <p data-i18n="about.pillars.p3d">An assistant that understands context, grows more helpful over time, and stays transparent about its abilities and limitations.</p>
+          </article>
+          <article class="pillar-card glass-card" data-reveal style="--reveal-delay:210ms">
+            <span class="pillar-num" aria-hidden="true">04</span>
+            <span class="pillar-ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-clock"/></svg></span>
+            <h3 data-i18n="about.pillars.p4t">Everyday help</h3>
+            <p data-i18n="about.pillars.p4d">From a quick question at breakfast to planning a task-filled afternoon, AIRA is designed to be the companion you can reach for throughout the day.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= APP SHOWCASE + DOWNLOAD ========================= -->
+    <section class="section app-showcase" id="app" aria-labelledby="app-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span data-i18n="app.eyebrow">Inside AIRA</span></p>
+            <h2 class="section-title" id="app-title" data-i18n="app.title">A calm interface for a capable assistant.</h2>
+          </div>
+          <p class="section-lead" data-i18n="app.lead">Explore illustrative previews of AIRA’s core experiences. These are interface mockups, clearly labeled as placeholders until official app screenshots are added.</p>
+        </div>
+
+        <div class="showcase-grid">
+          <div class="showcase-controls" data-reveal>
+            <div class="preview-tabs" role="tablist" data-i18n-aria="app.tabsLabel" aria-label="Choose an interface preview" aria-orientation="vertical">
+              <button class="preview-tab is-active" type="button" role="tab" id="tab-chat" aria-selected="true" aria-controls="preview-panel" tabindex="0" data-preview="chat">
+                <span class="tab-num">01</span>
+                <span class="tab-copy"><b data-i18n="app.tabs.chat.tab">Chat</b><i data-i18n="app.tabs.chat.title">Chat that keeps up</i></span>
+                <svg class="icon tab-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+              </button>
+              <button class="preview-tab" type="button" role="tab" id="tab-voice" aria-selected="false" aria-controls="preview-panel" tabindex="-1" data-preview="voice">
+                <span class="tab-num">02</span>
+                <span class="tab-copy"><b data-i18n="app.tabs.voice.tab">Voice</b><i data-i18n="app.tabs.voice.title">Talk when typing can wait</i></span>
+                <svg class="icon tab-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+              </button>
+              <button class="preview-tab" type="button" role="tab" id="tab-tasks" aria-selected="false" aria-controls="preview-panel" tabindex="-1" data-preview="tasks">
+                <span class="tab-num">03</span>
+                <span class="tab-copy"><b data-i18n="app.tabs.tasks.tab">Tasks</b><i data-i18n="app.tabs.tasks.title">A clearer view of what’s next</i></span>
+                <svg class="icon tab-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+              </button>
+              <button class="preview-tab" type="button" role="tab" id="tab-memory" aria-selected="false" aria-controls="preview-panel" tabindex="-1" data-preview="memory">
+                <span class="tab-num">04</span>
+                <span class="tab-copy"><b data-i18n="app.tabs.memory.tab">Memory</b><i data-i18n="app.tabs.memory.title">Context that carries forward</i></span>
+                <svg class="icon tab-arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+              </button>
+            </div>
+
+            <div class="preview-detail" aria-live="polite">
+              <h3 id="preview-title">Chat that keeps up</h3>
+              <p id="preview-desc">Ask naturally, build on previous messages, and move from a question to a useful answer without losing the thread.</p>
+            </div>
+
+            <p class="preview-note">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-info"/></svg>
+              <span data-i18n="app.previewNote">Illustrative preview — not an actual app screenshot.</span>
+            </p>
+          </div>
+
+          <div class="phone-stage" data-reveal style="--reveal-delay:100ms">
+            <div class="phone-aura" aria-hidden="true"></div>
+            <span class="phone-orbit phone-orbit--a" aria-hidden="true"></span>
+            <span class="phone-orbit phone-orbit--b" aria-hidden="true"></span>
+            <span class="phone-orbit phone-orbit--c" aria-hidden="true"></span>
+
+            <div class="phone" id="preview-panel" role="tabpanel" aria-labelledby="tab-chat" tabindex="0">
+              <div class="phone-buttons" aria-hidden="true"><i></i><i></i></div>
+              <div class="phone-screen-wrap">
+                <div class="phone-status" aria-hidden="true">
+                  <span>9:41</span>
+                  <span class="phone-notch"></span>
+                  <span class="phone-status-icons"><i></i><i></i><i></i></span>
+                </div>
+
+                <!-- Screen 1: Chat -->
+                <div class="phone-screen is-active" data-screen="chat">
+                  <div class="ps-appbar">
+                    <span class="ps-brand"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-logo"/></svg><b>AIRA</b></span>
+                    <span class="ps-ready"><i></i><span data-i18n="phone.ready">Ready</span></span>
+                  </div>
+                  <div class="ps-body ps-chat-body">
+                    <div class="ps-greet">
+                      <span class="ps-chip-orb">A</span>
+                      <h4 data-i18n="phone.greeting">Good evening</h4>
+                      <p data-i18n="phone.greetingSub">How can I help today?</p>
+                    </div>
+                    <div class="ps-suggests" aria-hidden="true">
+                      <span data-i18n="phone.suggestion1">Plan my evening</span>
+                      <span data-i18n="phone.suggestion2">Summarize a note</span>
+                      <span data-i18n="phone.suggestion3">Set a reminder</span>
+                    </div>
+                    <div class="ps-msg ps-msg--user"><span data-i18n="phone.chatUser">Remind me to call home at 8 PM.</span></div>
+                    <div class="ps-msg ps-msg--ai"><span class="ps-ai">A</span><span data-i18n="phone.chatAi">Done — I’ve set a reminder for 8:00 PM.</span></div>
+                  </div>
+                  <div class="ps-input"><span data-i18n="phone.input">Message AIRA…</span><span class="ps-send"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up"/></svg></span></div>
+                </div>
+
+                <!-- Screen 2: Voice -->
+                <div class="phone-screen" data-screen="voice" hidden>
+                  <div class="ps-appbar">
+                    <span class="ps-brand"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-logo"/></svg><b>AIRA</b></span>
+                    <span class="ps-ready"><i></i><span data-i18n="phone.ready">Ready</span></span>
+                  </div>
+                  <div class="ps-body ps-voice-body">
+                    <div class="ps-voice-orb">
+                      <span class="ps-voice-halo"></span>
+                      <span class="ps-voice-core"></span>
+                      <span class="ps-voice-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+                    </div>
+                    <p class="ps-listening"><span class="pulse-dot pulse-dot--cyan"></span><span data-i18n="phone.listening">Listening…</span></p>
+                    <p class="ps-voice-line" data-i18n="phone.voiceLine">“What’s on my list for tomorrow?”</p>
+                    <p class="ps-voice-hint" data-i18n="phone.voiceHint">Tap the orb to speak</p>
+                  </div>
+                  <div class="ps-voice-foot" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+                </div>
+
+                <!-- Screen 3: Tasks -->
+                <div class="phone-screen" data-screen="tasks" hidden>
+                  <div class="ps-appbar">
+                    <span class="ps-brand"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-logo"/></svg><b>AIRA</b></span>
+                    <span class="ps-ready"><i></i><span data-i18n="phone.ready">Ready</span></span>
+                  </div>
+                  <div class="ps-body ps-tasks-body">
+                    <h4 class="ps-screen-title" data-i18n="phone.tasksTitle">Today</h4>
+                    <div class="ps-task is-done"><span class="ps-check"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span><span class="ps-task-copy"><span data-i18n="phone.task1">Review project notes</span><i data-i18n="phone.taskDone1">Done</i></span></div>
+                    <div class="ps-task is-done"><span class="ps-check"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span><span class="ps-task-copy"><span data-i18n="phone.task2">Call home · 8:00 PM</span><i data-i18n="phone.taskDone2">Reminder set</i></span></div>
+                    <div class="ps-task is-next"><span class="ps-check"></span><span class="ps-task-copy"><span data-i18n="phone.task3">Draft weekend plan</span><i data-i18n="phone.taskOpen">Next</i></span></div>
+                    <div class="ps-task-add" aria-hidden="true"><span><svg class="icon" viewBox="0 0 24 24"><use href="#i-plus"/></svg></span><i></i></div>
+                  </div>
+                </div>
+
+                <!-- Screen 4: Memory -->
+                <div class="phone-screen" data-screen="memory" hidden>
+                  <div class="ps-appbar">
+                    <span class="ps-brand"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-logo"/></svg><b>AIRA</b></span>
+                    <span class="ps-ready"><i></i><span data-i18n="phone.ready">Ready</span></span>
+                  </div>
+                  <div class="ps-body ps-memory-body">
+                    <h4 class="ps-screen-title" data-i18n="phone.memoryTitle">Memory</h4>
+                    <div class="ps-mem"><span class="ps-mem-ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-user"/></svg></span><span data-i18n="phone.mem1">Prefers concise answers</span></div>
+                    <div class="ps-mem"><span class="ps-mem-ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-compass"/></svg></span><span data-i18n="phone.mem2">Planning a weekend trip</span></div>
+                    <div class="ps-mem"><span class="ps-mem-ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-clock"/></svg></span><span data-i18n="phone.mem3">Evening reminders work best</span></div>
+                    <p class="ps-mem-note"><span class="pulse-dot"></span><span data-i18n="phone.memNote">Context ready for your next chat</span></p>
+                  </div>
+                </div>
+              </div>
+              <span class="phone-label" aria-hidden="true">AIRA · Preview</span>
+            </div>
+
+            <span class="phone-float phone-float--top"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sparkle"/></svg><span data-i18n="app.previewOf">Preview 01 of 04</span></span>
+            <span class="phone-float phone-float--bottom"><span class="pulse-dot"></span><span data-i18n="demo.memory.tag">Context ready</span></span>
+            <span class="phone-counter" id="preview-count">01 / 04</span>
+          </div>
+        </div>
+
+        <!-- Download panel -->
+        <div class="download-panel glass-card" id="download" data-reveal>
+          <div class="download-main">
+            <span class="dl-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><use href="#i-download"/></svg></span>
+            <h3 data-i18n="app.dlTitle">Download AIRA for Android</h3>
+            <p data-i18n="app.dlLead">The official Release APK will be available here once the download link has been verified. This site does not distribute unverified builds.</p>
+            <div class="download-actions">
+              <a class="btn btn-primary btn-lg" href="#download" data-download>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-download"/></svg>
+                <span data-i18n="app.dlBtn">Download APK</span>
+              </a>
+              <span class="dl-pending" data-when="placeholder" data-config-path="app.apkUrl"><i class="status-dot status-dot--soon" aria-hidden="true"></i><span data-i18n="app.dlPending">APK link pending verification</span></span>
+            </div>
+          </div>
+
+          <div class="download-meta">
+            <dl class="meta-list">
+              <div class="meta-row" data-config-wrap="app.version">
+                <dt data-i18n="app.meta.version">Version</dt>
+                <dd><code data-config="app.version">[APP_VERSION]</code><span class="ph-tag" data-when="placeholder" data-config-path="app.version" data-i18n="common.placeholder">Placeholder</span></dd>
+              </div>
+              <div class="meta-row">
+                <dt data-i18n="app.meta.platform">Platform</dt>
+                <dd><span data-i18n="app.meta.platformValue">Android</span></dd>
+              </div>
+              <div class="meta-row" data-config-wrap="app.minAndroid">
+                <dt data-i18n="app.meta.minAndroid">Minimum Android</dt>
+                <dd><code data-config="app.minAndroid">[MIN_ANDROID_VERSION]</code><span class="ph-tag" data-when="placeholder" data-config-path="app.minAndroid" data-i18n="common.placeholder">Placeholder</span></dd>
+              </div>
+              <div class="meta-row" data-config-wrap="app.apkSize">
+                <dt data-i18n="app.meta.size">APK size</dt>
+                <dd><code data-config="app.apkSize">[APK_SIZE]</code><span class="ph-tag" data-when="placeholder" data-config-path="app.apkSize" data-i18n="common.placeholder">Placeholder</span></dd>
+              </div>
+              <div class="meta-row" data-config-wrap="app.releaseDate">
+                <dt data-i18n="app.meta.releaseDate">Release date</dt>
+                <dd><code data-config="app.releaseDate">[RELEASE_DATE]</code><span class="ph-tag" data-when="placeholder" data-config-path="app.releaseDate" data-i18n="common.placeholder">Placeholder</span></dd>
+              </div>
+            </dl>
+
+            <div class="release-notes">
+              <h4><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-notes"/></svg><span data-i18n="app.meta.releaseNotes">Release notes</span></h4>
+              <ul id="release-notes-list" role="list">
+                <li><code>[RELEASE_NOTE_1]</code></li>
+                <li><code>[RELEASE_NOTE_2]</code></li>
+              </ul>
+            </div>
+
+            <p class="meta-note">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-info"/></svg>
+              <span data-i18n="app.metaNote">Version details and release notes are placeholders until verified product information is provided.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================== ROADMAP =============================== -->
+    <section class="section roadmap" id="roadmap" aria-labelledby="roadmap-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span data-i18n="roadmap.eyebrow">Feature Roadmap</span></p>
+            <h2 class="section-title" id="roadmap-title" data-i18n="roadmap.title">Where AIRA is today — and where it’s headed.</h2>
+          </div>
+          <p class="section-lead" data-i18n="roadmap.lead">A transparent look at what is available now, what is in development, and what is planned next. Timelines are intentionally omitted; roadmap items may change.</p>
+        </div>
+
+        <div class="roadmap-grid">
+          <article class="roadmap-col glass-card roadmap-col--now" data-reveal>
+            <div class="roadmap-col-head">
+              <span class="roadmap-step" aria-hidden="true">01</span>
+              <h3 data-i18n="roadmap.colNow">Available now</h3>
+              <span class="status status--available"><i aria-hidden="true"></i><span data-i18n="status.available">Available</span></span>
+            </div>
+            <div class="roadmap-rail" aria-hidden="true"><span></span></div>
+            <ul class="roadmap-checks" role="list">
+              <li><span class="roadmap-check"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span><span data-i18n="f1.name">AI Smart Chat</span></li>
+              <li><span class="roadmap-check"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span><span data-i18n="f2.name">Voice Assistant</span></li>
+              <li><span class="roadmap-check"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span><span data-i18n="f3.name">AI Memory</span></li>
+              <li><span class="roadmap-check"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span><span data-i18n="f4.name">Smart Tasks</span></li>
+              <li><span class="roadmap-check"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span><span data-i18n="f5.name">AI Tools</span></li>
+              <li><span class="roadmap-check"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span><span data-i18n="f7.name">App Launching</span></li>
+              <li><span class="roadmap-check"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg></span><span data-i18n="f8.name">WhatsApp Assistance</span></li>
+            </ul>
+          </article>
+
+          <article class="roadmap-col glass-card roadmap-col--dev" data-reveal style="--reveal-delay:80ms">
+            <div class="roadmap-col-head">
+              <span class="roadmap-step" aria-hidden="true">02</span>
+              <h3 data-i18n="roadmap.colDev">In development</h3>
+              <span class="status status--dev"><i aria-hidden="true"></i><span data-i18n="status.dev">In Development</span></span>
+            </div>
+            <div class="roadmap-rail" aria-hidden="true"><span></span></div>
+            <div class="roadmap-feature">
+              <span class="roadmap-feature-ic"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-network"/></svg></span>
+              <h4 data-i18n="roadmap.devTitle">Neural Agent System</h4>
+              <p data-i18n="roadmap.devText">A coordinated agent layer that brings AIRA’s capabilities together around shared context and goals. Currently a preview; release timing is not announced.</p>
+              <span class="roadmap-meta"><i class="pulse-dot pulse-dot--amber" aria-hidden="true"></i><span data-i18n="roadmap.devMeta">Status: Architecture preview</span></span>
+            </div>
+            <div class="roadmap-mini-graph" aria-hidden="true">
+              <svg viewBox="0 0 300 96" preserveAspectRatio="none">
+                <g fill="none" stroke="#ffbf5a" stroke-opacity=".35" stroke-width="1.2" stroke-dasharray="4 6">
+                  <path d="M150 54 54 26"/><path d="M150 54 246 26"/><path d="M150 54 34 76"/><path d="M150 54 266 76"/><path d="M150 54 94 90"/><path d="M150 54 206 90"/>
+                </g>
+                <g fill="#ffcf80">
+                  <circle cx="54" cy="26" r="3"/><circle cx="246" cy="26" r="3"/><circle cx="34" cy="76" r="3"/><circle cx="266" cy="76" r="3"/><circle cx="94" cy="90" r="3"/><circle cx="206" cy="90" r="3"/>
+                </g>
+                <circle cx="150" cy="54" r="14" fill="#ffbf5a" fill-opacity=".18" stroke="#ffcf80" stroke-width="1.2"/>
+                <circle cx="150" cy="54" r="4.5" fill="#ffe3b0"/>
+              </svg>
+            </div>
+          </article>
+
+          <article class="roadmap-col glass-card roadmap-col--soon" data-reveal style="--reveal-delay:160ms">
+            <div class="roadmap-col-head">
+              <span class="roadmap-step" aria-hidden="true">03</span>
+              <h3 data-i18n="roadmap.colSoon">Coming soon</h3>
+              <span class="status status--soon"><i aria-hidden="true"></i><span data-i18n="status.soon">Coming Soon</span></span>
+            </div>
+            <div class="roadmap-rail" aria-hidden="true"><span></span></div>
+            <div class="roadmap-feature roadmap-feature--compact">
+              <span class="roadmap-feature-ic roadmap-feature-ic--soon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-eye"/></svg></span>
+              <div>
+                <h4 data-i18n="roadmap.soon1Title">Screen Vision</h4>
+                <p data-i18n="roadmap.soon1Text">Permission-based understanding of on-screen content. Not available yet.</p>
+              </div>
+            </div>
+            <div class="roadmap-divider" aria-hidden="true"></div>
+            <div class="roadmap-feature roadmap-feature--compact">
+              <span class="roadmap-feature-ic roadmap-feature-ic--soon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-future"/></svg></span>
+              <div>
+                <h4 data-i18n="roadmap.soon2Title">Future AI capabilities</h4>
+                <p data-i18n="roadmap.soon2Text">Exploratory work across multimodal understanding, proactive help, deeper automation, and on-device intelligence.</p>
+                <span class="roadmap-meta"><i class="pulse-dot pulse-dot--cyan" aria-hidden="true"></i><span data-i18n="roadmap.soon2Meta">Exploratory · No release date</span></span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="roadmap-note" data-reveal>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-info"/></svg>
+          <span data-i18n="roadmap.note">Roadmap items are indicative, not commitments or dated promises.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- =============================== UPDATES =============================== -->
+    <section class="section updates" id="updates" aria-labelledby="updates-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span data-i18n="updates.eyebrow">Latest Updates</span></p>
+            <h2 class="section-title" id="updates-title" data-i18n="updates.title">What’s new with AIRA.</h2>
+          </div>
+          <p class="section-lead" data-i18n="updates.lead">Announcements about the website, the app, and the next releases will appear here.</p>
+        </div>
+
+        <div class="updates-grid">
+          <article class="update-card glass-card update-card--live" data-reveal>
+            <div class="update-art" aria-hidden="true">
+              <div class="update-window">
+                <span class="uw-dot"></span><span class="uw-dot"></span><span class="uw-dot"></span>
+                <div class="uw-bar"><i></i><i></i></div>
+                <div class="uw-hero"><span class="uw-orb"></span><span class="uw-line uw-line--lg"></span><span class="uw-line uw-line--sm"></span></div>
+              </div>
+              <span class="update-live"><i class="pulse-dot"></i>LIVE</span>
+            </div>
+            <div class="update-body">
+              <div class="update-top"><span class="update-tag"><i class="status-dot status-dot--available" aria-hidden="true"></i><span data-i18n="updates.u1.tag">Website · Live</span></span><span class="update-meta" data-i18n="updates.u1.meta">Foundation release</span></div>
+              <h3 data-i18n="updates.u1.title">The official AIRA AI website is live</h3>
+              <p data-i18n="updates.u1.text">Explore AIRA’s capabilities, see each feature’s current status, tour the neural core, and reach the team from one bilingual home — in English and Bangla.</p>
+            </div>
+            <span class="update-index" aria-hidden="true">01</span>
+          </article>
+
+          <article class="update-card glass-card update-card--pending" data-reveal style="--reveal-delay:80ms">
+            <div class="update-art update-art--placeholder" aria-hidden="true">
+              <div class="placeholder-phone">
+                <span class="pp-line pp-line--short"></span>
+                <span class="pp-line"></span>
+                <span class="pp-block"></span>
+                <span class="pp-line pp-line--short"></span>
+                <span class="pp-block pp-block--sm"></span>
+              </div>
+              <span class="update-live update-live--pending"><svg class="icon" viewBox="0 0 24 24"><use href="#i-clock"/></svg><span data-i18n="common.pending">Pending verification</span></span>
+            </div>
+            <div class="update-body">
+              <div class="update-top"><span class="update-tag update-tag--pending"><i class="status-dot status-dot--soon" aria-hidden="true"></i><span data-i18n="updates.u2.tag">App · Release notes pending</span></span><span class="update-meta" data-i18n="updates.u2.meta">Placeholder</span></div>
+              <h3 data-i18n="updates.u2.title">AIRA for Android — release details</h3>
+              <p data-i18n="updates.u2.text">App version information, verified APK download link, and official release notes will be published here once provided and checked.</p>
+            </div>
+            <span class="update-index" aria-hidden="true">02</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== DEVELOPER ============================== -->
+    <section class="section developer" id="developer" aria-labelledby="developer-title">
+      <div class="container">
+        <div class="developer-card glass-card" data-reveal>
+          <div class="developer-copy">
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span data-i18n="developer.eyebrow">Developer Information</span></p>
+            <h2 class="section-title section-title--sm" id="developer-title" data-i18n="developer.title">Built with intent by an independent creator.</h2>
+            <p data-i18n="developer.text">AIRA AI is an independent product. Developer profile details are placeholders until the official information is supplied.</p>
+            <a class="btn btn-glass" href="#contact">
+              <span data-i18n="developer.cta">Contact developer</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+            </a>
+          </div>
+
+          <div class="developer-profile">
+            <div class="dev-avatar" aria-hidden="true">
+              <svg viewBox="0 0 64 64"><use href="#i-logo"/></svg>
+              <span class="dev-avatar-ring"></span>
+            </div>
+            <div class="dev-info">
+              <dl class="dev-list">
+                <div class="dev-row" data-config-wrap="developer.name">
+                  <dt data-i18n="developer.labels.name">Developer</dt>
+                  <dd><code data-config="developer.name">[DEVELOPER_NAME]</code><span class="ph-tag" data-when="placeholder" data-config-path="developer.name" data-i18n="common.placeholder">Placeholder</span></dd>
+                </div>
+                <div class="dev-row" data-config-wrap="developer.role">
+                  <dt data-i18n="developer.labels.role">Role</dt>
+                  <dd><code data-config="developer.role">[DEVELOPER_ROLE]</code><span class="ph-tag" data-when="placeholder" data-config-path="developer.role" data-i18n="common.placeholder">Placeholder</span></dd>
+                </div>
+                <div class="dev-row dev-row--bio" data-config-wrap="developer.bio">
+                  <dt data-i18n="developer.labels.bio">About the developer</dt>
+                  <dd><code data-config="developer.bio">[DEVELOPER_BIO]</code><span class="ph-tag" data-when="placeholder" data-config-path="developer.bio" data-i18n="common.placeholder">Placeholder</span></dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================== CONTACT =============================== -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span data-i18n="contact.eyebrow">Contact &amp; Social</span></p>
+            <h2 class="section-title" id="contact-title" data-i18n="contact.title">Let’s talk about AIRA.</h2>
+          </div>
+          <p class="section-lead" data-i18n="contact.lead">Questions, ideas, bug reports, or collaboration proposals — choose the channel that works for you. Official contact details are being finalized, so the buttons below are clearly labeled as placeholders for now.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-left" data-reveal>
+            <div class="contact-channels">
+              <article class="channel-card glass-card" data-config-wrap="contact.whatsapp">
+                <span class="channel-ic channel-ic--wa"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-whatsapp"/></svg></span>
+                <div class="channel-body">
+                  <div class="channel-head"><h3 data-i18n="contact.whatsapp.label">WhatsApp</h3><span class="ph-tag" data-when="placeholder" data-config-path="contact.whatsapp" data-i18n="common.placeholder">Placeholder</span></div>
+                  <p data-i18n="contact.whatsapp.desc">Chat about AIRA, report an issue, or ask a question.</p>
+                  <code class="channel-value" data-config="contact.whatsapp">[YOUR_WHATSAPP_NUMBER]</code>
+                  <a class="channel-action" href="#contact" data-contact="whatsapp" rel="noopener noreferrer">
+                    <span data-i18n="contact.whatsapp.action">Message on WhatsApp</span>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                  </a>
+                </div>
+              </article>
+
+              <article class="channel-card glass-card" data-config-wrap="contact.telegram">
+                <span class="channel-ic channel-ic--tg"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-send"/></svg></span>
+                <div class="channel-body">
+                  <div class="channel-head"><h3 data-i18n="contact.telegram.label">Telegram</h3><span class="ph-tag" data-when="placeholder" data-config-path="contact.telegram" data-i18n="common.placeholder">Placeholder</span></div>
+                  <p data-i18n="contact.telegram.desc">Follow updates or reach out directly.</p>
+                  <code class="channel-value" data-config="contact.telegram">[YOUR_TELEGRAM_USERNAME]</code>
+                  <a class="channel-action" href="#contact" data-contact="telegram" rel="noopener noreferrer">
+                    <span data-i18n="contact.telegram.action">Open Telegram</span>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                  </a>
+                </div>
+              </article>
+
+              <article class="channel-card glass-card" data-config-wrap="contact.email">
+                <span class="channel-ic channel-ic--mail"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg></span>
+                <div class="channel-body">
+                  <div class="channel-head"><h3 data-i18n="contact.email.label">Email</h3><span class="ph-tag" data-when="placeholder" data-config-path="contact.email" data-i18n="common.placeholder">Placeholder</span></div>
+                  <p data-i18n="contact.email.desc">Best for detailed feedback, business, or press inquiries.</p>
+                  <code class="channel-value" data-config="contact.email">[YOUR_EMAIL_ADDRESS]</code>
+                  <a class="channel-action" href="#contact" data-contact="email">
+                    <span data-i18n="contact.email.action">Send an email</span>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            <div class="social-card glass-card">
+              <div class="social-head">
+                <h3 data-i18n="contact.socialTitle">Follow AIRA</h3>
+                <p data-when="placeholder" data-config-group="social" data-i18n="contact.socialNote">Social profiles are placeholders until official links are added.</p>
+              </div>
+              <div class="social-links">
+                <a class="social-link" href="#contact" data-social="x" data-i18n-aria="contact.social.x" aria-label="X (Twitter)" rel="noopener noreferrer"><svg class="icon icon--brand" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-x"/></svg><span>X</span><svg class="icon social-out" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+                <a class="social-link" href="#contact" data-social="instagram" data-i18n-aria="contact.social.instagram" aria-label="Instagram" rel="noopener noreferrer"><svg class="icon icon--brand" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-instagram"/></svg><span>Instagram</span><svg class="icon social-out" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+                <a class="social-link" href="#contact" data-social="youtube" data-i18n-aria="contact.social.youtube" aria-label="YouTube" rel="noopener noreferrer"><svg class="icon icon--brand" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-youtube"/></svg><span>YouTube</span><svg class="icon social-out" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+                <a class="social-link" href="#contact" data-social="linkedin" data-i18n-aria="contact.social.linkedin" aria-label="LinkedIn" rel="noopener noreferrer"><svg class="icon icon--brand" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-linkedin"/></svg><span>LinkedIn</span><svg class="icon social-out" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+                <a class="social-link" href="#contact" data-social="github" data-i18n-aria="contact.social.github" aria-label="GitHub" rel="noopener noreferrer"><svg class="icon icon--brand" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span><svg class="icon social-out" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="feedback-card glass-card" data-reveal style="--reveal-delay:100ms">
+            <div class="feedback-head">
+              <span class="feedback-ic" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><use href="#i-chat"/></svg></span>
+              <div>
+                <h3 data-i18n="contact.feedback.title">Share feedback</h3>
+                <p data-i18n="contact.feedback.lead">Tell us what you think, what’s missing, or what could be better. This form prepares an email in your own mail app — nothing is stored on this website.</p>
+              </div>
+            </div>
+
+            <form class="feedback-form" id="feedback-form" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="fb-name" data-i18n="contact.feedback.name">Your name</label>
+                  <input id="fb-name" name="name" type="text" autocomplete="name" maxlength="80" required placeholder="e.g. Ayesha Rahman" data-i18n-placeholder="contact.feedback.namePh" aria-describedby="fb-name-error">
+                  <p class="field-error" id="fb-name-error" hidden></p>
+                </div>
+                <div class="form-field">
+                  <label for="fb-email" data-i18n="contact.feedback.email">Email address</label>
+                  <input id="fb-email" name="email" type="email" autocomplete="email" maxlength="120" required placeholder="you@example.com" data-i18n-placeholder="contact.feedback.emailPh" aria-describedby="fb-email-error">
+                  <p class="field-error" id="fb-email-error" hidden></p>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="fb-topic" data-i18n="contact.feedback.topic">Topic</label>
+                <div class="select-wrap">
+                  <select id="fb-topic" name="topic" required aria-describedby="fb-topic-error">
+                    <option value="" selected disabled data-i18n="contact.feedback.topicPh">Choose a topic</option>
+                    <option value="general" data-i18n="contact.feedback.topicGeneral">General question</option>
+                    <option value="feature" data-i18n="contact.feedback.topicFeature">Feature request</option>
+                    <option value="bug" data-i18n="contact.feedback.topicBug">Bug report</option>
+                    <option value="website" data-i18n="contact.feedback.topicFeedback">Website feedback</option>
+                  </select>
+                  <svg class="icon select-chevron" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg>
+                </div>
+                <p class="field-error" id="fb-topic-error" hidden></p>
+              </div>
+
+              <div class="form-field">
+                <div class="label-row">
+                  <label for="fb-message" data-i18n="contact.feedback.message">Message</label>
+                  <span class="char-count" id="fb-count" aria-hidden="true">0 / 1000</span>
+                </div>
+                <textarea id="fb-message" name="message" rows="5" minlength="10" maxlength="1000" required placeholder="Share your thoughts…" data-i18n-placeholder="contact.feedback.messagePh" aria-describedby="fb-message-error"></textarea>
+                <p class="field-error" id="fb-message-error" hidden></p>
+              </div>
+
+              <button class="btn btn-primary btn-lg btn-block" type="submit" id="fb-submit">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-send"/></svg>
+                <span data-i18n="contact.feedback.submit">Prepare feedback email</span>
+              </button>
+              <p class="form-note">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shield"/></svg>
+                <span data-i18n="contact.feedback.note">By continuing, your email app opens with this message ready to send. You decide whether to send it.</span>
+              </p>
+              <p class="form-status" id="fb-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================= FAQ ================================= -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="faq-layout">
+          <div class="faq-intro" data-reveal>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span data-i18n="faq.eyebrow">FAQ</span></p>
+            <h2 class="section-title" id="faq-title" data-i18n="faq.title">Questions, answered plainly.</h2>
+            <p class="section-lead" data-i18n="faq.lead">Everything you need to know about AIRA AI before you download or reach out.</p>
+            <div class="faq-cta glass-card">
+              <span class="faq-cta-ic" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><use href="#i-mail"/></svg></span>
+              <h3 data-i18n="faq.ctaTitle">Still have a question?</h3>
+              <p data-i18n="faq.ctaText">Reach out through the contact channels or send feedback directly.</p>
+              <a class="btn btn-glass" href="#contact">
+                <span data-i18n="faq.ctaBtn">Contact us</span>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="faq-list" data-reveal style="--reveal-delay:100ms">
+            <div class="faq-item is-open">
+              <h3><button class="faq-q" type="button" id="faq-q1" aria-expanded="true" aria-controls="faq-a1"><span data-i18n="faq.items.0.q">What is AIRA AI?</span><span class="faq-sign" aria-hidden="true"><i></i><i></i></span></button></h3>
+              <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1"><div class="faq-a-inner"><p data-i18n="faq.items.0.a">AIRA AI is a personal AI assistant designed for Android. It brings chat, voice, memory, smart tasks, AI tools, app launching, and WhatsApp assistance into one companion-style app. Not every capability is available yet, and each feature on this site is labeled with its current status.</p></div></div>
+            </div>
+            <div class="faq-item">
+              <h3><button class="faq-q" type="button" id="faq-q2" aria-expanded="false" aria-controls="faq-a2"><span data-i18n="faq.items.1.q">What can AIRA AI do?</span><span class="faq-sign" aria-hidden="true"><i></i><i></i></span></button></h3>
+              <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2" hidden><div class="faq-a-inner"><p data-i18n="faq.items.1.a">Based on the features listed on this site, AIRA can hold conversations, take voice input, remember useful context, help organize tasks, use AI tools, open supported Android apps on request, and prepare WhatsApp messages for you to review and send. The Neural Agent System is in development, while Screen Vision and future capabilities are not yet available.</p></div></div>
+            </div>
+            <div class="faq-item">
+              <h3><button class="faq-q" type="button" id="faq-q3" aria-expanded="false" aria-controls="faq-a3"><span data-i18n="faq.items.2.q">Is AIRA AI available for Android?</span><span class="faq-sign" aria-hidden="true"><i></i><i></i></span></button></h3>
+              <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3" hidden><div class="faq-a-inner"><p data-i18n="faq.items.2.a">Yes — AIRA AI is built for Android. This website is ready to host the official Release APK, but the verified download link has not been added yet. Until it appears here, no APK is being distributed through this site.</p></div></div>
+            </div>
+            <div class="faq-item">
+              <h3><button class="faq-q" type="button" id="faq-q4" aria-expanded="false" aria-controls="faq-a4"><span data-i18n="faq.items.3.q">Is AIRA AI free?</span><span class="faq-sign" aria-hidden="true"><i></i><i></i></span></button></h3>
+              <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4" hidden><div class="faq-a-inner"><p data-i18n="faq.items.3.a">Pricing has not been announced on this website, so we cannot confirm whether AIRA AI will be free or paid. Any official pricing details will be published here and through AIRA’s official channels when available.</p></div></div>
+            </div>
+            <div class="faq-item">
+              <h3><button class="faq-q" type="button" id="faq-q5" aria-expanded="false" aria-controls="faq-a5"><span data-i18n="faq.items.4.q">How can I download AIRA AI?</span><span class="faq-sign" aria-hidden="true"><i></i><i></i></span></button></h3>
+              <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5" hidden><div class="faq-a-inner"><p data-i18n="faq.items.4.a">Once the verified Release APK link is published, use the “Download APK” button in the App section. Install only from the official link on this website, and avoid modified or repackaged APK files from unknown sources.</p></div></div>
+            </div>
+            <div class="faq-item">
+              <h3><button class="faq-q" type="button" id="faq-q6" aria-expanded="false" aria-controls="faq-a6"><span data-i18n="faq.items.5.q">How does AIRA AI protect user privacy?</span><span class="faq-sign" aria-hidden="true"><i></i><i></i></span></button></h3>
+              <div class="faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6" hidden><div class="faq-a-inner"><p data-i18n="faq.items.5.a">We do not make privacy claims that have not been verified. This website itself uses no analytics or advertising trackers and stores only your language and motion preferences in your browser. The AIRA Android app’s permissions, data handling, and privacy practices must be documented separately before release; see the Privacy Policy for the current disclosure.</p></div></div>
+            </div>
+            <div class="faq-item">
+              <h3><button class="faq-q" type="button" id="faq-q7" aria-expanded="false" aria-controls="faq-a7"><span data-i18n="faq.items.6.q">How can I contact the developer?</span><span class="faq-sign" aria-hidden="true"><i></i><i></i></span></button></h3>
+              <div class="faq-a" id="faq-a7" role="region" aria-labelledby="faq-q7" hidden><div class="faq-a-inner"><p data-i18n="faq.items.6.a">Use the WhatsApp, Telegram, or email buttons in the Contact section, or send feedback through the form. Official contact details are being finalized, so those channels are currently shown as placeholders.</p></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================================ FOOTER ================================ -->
+  <footer class="site-footer">
+    <div class="footer-glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#top" data-i18n-aria="a11y.home" aria-label="AIRA AI — home">
+            <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#i-logo"/></svg>
+            <span class="brand-word"><span class="brand-name">AIRA</span><span class="brand-ai">AI</span></span>
+          </a>
+          <p class="footer-tagline" data-i18n="footer.tagline">A personal AI companion for Android — built to help you think, plan, and get things done.</p>
+          <p class="footer-status"><span class="pulse-dot" aria-hidden="true"></span><span data-i18n="footer.statusNote">Feature statuses are labeled honestly. Placeholders are marked until verified details are supplied.</span></p>
+        </div>
+
+        <nav class="footer-cols" data-i18n-aria="a11y.footerNav" aria-label="Footer navigation">
+          <div class="footer-col">
+            <h3 data-i18n="footer.explore">Explore</h3>
+            <ul role="list">
+              <li><a href="#features" data-i18n="nav.features">Features</a></li>
+              <li><a href="#neural" data-i18n="nav.neural">Neural Core</a></li>
+              <li><a href="#about" data-i18n="nav.about">About</a></li>
+              <li><a href="#app" data-i18n="nav.app">App</a></li>
+              <li><a href="#roadmap" data-i18n="nav.roadmap">Roadmap</a></li>
+              <li><a href="#updates" data-i18n="nav.updates">Updates</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3 data-i18n="footer.more">More</h3>
+            <ul role="list">
+              <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+              <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+              <li><a href="#developer" data-i18n="nav.developer">Developer</a></li>
+              <li><a href="#contact" data-i18n="nav.feedback">Feedback</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3 data-i18n="footer.legalTitle">Legal</h3>
+            <ul role="list">
+              <li><a href="privacy.html" data-i18n="nav.privacy">Privacy Policy</a></li>
+              <li><a href="terms.html" data-i18n="nav.terms">Terms &amp; Conditions</a></li>
+            </ul>
+          </div>
+          <div class="footer-col footer-col--connect">
+            <h3 data-i18n="footer.connect">Connect</h3>
+            <ul role="list">
+              <li><a href="#contact" data-contact="whatsapp" rel="noopener noreferrer"><span data-i18n="contact.whatsapp.label">WhatsApp</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></li>
+              <li><a href="#contact" data-contact="telegram" rel="noopener noreferrer"><span data-i18n="contact.telegram.label">Telegram</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></li>
+              <li><a href="#contact" data-contact="email"><span data-i18n="contact.email.label">Email</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></li>
+            </ul>
+            <div class="footer-socials">
+              <a href="#contact" data-social="x" data-i18n-aria="contact.social.x" aria-label="X (Twitter)" rel="noopener noreferrer"><svg class="icon icon--brand" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-x"/></svg></a>
+              <a href="#contact" data-social="instagram" data-i18n-aria="contact.social.instagram" aria-label="Instagram" rel="noopener noreferrer"><svg class="icon icon--brand" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+              <a href="#contact" data-social="youtube" data-i18n-aria="contact.social.youtube" aria-label="YouTube" rel="noopener noreferrer"><svg class="icon icon--brand" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-youtube"/></svg></a>
+              <a href="#contact" data-social="linkedin" data-i18n-aria="contact.social.linkedin" aria-label="LinkedIn" rel="noopener noreferrer"><svg class="icon icon--brand" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+              <a href="#contact" data-social="github" data-i18n-aria="contact.social.github" aria-label="GitHub" rel="noopener noreferrer"><svg class="icon icon--brand" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-github"/></svg></a>
+            </div>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy" data-year data-i18n="footer.rights">© 2026 AIRA AI. All rights reserved.</p>
+        <p class="footer-built" data-i18n="footer.built">Designed for Android · English &amp; বাংলা</p>
+        <div class="lang-switch lang-switch--footer" role="group" data-i18n-aria="a11y.langLabel" aria-label="Choose language">
+          <button class="lang-btn is-active" type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+          <button class="lang-btn" type="button" data-lang="bn" aria-pressed="false" lang="bn">বাংলা</button>
+        </div>
+      </div>
+      <p class="footer-legal" data-i18n="footer.legal">Android is a trademark of Google LLC. WhatsApp is a trademark of Meta Platforms, Inc. AIRA AI is an independent product.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" data-i18n-aria="a11y.backToTop" aria-label="Back to top">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-up"/></svg>
+  </button>
+
+  <!-- Accessible placeholder / feedback dialog -->
+  <dialog class="modal" id="info-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-body">
+    <div class="modal-card glass-card">
+      <button class="modal-close" type="button" data-dialog-close data-i18n-aria="dialog.close" aria-label="Close">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+      <span class="modal-icon" id="dialog-icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><use href="#i-info"/></svg></span>
+      <p class="modal-kicker">AIRA AI</p>
+      <h2 id="dialog-title">This link isn’t ready yet</h2>
+      <p id="dialog-body" class="modal-body"></p>
+      <div class="modal-copy" id="dialog-copy-wrap" hidden>
+        <pre id="dialog-copy-text" tabindex="0"></pre>
+        <button class="btn btn-glass btn-sm" type="button" id="dialog-copy">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-copy"/></svg>
+          <span id="dialog-copy-label" data-i18n="dialog.copy">Copy message</span>
+        </button>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-dialog-close data-i18n="dialog.close">Close</button>
+        <a class="btn btn-primary" id="dialog-action" href="#contact">
+          <span data-i18n="dialog.contact">Go to Contact</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/config.js?v=20270102" defer></script>
+  <script src="assets/js/i18n.js?v=20270102" defer></script>
+  <script src="assets/js/neural.js?v=20270102" defer></script>
+  <script src="assets/js/app.js?v=20270102" defer></script>
+</body>
+</html>

@@ -1,0 +1,1304 @@
+/**
+ * AIRA AI — Bilingual content (English / বাংলা)
+ * --------------------------------------------
+ * English is the source/default language. Every visible string on the site is
+ * addressed by a dotted key; app.js applies the selected language to elements
+ * carrying data-i18n, data-i18n-aria, data-i18n-placeholder or data-i18n-title.
+ */
+(function () {
+  "use strict";
+
+  var en = {
+    meta: {
+      title: "AIRA AI — Your Intelligent AI Companion | Android Personal AI Assistant",
+      description: "Meet AIRA AI, a personal AI assistant built for Android. Explore AI chat, voice, memory, smart tasks, tools, app launching, WhatsApp assistance, and what's coming next."
+    },
+
+    a11y: {
+      skip: "Skip to main content",
+      home: "AIRA AI — home",
+      openMenu: "Open navigation menu",
+      closeMenu: "Close navigation menu",
+      langLabel: "Choose language",
+      primaryNav: "Primary navigation",
+      footerNav: "Footer navigation",
+      backToTop: "Back to top",
+      opensNewTab: "Opens in a new tab"
+    },
+
+    nav: {
+      features: "Features",
+      neural: "Neural Core",
+      about: "About",
+      app: "App",
+      roadmap: "Roadmap",
+      faq: "FAQ",
+      contact: "Contact",
+      get: "Get AIRA",
+      updates: "Updates",
+      developer: "Developer",
+      feedback: "Feedback",
+      home: "Home",
+      privacy: "Privacy Policy",
+      terms: "Terms & Conditions"
+    },
+
+    common: {
+      placeholder: "Placeholder",
+      pending: "Pending verification",
+      backHome: "Back to AIRA AI"
+    },
+
+    status: {
+      available: "Available",
+      dev: "In Development",
+      soon: "Coming Soon"
+    },
+
+    hero: {
+      eyebrow: "Personal AI assistant · Built for Android",
+      titleA: "Meet AIRA AI —",
+      titleB: "Your Intelligent AI Companion.",
+      subtitle: "AIRA AI brings conversation, voice, memory, and everyday task support into one focused Android experience — so you can think, plan, and get things done with less friction.",
+      explore: "Explore Features",
+      download: "Download AIRA",
+      contact: "Contact Us",
+      meta1: "Android-first",
+      meta2: "Voice + text",
+      meta3: "Memory-aware",
+      stageLabel: "AIRA Neural Core",
+      stageHint: "A living network of capability",
+      chipVoice: "Voice",
+      chipMemory: "Memory",
+      chipTools: "Tools",
+      chipTasks: "Tasks",
+      scroll: "Scroll to explore",
+      ticker: {
+        chat: "AI Smart Chat",
+        voice: "Voice Assistant",
+        memory: "AI Memory",
+        tasks: "Smart Tasks",
+        tools: "AI Tools",
+        apps: "App Launching",
+        whatsapp: "WhatsApp Assistance",
+        vision: "Screen Vision — Coming Soon"
+      }
+    },
+
+    features: {
+      eyebrow: "Capabilities",
+      title: "One companion. Many ways to move your day forward.",
+      lead: "From a quick question to a multi-step task, AIRA is designed to work across the moments that fill your day. Every feature is clearly labeled by its current status.",
+      filterLabel: "Filter features by availability",
+      all: "All features",
+      legend: "Availability note: features marked In Development or Coming Soon are not yet fully available. Feature availability may vary by app version and region.",
+      showing: "Showing {shown} of {total} features",
+      benefits: "Why it helps"
+    },
+
+    f1: {
+      name: "AI Smart Chat",
+      desc: "Ask questions, brainstorm ideas, draft text, or think through a problem in a natural conversation. AIRA keeps the exchange focused and easy to follow, from a single question to a longer discussion.",
+      b1: "Clear, context-aware replies",
+      b2: "Help with writing, learning, and planning",
+      b3: "A conversation that follows your flow"
+    },
+
+    f2: {
+      name: "Voice Assistant",
+      desc: "Talk to AIRA when typing is not convenient. Use your voice to ask a question, set something in motion, or continue a conversation while your hands are busy.",
+      b1: "Hands-free questions and follow-ups",
+      b2: "A faster way to capture a thought",
+      b3: "Switch between speaking and typing"
+    },
+
+    f3: {
+      name: "AI Memory",
+      desc: "Keep useful context available across conversations. AIRA can hold onto details you choose to share, so you spend less time repeating yourself and more time moving forward.",
+      b1: "Less repetition across chats",
+      b2: "Personal context that stays useful",
+      b3: "Built to support continuity"
+    },
+
+    f4: {
+      name: "Smart Tasks",
+      desc: "Turn intentions into action. AIRA helps you organize reminders, break down to-dos, and keep track of the small things that matter during a busy day.",
+      b1: "Reminders and to-dos in one place",
+      b2: "Break bigger goals into next steps",
+      b3: "Spend less energy keeping track"
+    },
+
+    f5: {
+      name: "AI Tools",
+      desc: "Go beyond a single reply. AIRA brings useful tools into the conversation — from searching and summarizing to translating and drafting — so one request can lead to a finished result.",
+      b1: "Purpose-built helpers on demand",
+      b2: "Fewer app switches mid-task",
+      b3: "From question to finished output"
+    },
+
+    f6: {
+      name: "Neural Agent System",
+      desc: "AIRA’s agent layer is being built to coordinate specialized capabilities — conversation, voice, memory, tasks, tools, apps, and messaging — around a single goal. It is shown here as a transparent architecture preview, not a finished release.",
+      b1: "Shared context across capabilities",
+      b2: "Coordinated, goal-focused workflows",
+      b3: "Designed for transparent handoffs",
+      tag: "Architecture preview"
+    },
+
+    f7: {
+      name: "App Launching",
+      desc: "Move from intent to the right app with less tapping. AIRA can open supported Android applications when you ask, helping you get to the screen you need without hunting through your home screen.",
+      b1: "Open supported apps by request",
+      b2: "Fewer taps to get started",
+      b3: "Useful when your hands are full"
+    },
+
+    f8: {
+      name: "WhatsApp Assistance",
+      desc: "Ask AIRA to prepare a message, then let it open WhatsApp so you can review the text and choose to send it yourself. AIRA helps with the drafting — you stay in control of the send button.",
+      b1: "Clear, ready-to-review message drafts",
+      b2: "A smooth handoff into WhatsApp",
+      b3: "You review and send manually"
+    },
+
+    f9: {
+      name: "Screen Vision",
+      desc: "Planned as a permission-based way for AIRA to understand what is on your screen and help with the context in front of you. Screen Vision is not available yet; it will only be introduced with explicit permission once the capability is ready.",
+      b1: "Understand on-screen context (planned)",
+      b2: "Permission-based by design (planned)",
+      b3: "No access today — not enabled"
+    },
+
+    f10: {
+      name: "Future AI Capabilities",
+      desc: "AIRA is a product in motion. The road ahead explores richer multimodal understanding, more proactive help, deeper automation, and smarter on-device experiences. These are exploratory directions, not released features or dated promises.",
+      b1: "Multimodal understanding",
+      b2: "More proactive assistance",
+      b3: "Deeper everyday automation"
+    },
+
+    demo: {
+      chat: {
+        user: "Plan a relaxed weekend in Dhaka",
+        ai: "Here’s a simple two-day plan with food stops, quiet places, and time to rest.",
+        input: "Ask AIRA anything…",
+        chip: "Context carried"
+      },
+      voice: {
+        state: "Listening…",
+        line: "“Remind me to call home at 8 PM.”"
+      },
+      memory: {
+        m1: "Prefers short, clear answers",
+        m2: "Working on an Android app",
+        m3: "Evening reminders work best",
+        tag: "Context ready"
+      },
+      tasks: {
+        t1: "Review project notes",
+        t2: "Reminder · 8:00 PM",
+        t3: "Plan tomorrow’s top three",
+        done: "Done",
+        next: "Next"
+      },
+      tools: {
+        search: "Search",
+        write: "Write",
+        translate: "Translate",
+        summarize: "Summarize",
+        calculate: "Calculate",
+        more: "More"
+      },
+      apps: {
+        phone: "Phone",
+        camera: "Camera",
+        maps: "Maps",
+        music: "Music",
+        notes: "Notes",
+        settings: "Settings",
+        opening: "Opening…"
+      },
+      whatsapp: {
+        title: "Message draft",
+        sub: "Ready for your review",
+        bubble: "Hi! I’d like to confirm tomorrow’s appointment at 5 PM.",
+        review: "Review first",
+        open: "Open WhatsApp ↗"
+      },
+      vision: {
+        lock: "Not active yet",
+        note: "Coming Soon"
+      },
+      future: {
+        c1: "Multimodal understanding",
+        c2: "Proactive assistance",
+        c3: "Deeper automation",
+        c4: "On-device intelligence",
+        tag: "Exploratory roadmap"
+      }
+    },
+
+    neural: {
+      eyebrow: "Neural Core",
+      title: "A living map of your AI companion.",
+      lead: "Eight capability nodes, one connected core. Explore how AIRA’s assistant architecture brings conversation, voice, memory, tasks, tools, apps, messaging, and future vision together. Tap a node to see what it does.",
+      statusTitle: "Core status",
+      statusVoice: "Voice",
+      statusMemory: "Memory",
+      statusTools: "Tools",
+      statusTasks: "Tasks",
+      pause: "Pause motion",
+      play: "Play motion",
+      hint: "Tap a node to explore",
+      nodeOf: "Node {n} of {total}",
+      stageNote: "Illustrative visualization · Not a live diagnostic",
+      activeLabel: "Selected node"
+    },
+
+    agents: {
+      chat: {
+        name: "Conversation Agent",
+        role: "AI Smart Chat",
+        desc: "Handles natural-language questions, drafting, brainstorming, and follow-up conversation with context.",
+        status: "available"
+      },
+      voice: {
+        name: "Voice Agent",
+        role: "Voice Assistant",
+        desc: "Turns speech into action and replies in a conversational flow, so you can interact without typing.",
+        status: "available"
+      },
+      memory: {
+        name: "Memory Agent",
+        role: "AI Memory",
+        desc: "Keeps useful details available across conversations to reduce repetition and support continuity.",
+        status: "available"
+      },
+      tasks: {
+        name: "Task Agent",
+        role: "Smart Tasks",
+        desc: "Helps shape reminders, to-dos, and next steps into an organized plan for the day.",
+        status: "available"
+      },
+      tools: {
+        name: "Tools Agent",
+        role: "AI Tools",
+        desc: "Connects a request to useful capabilities such as search, writing, translation, summarization, and calculation.",
+        status: "available"
+      },
+      apps: {
+        name: "App Launch Agent",
+        role: "App Launching",
+        desc: "Opens supported Android apps when asked, reducing taps on the way to the screen you need.",
+        status: "available"
+      },
+      whatsapp: {
+        name: "WhatsApp Agent",
+        role: "WhatsApp Assistance",
+        desc: "Prepares a message and opens WhatsApp for your review. You stay in control of sending.",
+        status: "available"
+      },
+      vision: {
+        name: "Vision Agent",
+        role: "Screen Vision",
+        desc: "Planned to understand on-screen context with explicit permission. Not available yet.",
+        status: "soon"
+      }
+    },
+
+    about: {
+      eyebrow: "About AIRA",
+      title: "More than answers. A companion built around your day.",
+      lead: "AIRA AI is a personal AI assistant designed for Android — a single, calm place to ask, plan, remember, and act. It is built to make everyday technology feel more natural and less fragmented.",
+      p1: "Too many everyday tasks are scattered across apps, notes, reminders, and chat windows. AIRA was created to close that gap: one intelligent companion that understands what you need and helps you move to the next step.",
+      p2: "The vision is simple: an assistant that is genuinely useful, honest about what it can do, and respectful of the person using it. The future roadmap focuses on deeper understanding, smoother automation, and experiences that make Android feel more personal.",
+      statement: "Designed with intent. Labeled with honesty.",
+      orbit: {
+        ask: "Ask",
+        plan: "Plan",
+        remember: "Remember",
+        act: "Act"
+      },
+      pillars: {
+        p1t: "What AIRA is",
+        p1d: "A personal AI assistant for Android that brings conversation, voice, memory, tasks, tools, app launching, and WhatsApp assistance into one connected experience.",
+        p2t: "Why it was created",
+        p2d: "To reduce the friction between having an intention and getting it done — and to make helpful AI feel approachable in everyday life, not complicated.",
+        p3t: "The vision",
+        p3d: "An assistant that understands context, grows more helpful over time, and stays transparent about its abilities and limitations.",
+        p4t: "Everyday help",
+        p4d: "From a quick question at breakfast to planning a task-filled afternoon, AIRA is designed to be the companion you can reach for throughout the day."
+      }
+    },
+
+    app: {
+      eyebrow: "Inside AIRA",
+      title: "A calm interface for a capable assistant.",
+      lead: "Explore illustrative previews of AIRA’s core experiences. These are interface mockups, clearly labeled as placeholders until official app screenshots are added.",
+      previewNote: "Illustrative preview — not an actual app screenshot.",
+      previewOf: "Preview {n} of {total}",
+      tabsLabel: "Choose an interface preview",
+      tabs: {
+        chat: {
+          tab: "Chat",
+          title: "Chat that keeps up",
+          desc: "Ask naturally, build on previous messages, and move from a question to a useful answer without losing the thread."
+        },
+        voice: {
+          tab: "Voice",
+          title: "Talk when typing can wait",
+          desc: "A focused voice space for quick questions, reminders, and hands-free follow-ups."
+        },
+        tasks: {
+          tab: "Tasks",
+          title: "A clearer view of what’s next",
+          desc: "See reminders and to-dos in a simple list, so the next step is always easy to find."
+        },
+        memory: {
+          tab: "Memory",
+          title: "Context that carries forward",
+          desc: "Useful details stay close, helping AIRA pick up where you left off."
+        }
+      },
+      dlTitle: "Download AIRA for Android",
+      dlLead: "The official Release APK will be available here once the download link has been verified. This site does not distribute unverified builds.",
+      dlBtn: "Download APK",
+      dlPending: "APK link pending verification",
+      meta: {
+        version: "Version",
+        platform: "Platform",
+        minAndroid: "Minimum Android",
+        size: "APK size",
+        releaseDate: "Release date",
+        platformValue: "Android",
+        releaseNotes: "Release notes"
+      },
+      metaNote: "Version details and release notes are placeholders until verified product information is provided."
+    },
+
+    phone: {
+      ready: "Ready",
+      greeting: "Good evening",
+      greetingSub: "How can I help today?",
+      suggestion1: "Plan my evening",
+      suggestion2: "Summarize a note",
+      suggestion3: "Set a reminder",
+      chatUser: "Remind me to call home at 8 PM.",
+      chatAi: "Done — I’ve set a reminder for 8:00 PM.",
+      input: "Message AIRA…",
+      listening: "Listening…",
+      voiceLine: "“What’s on my list for tomorrow?”",
+      voiceHint: "Tap the orb to speak",
+      tasksTitle: "Today",
+      task1: "Review project notes",
+      task2: "Call home · 8:00 PM",
+      task3: "Draft weekend plan",
+      taskDone1: "Done",
+      taskDone2: "Reminder set",
+      taskOpen: "Next",
+      memoryTitle: "Memory",
+      mem1: "Prefers concise answers",
+      mem2: "Planning a weekend trip",
+      mem3: "Evening reminders work best",
+      memNote: "Context ready for your next chat"
+    },
+
+    roadmap: {
+      eyebrow: "Feature Roadmap",
+      title: "Where AIRA is today — and where it’s headed.",
+      lead: "A transparent look at what is available now, what is in development, and what is planned next. Timelines are intentionally omitted; roadmap items may change.",
+      colNow: "Available now",
+      colDev: "In development",
+      colSoon: "Coming soon",
+      devTitle: "Neural Agent System",
+      devText: "A coordinated agent layer that brings AIRA’s capabilities together around shared context and goals. Currently a preview; release timing is not announced.",
+      devMeta: "Status: Architecture preview",
+      soon1Title: "Screen Vision",
+      soon1Text: "Permission-based understanding of on-screen content. Not available yet.",
+      soon2Title: "Future AI capabilities",
+      soon2Text: "Exploratory work across multimodal understanding, proactive help, deeper automation, and on-device intelligence.",
+      soon2Meta: "Exploratory · No release date",
+      note: "Roadmap items are indicative, not commitments or dated promises."
+    },
+
+    updates: {
+      eyebrow: "Latest Updates",
+      title: "What’s new with AIRA.",
+      lead: "Announcements about the website, the app, and the next releases will appear here.",
+      u1: {
+        tag: "Website · Live",
+        meta: "Foundation release",
+        title: "The official AIRA AI website is live",
+        text: "Explore AIRA’s capabilities, see each feature’s current status, tour the neural core, and reach the team from one bilingual home — in English and Bangla."
+      },
+      u2: {
+        tag: "App · Release notes pending",
+        meta: "Placeholder",
+        title: "AIRA for Android — release details",
+        text: "App version information, verified APK download link, and official release notes will be published here once provided and checked."
+      }
+    },
+
+    developer: {
+      eyebrow: "Developer Information",
+      title: "Built with intent by an independent creator.",
+      text: "AIRA AI is an independent product. Developer profile details are placeholders until the official information is supplied.",
+      labels: {
+        name: "Developer",
+        role: "Role",
+        bio: "About the developer"
+      },
+      cta: "Contact developer"
+    },
+
+    contact: {
+      eyebrow: "Contact & Social",
+      title: "Let’s talk about AIRA.",
+      lead: "Questions, ideas, bug reports, or collaboration proposals — choose the channel that works for you. Official contact details are being finalized, so the buttons below are clearly labeled as placeholders for now.",
+      whatsapp: {
+        label: "WhatsApp",
+        desc: "Chat about AIRA, report an issue, or ask a question.",
+        action: "Message on WhatsApp",
+        message: "Hello AIRA AI team! I’d like to know more about AIRA AI."
+      },
+      telegram: {
+        label: "Telegram",
+        desc: "Follow updates or reach out directly.",
+        action: "Open Telegram"
+      },
+      email: {
+        label: "Email",
+        desc: "Best for detailed feedback, business, or press inquiries.",
+        action: "Send an email"
+      },
+      socialTitle: "Follow AIRA",
+      socialNote: "Social profiles are placeholders until official links are added.",
+      social: {
+        x: "X (Twitter)",
+        instagram: "Instagram",
+        youtube: "YouTube",
+        linkedin: "LinkedIn",
+        github: "GitHub"
+      },
+      feedback: {
+        title: "Share feedback",
+        lead: "Tell us what you think, what’s missing, or what could be better. This form prepares an email in your own mail app — nothing is stored on this website.",
+        name: "Your name",
+        namePh: "e.g. Ayesha Rahman",
+        email: "Email address",
+        emailPh: "you@example.com",
+        topic: "Topic",
+        topicPh: "Choose a topic",
+        topicGeneral: "General question",
+        topicFeature: "Feature request",
+        topicBug: "Bug report",
+        topicFeedback: "Website feedback",
+        message: "Message",
+        messagePh: "Share your thoughts…",
+        submit: "Prepare feedback email",
+        note: "By continuing, your email app opens with this message ready to send. You decide whether to send it.",
+        errName: "Please enter your name.",
+        errEmail: "Please enter a valid email address.",
+        errTopic: "Please choose a topic.",
+        errMessage: "Please write at least 10 characters.",
+        errMessageLong: "Please keep your message under 1,000 characters.",
+        opening: "Opening your email app…",
+        mailSubject: "AIRA AI feedback — {topic}",
+        mailName: "Name",
+        mailEmail: "Email",
+        mailTopic: "Topic",
+        mailMessage: "Message"
+      }
+    },
+
+    faq: {
+      eyebrow: "FAQ",
+      title: "Questions, answered plainly.",
+      lead: "Everything you need to know about AIRA AI before you download or reach out.",
+      ctaTitle: "Still have a question?",
+      ctaText: "Reach out through the contact channels or send feedback directly.",
+      ctaBtn: "Contact us",
+      items: [
+        {
+          q: "What is AIRA AI?",
+          a: "AIRA AI is a personal AI assistant designed for Android. It brings chat, voice, memory, smart tasks, AI tools, app launching, and WhatsApp assistance into one companion-style app. Not every capability is available yet, and each feature on this site is labeled with its current status."
+        },
+        {
+          q: "What can AIRA AI do?",
+          a: "Based on the features listed on this site, AIRA can hold conversations, take voice input, remember useful context, help organize tasks, use AI tools, open supported Android apps on request, and prepare WhatsApp messages for you to review and send. The Neural Agent System is in development, while Screen Vision and future capabilities are not yet available."
+        },
+        {
+          q: "Is AIRA AI available for Android?",
+          a: "Yes — AIRA AI is built for Android. This website is ready to host the official Release APK, but the verified download link has not been added yet. Until it appears here, no APK is being distributed through this site."
+        },
+        {
+          q: "Is AIRA AI free?",
+          a: "Pricing has not been announced on this website, so we cannot confirm whether AIRA AI will be free or paid. Any official pricing details will be published here and through AIRA’s official channels when available."
+        },
+        {
+          q: "How can I download AIRA AI?",
+          a: "Once the verified Release APK link is published, use the “Download APK” button in the App section. Install only from the official link on this website, and avoid modified or repackaged APK files from unknown sources."
+        },
+        {
+          q: "How does AIRA AI protect user privacy?",
+          a: "We do not make privacy claims that have not been verified. This website itself uses no analytics or advertising trackers and stores only your language and motion preferences in your browser. The AIRA Android app’s permissions, data handling, and privacy practices must be documented separately before release; see the Privacy Policy for the current disclosure."
+        },
+        {
+          q: "How can I contact the developer?",
+          a: "Use the WhatsApp, Telegram, or email buttons in the Contact section, or send feedback through the form. Official contact details are being finalized, so those channels are currently shown as placeholders."
+        }
+      ]
+    },
+
+    footer: {
+      tagline: "A personal AI companion for Android — built to help you think, plan, and get things done.",
+      explore: "Explore",
+      more: "More",
+      connect: "Connect",
+      legalTitle: "Legal",
+      rights: "© {year} AIRA AI. All rights reserved.",
+      built: "Designed for Android · English & বাংলা",
+      legal: "Android is a trademark of Google LLC. WhatsApp is a trademark of Meta Platforms, Inc. AIRA AI is an independent product.",
+      statusNote: "Feature statuses are labeled honestly. Placeholders are marked until verified details are supplied."
+    },
+
+    dialog: {
+      close: "Close",
+      contact: "Go to Contact",
+      copy: "Copy message",
+      copied: "Copied to clipboard",
+      copyFailed: "Couldn’t copy automatically. Please select and copy the text.",
+      placeholderTitle: "This link isn’t ready yet",
+      placeholderGeneric: "This item is still shown as a placeholder. An official detail will be added here soon.",
+      wa: "The official WhatsApp number hasn’t been added yet. Once it is configured, this button will open wa.me with a ready-to-send greeting.",
+      tg: "The official Telegram profile or channel hasn’t been added yet. Once configured, this button will open the correct Telegram profile.",
+      email: "The official email address hasn’t been added yet. Once configured, this button will open your email app with a new message.",
+      social: "This social profile hasn’t been added yet. Official AIRA AI social links will appear here once they are ready.",
+      download: "The verified Release APK link hasn’t been added yet. A download will be available here after the release build has been verified. No unverified APK is distributed through this site.",
+      feedbackTitle: "Your feedback is ready",
+      feedbackBody: "The official email address isn’t configured yet, so your email app couldn’t be opened automatically. Copy your message below and send it once a contact channel is available.",
+      feedbackCopy: "Copy feedback",
+      feedbackCopied: "Feedback copied to clipboard"
+    },
+
+    legal: {
+      effective: "Last updated: {date}",
+      toc: "On this page",
+      disclaimerTitle: "Before publishing",
+      privacyDisclaimer: "This policy is a good-faith disclosure for the current website and is not legal advice. Have it reviewed before publishing.",
+      termsDisclaimer: "These terms are a general template for the current website and are not legal advice. Have them reviewed before publishing."
+    },
+
+    privacy: {
+      metaTitle: "Privacy Policy — AIRA AI",
+      metaDesc: "How the AIRA AI website handles information, what is stored in your browser, and what still needs to be documented for the Android app.",
+      title: "Privacy Policy",
+      intro: "This policy explains how the AIRA AI website handles information. It describes only what is currently true and clearly marks what still needs to be finalized.",
+      s1t: "1. Scope",
+      s1p: "This Privacy Policy applies to the AIRA AI informational website. It does not describe the AIRA Android app’s data practices; those must be documented separately and verified before the app is released.",
+      s2t: "2. Information this website handles",
+      s2p: "This is a static website. It does not require an account, and it does not use analytics, advertising networks, or tracking cookies.",
+      s2l1: "Language and motion preferences are saved in your browser’s local storage so the site remembers your choices. They are not sent to us.",
+      s2l2: "If the site is hosted by a third-party provider, that provider may process standard technical logs (such as IP address, browser type, and request time) for security and reliability under its own policy.",
+      s3t: "3. Feedback form",
+      s3p: "The feedback form does not send data to an AIRA AI server. When you submit it, your device prepares an email in your own email app; nothing is sent until you choose to send it. If the official email address has not been configured, the site offers to copy your prepared message instead.",
+      s4t: "4. Contact links and social platforms",
+      s4p: "WhatsApp, Telegram, email, and social media buttons open third-party services. Their privacy policies and terms apply to anything you do there. Information you choose to send through an official AIRA AI channel is handled according to the practices of the platform you use and the developer’s response process.",
+      s5t: "5. AIRA Android app privacy",
+      s5p: "The AIRA Android app is not distributed through this site until a verified Release APK link is supplied. Before release, this section must be completed with verified details about permissions, data collection, storage, sharing, retention, and user controls. AIRA AI does not claim privacy practices that have not been confirmed.",
+      s5ph: "[APP_PRIVACY_DETAILS]",
+      s6t: "6. Your choices",
+      s6p: "You can clear stored language and motion preferences at any time by clearing this site’s data in your browser. You can choose not to use third-party contact links or the email-based feedback form.",
+      s7t: "7. Changes to this policy",
+      s7p: "If this policy changes, the updated version will be posted on this page with a new effective date. Material changes should be reviewed before they take effect.",
+      s8t: "8. Contact",
+      s8p: "For privacy questions, use the contact channels in the Contact section of the homepage. Official contact details are placeholders until they are added."
+    },
+
+    terms: {
+      metaTitle: "Terms & Conditions — AIRA AI",
+      metaDesc: "The terms that apply to the AIRA AI informational website, including feature availability, placeholders, third-party links, and responsible use.",
+      title: "Terms & Conditions",
+      intro: "By accessing or using the AIRA AI website, you agree to these Terms & Conditions. If you do not agree, please do not use the site.",
+      s1t: "1. Informational purpose",
+      s1p: "This website provides information about AIRA AI, a personal AI assistant for Android. Content is provided for general information and may be updated, corrected, or changed without notice.",
+      s2t: "2. Feature availability and placeholders",
+      s2p: "Feature statuses (Available, In Development, Coming Soon) describe the current plan and do not guarantee that a feature will be released on a particular date or at all. Version details, release notes, download links, screenshots, contact details, and other items marked as placeholders are not final offers or commitments.",
+      s3t: "3. No pricing or payment",
+      s3p: "No pricing is announced on this website, and the site does not process payments or collect billing information. Any future pricing will be published through official channels.",
+      s4t: "4. Downloads and third-party services",
+      s4p: "When an official APK link is provided, downloads may be subject to additional terms or platform rules. WhatsApp, Telegram, email, social networks, and other third-party services are governed by their own terms and privacy policies. AIRA AI is not responsible for third-party services.",
+      s5t: "5. AI outputs and responsible use",
+      s5p: "AI assistants can make mistakes or produce incomplete or inaccurate information. Verify important details before relying on AI output, especially for medical, legal, financial, or safety-related matters. You are responsible for how you use AIRA AI and any content you submit.",
+      s6t: "6. Acceptable use",
+      s6p: "You agree to use this website lawfully and respectfully. In particular:",
+      s6l1: "Do not use this website for unlawful purposes or in a way that harms others.",
+      s6l2: "Do not attempt to disrupt, overload, or gain unauthorized access to the site or its infrastructure.",
+      s6l3: "Do not misrepresent affiliation with AIRA AI or redistribute modified APK files as official releases.",
+      s7t: "7. Intellectual property",
+      s7p: "The AIRA AI name, logo, visual design, written content, and website code are part of the AIRA AI project and are protected by applicable law, except for third-party trademarks and open-source assets. Fonts are used under the SIL Open Font License. You may not copy or redistribute site content as your own without permission.",
+      s8t: "8. Disclaimer and limitation of liability",
+      s8p: "The website is provided “as is” and “as available” without warranties of any kind, to the extent permitted by law. AIRA AI and its developer are not liable for indirect or consequential losses arising from use of, or inability to use, the website or third-party links.",
+      s9t: "9. Changes to these terms",
+      s9p: "We may update these terms as the website and product evolve. Continued use of the site after changes are posted means you accept the revised terms.",
+      s10t: "10. Contact",
+      s10p: "Questions about these terms can be sent through the contact channels on the homepage. Official contact details are placeholders until they are added.",
+      trademark: "Android is a trademark of Google LLC. WhatsApp is a trademark of Meta Platforms, Inc. AIRA AI is an independent product and is not affiliated with or endorsed by these companies."
+    },
+
+    notFound: {
+      metaTitle: "Page not found — AIRA AI",
+      title: "Lost in the network.",
+      text: "The page you were looking for doesn’t exist or may have moved. Let’s get you back to AIRA.",
+      cta: "Return to homepage"
+    }
+  };
+
+  var bn = {
+    meta: {
+      title: "AIRA AI — আপনার বুদ্ধিমান AI সঙ্গী | Android পার্সোনাল AI অ্যাসিস্ট্যান্ট",
+      description: "AIRA AI-র সাথে পরিচিত হোন—Android-এর জন্য তৈরি একটি পার্সোনাল AI অ্যাসিস্ট্যান্ট। AI চ্যাট, ভয়েস, মেমোরি, স্মার্ট টাস্ক, টুলস, অ্যাপ লঞ্চিং, WhatsApp সহায়তা এবং আগামী সম্ভাবনাগুলো দেখুন।"
+    },
+
+    a11y: {
+      skip: "মূল বিষয়বস্তুতে যান",
+      home: "AIRA AI — হোম",
+      openMenu: "নেভিগেশন মেনু খুলুন",
+      closeMenu: "নেভিগেশন মেনু বন্ধ করুন",
+      langLabel: "ভাষা নির্বাচন করুন",
+      primaryNav: "প্রধান নেভিগেশন",
+      footerNav: "ফুটার নেভিগেশন",
+      backToTop: "উপরে ফিরে যান",
+      opensNewTab: "নতুন ট্যাবে খুলবে"
+    },
+
+    nav: {
+      features: "ফিচার",
+      neural: "নিউরাল কোর",
+      about: "পরিচিতি",
+      app: "অ্যাপ",
+      roadmap: "রোডম্যাপ",
+      faq: "প্রশ্নোত্তর",
+      contact: "যোগাযোগ",
+      get: "AIRA নিন",
+      updates: "আপডেট",
+      developer: "ডেভেলপার",
+      feedback: "ফিডব্যাক",
+      home: "হোম",
+      privacy: "প্রাইভেসি পলিসি",
+      terms: "শর্তাবলি"
+    },
+
+    common: {
+      placeholder: "প্লেসহোল্ডার",
+      pending: "যাচাই বাকি",
+      backHome: "AIRA AI-তে ফিরে যান"
+    },
+
+    status: {
+      available: "উপলব্ধ",
+      dev: "উন্নয়নাধীন",
+      soon: "শীঘ্রই আসছে"
+    },
+
+    hero: {
+      eyebrow: "পার্সোনাল AI অ্যাসিস্ট্যান্ট · Android-এর জন্য",
+      titleA: "AIRA AI-র সঙ্গে পরিচয় —",
+      titleB: "আপনার বুদ্ধিমান AI সঙ্গী।",
+      subtitle: "AIRA AI কথোপকথন, ভয়েস, মেমোরি এবং দৈনন্দিন কাজের সহায়তাকে একটি গোছানো Android অভিজ্ঞতায় একত্র করে—যাতে আপনি কম ঝামেলায় ভাবতে, পরিকল্পনা করতে এবং কাজ শেষ করতে পারেন।",
+      explore: "ফিচারগুলো দেখুন",
+      download: "AIRA ডাউনলোড করুন",
+      contact: "যোগাযোগ করুন",
+      meta1: "Android-কেন্দ্রিক",
+      meta2: "ভয়েস + টেক্সট",
+      meta3: "মেমোরি-সচেতন",
+      stageLabel: "AIRA নিউরাল কোর",
+      stageHint: "সক্ষমতার এক জীবন্ত নেটওয়ার্ক",
+      chipVoice: "ভয়েস",
+      chipMemory: "মেমোরি",
+      chipTools: "টুলস",
+      chipTasks: "টাস্ক",
+      scroll: "আরও দেখতে স্ক্রল করুন",
+      ticker: {
+        chat: "AI স্মার্ট চ্যাট",
+        voice: "ভয়েস অ্যাসিস্ট্যান্ট",
+        memory: "AI মেমোরি",
+        tasks: "স্মার্ট টাস্ক",
+        tools: "AI টুলস",
+        apps: "অ্যাপ লঞ্চিং",
+        whatsapp: "WhatsApp সহায়তা",
+        vision: "স্ক্রিন ভিশন — শীঘ্রই আসছে"
+      }
+    },
+
+    features: {
+      eyebrow: "সক্ষমতাসমূহ",
+      title: "এক সঙ্গী। দিনকে এগিয়ে নেওয়ার অনেক উপায়।",
+      lead: "ছোট্ট একটি প্রশ্ন থেকে একাধিক ধাপের কাজ—দিনের প্রতিটি মুহূর্তে পাশে থাকার জন্যই AIRA। প্রতিটি ফিচারের বর্তমান অবস্থা এখানে স্পষ্টভাবে জানানো হয়েছে।",
+      filterLabel: "Availability অনুযায়ী ফিচার ফিল্টার করুন",
+      all: "সব ফিচার",
+      legend: "Availability নোট: In Development বা Coming Soon হিসেবে চিহ্নিত ফিচারগুলো এখনো সম্পূর্ণভাবে উপলব্ধ নয়। অ্যাপের ভার্সন ও অঞ্চলভেদে ফিচারের প্রাপ্যতা ভিন্ন হতে পারে।",
+      showing: "{total}-টির মধ্যে {shown}টি ফিচার দেখানো হচ্ছে",
+      benefits: "কেন উপকারী"
+    },
+
+    f1: {
+      name: "AI স্মার্ট চ্যাট",
+      desc: "স্বাভাবিক কথোপকথনে প্রশ্ন করুন, আইডিয়া ব্রেইনস্টর্ম করুন, লেখা ড্রাফট করুন বা কোনো সমস্যা নিয়ে ভাবুন। একটি প্রশ্ন থেকে দীর্ঘ আলোচনা—AIRA কথোপকথনকে গোছানো ও সহজে অনুসরণযোগ্য রাখে।",
+      b1: "স্পষ্ট ও প্রেক্ষাপট-সচেতন উত্তর",
+      b2: "লেখা, শেখা ও পরিকল্পনায় সহায়তা",
+      b3: "আপনার গতিতে এগোনো কথোপকথন"
+    },
+
+    f2: {
+      name: "ভয়েস অ্যাসিস্ট্যান্ট",
+      desc: "টাইপ করা অসুবিধাজনক হলে AIRA-র সাথে কথা বলুন। প্রশ্ন করতে, কোনো কাজ শুরু করতে বা হাত ব্যস্ত থাকা অবস্থায় কথোপকথন চালিয়ে যেতে আপনার কণ্ঠস্বর ব্যবহার করুন।",
+      b1: "হাত ছাড়াই প্রশ্ন ও ফলো-আপ",
+      b2: "মনের ভাব দ্রুত প্রকাশের উপায়",
+      b3: "কথা বলা ও টাইপ করার মধ্যে সুইচ"
+    },
+
+    f3: {
+      name: "AI মেমোরি",
+      desc: "কথোপকথনের পরেও প্রয়োজনীয় প্রেক্ষাপট সংরক্ষিত রাখুন। আপনি যে তথ্য শেয়ার করতে চান, AIRA তা মনে রাখতে পারে—ফলে একই কথা বারবার বলার প্রয়োজন হয় না, কাজ এগিয়ে নেওয়াই সহজ হয়।",
+      b1: "চ্যাটে চ্যাটে কম পুনরাবৃত্তি",
+      b2: "কাজে আসা ব্যক্তিগত প্রেক্ষাপট",
+      b3: "ধারাবাহিকতা রক্ষায় সহায়ক"
+    },
+
+    f4: {
+      name: "স্মার্ট টাস্ক",
+      desc: "ইচ্ছাকে কাজে রূপ দিন। ব্যস্ত দিনে রিমাইন্ডার গোছানো, কাজের ধাপ ভাগ করা এবং ছোট ছোট গুরুত্বপূর্ণ বিষয় মনে রাখতে AIRA সহায়তা করে।",
+      b1: "রিমাইন্ডার ও কাজ এক জায়গায়",
+      b2: "বড় লক্ষ্যকে ছোট ধাপে ভাগ করুন",
+      b3: "কিছু মনে রাখতে কম শক্তি ব্যয়"
+    },
+
+    f5: {
+      name: "AI টুলস",
+      desc: "একটি উত্তরের পর থামতে হয় না। খোঁজা, সারসংক্ষেপ, অনুবাদ থেকে লেখা তৈরি—AIRA প্রয়োজনীয় টুলগুলো কথোপকথনের ভেতরেই এনে দেয়, যাতে একটি অনুরোধ থেকেই সম্পূর্ণ ফল পাওয়া যায়।",
+      b1: "প্রয়োজনমতো কাজের সহায়ক টুল",
+      b2: "কাজের মাঝে কম অ্যাপ বদল",
+      b3: "প্রশ্ন থেকে সম্পূর্ণ ফলাফল"
+    },
+
+    f6: {
+      name: "নিউরাল এজেন্ট সিস্টেম",
+      desc: "AIRA-র এজেন্ট লেয়ারটি বিশেষায়িত সক্ষমতাগুলো—কথোপকথন, ভয়েস, মেমোরি, টাস্ক, টুল, অ্যাপ ও মেসেজিং—একটি লক্ষ্যের চারপাশে সমন্বিত করার জন্য তৈরি হচ্ছে। এটি এখানে স্বচ্ছ একটি আর্কিটেকচার প্রিভিউ হিসেবে দেখানো হচ্ছে, চূড়ান্ত রিলিজ নয়।",
+      b1: "সক্ষমতাগুলোর মধ্যে অভিন্ন প্রেক্ষাপট",
+      b2: "সমন্বিত ও লক্ষ্যকেন্দ্রিক কাজের ধারা",
+      b3: "স্বচ্ছ হ্যান্ডঅফের জন্য পরিকল্পিত",
+      tag: "আর্কিটেকচার প্রিভিউ"
+    },
+
+    f7: {
+      name: "অ্যাপ লঞ্চিং",
+      desc: "কম ট্যাপে ইচ্ছা থেকে সঠিক অ্যাপে পৌঁছান। অনুরোধ করলে AIRA সমর্থিত Android অ্যাপ খুলে দিতে পারে—হোম স্ক্রিন খুঁজে না বেড়িয়ে সরাসরি প্রয়োজনীয় স্ক্রিনে পৌঁছান।",
+      b1: "অনুরোধে সমর্থিত অ্যাপ খোলা",
+      b2: "শুরু করতে কম ট্যাপ",
+      b3: "হাত ব্যস্ত থাকলেও কাজে লাগে"
+    },
+
+    f8: {
+      name: "WhatsApp সহায়তা",
+      desc: "AIRA-কে একটি মেসেজ তৈরি করতে বলুন, তারপর WhatsApp খুলে দেবে—আপনি লেখাটি দেখে নিজেই পাঠানোর সিদ্ধান্ত নিতে পারবেন। ড্রাফটিংয়ে AIRA পাশে থাকে, পাঠানোর নিয়ন্ত্রণ থাকে আপনার হাতেই।",
+      b1: "স্পষ্ট, রিভিউয়ের জন্য প্রস্তুত খসড়া",
+      b2: "WhatsApp-এ সহজ হ্যান্ডঅফ",
+      b3: "আপনি নিজে দেখে পাঠাবেন"
+    },
+
+    f9: {
+      name: "স্ক্রিন ভিশন",
+      desc: "ভবিষ্যতে আপনার স্ক্রিনে কী আছে তা বোঝা এবং সামনের প্রেক্ষাপট অনুযায়ী সাহায্য করার একটি পারমিশন-ভিত্তিক উপায় হিসেবে এটি পরিকল্পিত। স্ক্রিন ভিশন এখনো উপলব্ধ নয়; সক্ষমতা প্রস্তুত হলে স্পষ্ট অনুমতি নিয়েই এটি চালু হবে।",
+      b1: "স্ক্রিনের প্রেক্ষাপট বোঝা (পরিকল্পিত)",
+      b2: "অনুমতিভিত্তিক হওয়ার পরিকল্পনা",
+      b3: "আজ কোনো অ্যাক্সেস নেই—চালু নয়"
+    },
+
+    f10: {
+      name: "ভবিষ্যতের AI সক্ষমতা",
+      desc: "AIRA একটি এগিয়ে চলা প্রোডাক্ট। সামনের পথে আরও সমৃদ্ধ মাল্টিমোডাল বোঝাপড়া, আরও সক্রিয় সহায়তা, গভীর অটোমেশন এবং বুদ্ধিমান অন-ডিভাইস অভিজ্ঞতার সম্ভাবনা রয়েছে। এগুলো অনুসন্ধানমূলক দিক—প্রকাশিত ফিচার বা নির্দিষ্ট সময়ের প্রতিশ্রুতি নয়।",
+      b1: "মাল্টিমোডাল বোঝাপড়া",
+      b2: "আরও সক্রিয় সহায়তা",
+      b3: "আরও গভীর দৈনন্দিন অটোমেশন"
+    },
+
+    demo: {
+      chat: {
+        user: "ঢাকায় আরামদায়ক এক সপ্তাহান্তের পরিকল্পনা করো",
+        ai: "খাবারের জায়গা, শান্ত পরিবেশ আর বিশ্রামের সময়সহ সহজ দুই দিনের একটি পরিকল্পনা এখানে।",
+        input: "AIRA-কে যা কিছু জিজ্ঞাসা করুন…",
+        chip: "প্রেক্ষাপট মনে রাখে"
+      },
+      voice: {
+        state: "শুনছে…",
+        line: "“রাত ৮টায় বাসায় ফোন করার কথা মনে করিয়ে দিও।”"
+      },
+      memory: {
+        m1: "সংক্ষিপ্ত ও স্পষ্ট উত্তর পছন্দ",
+        m2: "একটি Android অ্যাপ নিয়ে কাজ করছেন",
+        m3: "সন্ধ্যার রিমাইন্ডারই বেশি কাজে দেয়",
+        tag: "প্রেক্ষাপট প্রস্তুত"
+      },
+      tasks: {
+        t1: "প্রজেক্টের নোট রিভিউ করা",
+        t2: "রিমাইন্ডার · রাত ৮:০০",
+        t3: "আগামীকালের গুরুত্বপূর্ণ তিনটি কাজ",
+        done: "সম্পন্ন",
+        next: "পরবর্তী"
+      },
+      tools: {
+        search: "খুঁজুন",
+        write: "লিখুন",
+        translate: "অনুবাদ",
+        summarize: "সারাংশ",
+        calculate: "হিসাব",
+        more: "আরও"
+      },
+      apps: {
+        phone: "ফোন",
+        camera: "ক্যামেরা",
+        maps: "ম্যাপ",
+        music: "মিউজিক",
+        notes: "নোট",
+        settings: "সেটিংস",
+        opening: "খুলছে…"
+      },
+      whatsapp: {
+        title: "মেসেজের খসড়া",
+        sub: "আপনার রিভিউয়ের জন্য প্রস্তুত",
+        bubble: "হ্যালো! আগামীকাল বিকেল ৫টার অ্যাপয়েন্টমেন্টটি নিশ্চিত করতে চাই।",
+        review: "আগে দেখে নিন",
+        open: "WhatsApp খুলুন ↗"
+      },
+      vision: {
+        lock: "এখনো চালু হয়নি",
+        note: "শীঘ্রই আসছে"
+      },
+      future: {
+        c1: "মাল্টিমোডাল বোঝাপড়া",
+        c2: "সক্রিয় সহায়তা",
+        c3: "গভীর অটোমেশন",
+        c4: "অন-ডিভাইস বুদ্ধিমত্তা",
+        tag: "অনুসন্ধানমূলক রোডম্যাপ"
+      }
+    },
+
+    neural: {
+      eyebrow: "নিউরাল কোর",
+      title: "আপনার AI সঙ্গীর এক জীবন্ত মানচিত্র।",
+      lead: "আটটি সক্ষমতা নোড, একটিই সংযুক্ত কোর। কথোপকথন, ভয়েস, মেমোরি, টাস্ক, টুল, অ্যাপ, মেসেজিং ও ভবিষ্যতের ভিশন—AIRA-র অ্যাসিস্ট্যান্ট আর্কিটেকচার কীভাবে এগুলোর সংযোগ ঘটায় তা দেখুন। একটি নোডে ট্যাপ করে তার কাজ জানুন।",
+      statusTitle: "কোর স্ট্যাটাস",
+      statusVoice: "ভয়েস",
+      statusMemory: "মেমোরি",
+      statusTools: "টুলস",
+      statusTasks: "টাস্ক",
+      pause: "অ্যানিমেশন থামান",
+      play: "অ্যানিমেশন চালান",
+      hint: "জানতে একটি নোডে ট্যাপ করুন",
+      nodeOf: "{total}টির মধ্যে নোড {n}",
+      stageNote: "চিত্রণমূলক ভিজ্যুয়ালাইজেশন · লাইভ ডায়াগনস্টিক নয়",
+      activeLabel: "নির্বাচিত নোড"
+    },
+
+    agents: {
+      chat: {
+        name: "কথোপকথন এজেন্ট",
+        role: "AI স্মার্ট চ্যাট",
+        desc: "প্রেক্ষাপট মাথায় রেখে স্বাভাবিক ভাষার প্রশ্ন, লেখা, ব্রেইনস্টর্মিং ও ফলো-আপ কথোপকথন সামলায়।",
+        status: "available"
+      },
+      voice: {
+        name: "ভয়েস এজেন্ট",
+        role: "ভয়েস অ্যাসিস্ট্যান্ট",
+        desc: "কথাকে কাজে রূপ দেয় এবং কথোপকথনের ধারায় উত্তর দেয়—টাইপ না করেই ব্যবহার করা যায়।",
+        status: "available"
+      },
+      memory: {
+        name: "মেমোরি এজেন্ট",
+        role: "AI মেমোরি",
+        desc: "কথোপকথনের পরেও প্রয়োজনীয় তথ্য সংরক্ষণ করে পুনরাবৃত্তি কমায় ও ধারাবাহিকতা রাখে।",
+        status: "available"
+      },
+      tasks: {
+        name: "টাস্ক এজেন্ট",
+        role: "স্মার্ট টাস্ক",
+        desc: "রিমাইন্ডার, করণীয় ও পরবর্তী ধাপগুলোকে দিনের একটি গোছানো পরিকল্পনায় সাজাতে সাহায্য করে।",
+        status: "available"
+      },
+      tools: {
+        name: "টুলস এজেন্ট",
+        role: "AI টুলস",
+        desc: "অনুরোধ অনুযায়ী খোঁজা, লেখা, অনুবাদ, সারসংক্ষেপ ও হিসাবের মতো কাজের টুলের সাথে যুক্ত করে।",
+        status: "available"
+      },
+      apps: {
+        name: "অ্যাপ লঞ্চ এজেন্ট",
+        role: "অ্যাপ লঞ্চিং",
+        desc: "অনুরোধ করলে সমর্থিত Android অ্যাপ খুলে দেয়, ফলে প্রয়োজনীয় স্ক্রিনে পৌঁছাতে কম ট্যাপ লাগে।",
+        status: "available"
+      },
+      whatsapp: {
+        name: "WhatsApp এজেন্ট",
+        role: "WhatsApp সহায়তা",
+        desc: "মেসেজ প্রস্তুত করে রিভিউয়ের জন্য WhatsApp খুলে দেয়। পাঠানোর নিয়ন্ত্রণ আপনার হাতেই থাকে।",
+        status: "available"
+      },
+      vision: {
+        name: "ভিশন এজেন্ট",
+        role: "স্ক্রিন ভিশন",
+        desc: "স্পষ্ট অনুমতি নিয়ে স্ক্রিনের প্রেক্ষাপট বোঝার পরিকল্পনা। এখনো উপলব্ধ নয়।",
+        status: "soon"
+      }
+    },
+
+    about: {
+      eyebrow: "AIRA সম্পর্কে",
+      title: "শুধু উত্তর নয়—আপনার পুরো দিনকে ঘিরে গড়া এক সঙ্গী।",
+      lead: "AIRA AI হলো Android-এর জন্য তৈরি একটি পারসোনাল AI অ্যাসিস্ট্যান্ট—জিজ্ঞাসা, পরিকল্পনা, মনে রাখা ও কাজ করার জন্য এক শান্ত, গোছানো জায়গা। দৈনন্দিন প্রযুক্তিকে আরও স্বাভাবিক ও কম বিচ্ছিন্ন করে তোলার জন্যই এর নির্মাণ।",
+      p1: "আমাদের দৈনন্দিন অনেক কাজ ছড়িয়ে থাকে বিভিন্ন অ্যাপ, নোট, রিমাইন্ডার ও চ্যাট উইন্ডোতে। এই দূরত্ব কমাতেই AIRA-র জন্ম—এমন একজন বুদ্ধিমান সঙ্গী, যে আপনার প্রয়োজন বোঝে এবং পরের ধাপে যেতে সাহায্য করে।",
+      p2: "স্বপ্নটা সহজ: এমন একজন অ্যাসিস্ট্যান্ট, যে সত্যিকার অর্থে কাজে আসে, নিজের সক্ষমতা নিয়ে সৎ থাকে এবং ব্যবহারকারীকে সম্মান করে। ভবিষ্যতের রোডম্যাপে রয়েছে আরও গভীর বোঝাপড়া, সহজ অটোমেশন এবং Android-কে আরও ব্যক্তিগত করে তোলার অভিজ্ঞতা।",
+      statement: "উদ্দেশ্য নিয়ে গড়া। সততার সাথে চিহ্নিত।",
+      orbit: {
+        ask: "জিজ্ঞাসা",
+        plan: "পরিকল্পনা",
+        remember: "মনে রাখা",
+        act: "কাজ"
+      },
+      pillars: {
+        p1t: "AIRA কী",
+        p1d: "Android-এর জন্য একটি পারসোনাল AI অ্যাসিস্ট্যান্ট, যা কথোপকথন, ভয়েস, মেমোরি, টাস্ক, টুল, অ্যাপ লঞ্চিং ও WhatsApp সহায়তাকে এক সংযুক্ত অভিজ্ঞতায় আনে।",
+        p2t: "কেন তৈরি",
+        p2d: "ইচ্ছা পোষণ করা আর কাজটি শেষ করার মধ্যকার ঝামেলা কমানো—এবং দৈনন্দিন জীবনে সহায়ক AI-কে জটিল নয়, সহজলভ্য করে তোলা।",
+        p3t: "ভিশন",
+        p3d: "এমন একজন সহায়ক, যে প্রেক্ষাপট বোঝে, সময়ের সাথে আরও কাজে আসে এবং নিজের সক্ষমতা ও সীমাবদ্ধতা নিয়ে স্বচ্ছ থাকে।",
+        p4t: "দৈনন্দিন সহায়তা",
+        p4d: "সকালের নাস্তায় ছোট্ট একটি প্রশ্ন থেকে ব্যস্ত দুপুরের কাজ সাজানো—দিনভর AIRA-কে পাশে পাওয়ার জন্যই এর নকশা।"
+      }
+    },
+
+    app: {
+      eyebrow: "AIRA-র ভেতরে",
+      title: "সক্ষম সহায়কের জন্য এক শান্ত ইন্টারফেস।",
+      lead: "AIRA-র প্রধান অভিজ্ঞতাগুলোর চিত্রণমূলক প্রিভিউ দেখুন। অফিসিয়াল অ্যাপ স্ক্রিনশট যোগ না হওয়া পর্যন্ত এগুলো প্লেসহোল্ডার হিসেবে স্পষ্টভাবে চিহ্নিত ইন্টারফেস মকআপ।",
+      previewNote: "চিত্রণমূলক প্রিভিউ—প্রকৃত অ্যাপ স্ক্রিনশট নয়।",
+      previewOf: "{total}-টির মধ্যে প্রিভিউ {n}",
+      tabsLabel: "একটি ইন্টারফেস প্রিভিউ বেছে নিন",
+      tabs: {
+        chat: {
+          tab: "চ্যাট",
+          title: "সাথে সাথে এগোনো চ্যাট",
+          desc: "স্বাভাবিকভাবে প্রশ্ন করুন, আগের মেসেজের সূত্রে এগিয়ে যান এবং প্রসঙ্গ না হারিয়ে প্রশ্ন থেকে কাজের উত্তর পান।"
+        },
+        voice: {
+          tab: "ভয়েস",
+          title: "টাইপিংয়ের অপেক্ষা না রেখে কথা বলুন",
+          desc: "দ্রুত প্রশ্ন, রিমাইন্ডার ও হাত ছাড়া ফলো-আপের জন্য গোছানো ভয়েস অভিজ্ঞতা।"
+        },
+        tasks: {
+          tab: "টাস্ক",
+          title: "পরবর্তী কাজের স্পষ্ট ছবি",
+          desc: "রিমাইন্ডার ও করণীয়গুলো সহজ তালিকায় দেখুন, যাতে পরের ধাপটি খুঁজে পেতে কষ্ট না হয়।"
+        },
+        memory: {
+          tab: "মেমোরি",
+          title: "সাথে চলা প্রেক্ষাপট",
+          desc: "প্রয়োজনীয় তথ্য কাছেই থাকে, ফলে AIRA আপনার থামার জায়গা থেকেই আবার শুরু করতে পারে।"
+        }
+      },
+      dlTitle: "Android-এর জন্য AIRA ডাউনলোড করুন",
+      dlLead: "ডাউনলোড লিংক যাচাই সম্পন্ন হলে অফিসিয়াল Release APK এখানে পাওয়া যাবে। এই সাইট যাচাই না করা বিল্ড বিতরণ করে না।",
+      dlBtn: "APK ডাউনলোড করুন",
+      dlPending: "APK লিংকের যাচাই বাকি",
+      meta: {
+        version: "ভার্সন",
+        platform: "প্ল্যাটফর্ম",
+        minAndroid: "সর্বনিম্ন Android",
+        size: "APK সাইজ",
+        releaseDate: "রিলিজের তারিখ",
+        platformValue: "Android",
+        releaseNotes: "রিলিজ নোট"
+      },
+      metaNote: "যাচাই করা প্রোডাক্ট তথ্য দেওয়া না হওয়া পর্যন্ত ভার্সন বিবরণ ও রিলিজ নোট প্লেসহোল্ডার হিসেবে থাকবে।"
+    },
+
+    phone: {
+      ready: "প্রস্তুত",
+      greeting: "শুভ সন্ধ্যা",
+      greetingSub: "আজ কীভাবে সাহায্য করতে পারি?",
+      suggestion1: "সন্ধ্যা সাজাও",
+      suggestion2: "নোটের সারাংশ",
+      suggestion3: "রিমাইন্ডার দাও",
+      chatUser: "রাত ৮টায় বাসায় ফোন করার কথা মনে করিয়ে দিও।",
+      chatAi: "হয়ে গেছে—রাত ৮:০০টার জন্য রিমাইন্ডার সেট করেছি।",
+      input: "AIRA-কে মেসেজ করুন…",
+      listening: "শুনছে…",
+      voiceLine: "“আগামীকালের তালিকায় কী আছে?”",
+      voiceHint: "কথা বলতে অর্বে ট্যাপ করুন",
+      tasksTitle: "আজ",
+      task1: "প্রজেক্টের নোট রিভিউ",
+      task2: "বাসায় ফোন · রাত ৮:০০",
+      task3: "সপ্তাহান্তের পরিকল্পনা লিখুন",
+      taskDone1: "সম্পন্ন",
+      taskDone2: "রিমাইন্ডার সেট",
+      taskOpen: "পরবর্তী",
+      memoryTitle: "মেমোরি",
+      mem1: "সংক্ষিপ্ত উত্তর পছন্দ",
+      mem2: "সপ্তাহান্তের ট্রিপের পরিকল্পনা",
+      mem3: "সন্ধ্যার রিমাইন্ডার বেশি কাজে দেয়",
+      memNote: "পরের চ্যাটের জন্য প্রেক্ষাপট প্রস্তুত"
+    },
+
+    roadmap: {
+      eyebrow: "ফিচার রোডম্যাপ",
+      title: "আজ AIRA যেখানে—আর যেদিকে এটি এগোচ্ছে।",
+      lead: "এখন কী উপলব্ধ, কী উন্নয়নাধীন এবং সামনে কী পরিকল্পনা আছে—সবকিছু স্বচ্ছভাবে দেখুন। ইচ্ছাকৃতভাবেই কোনো নির্দিষ্ট সময়সীমা দেওয়া হয়নি; রোডম্যাপের বিষয়গুলো বদলাতে পারে।",
+      colNow: "এখন উপলব্ধ",
+      colDev: "উন্নয়নাধীন",
+      colSoon: "শীঘ্রই আসছে",
+      devTitle: "নিউরাল এজেন্ট সিস্টেম",
+      devText: "একটি সমন্বিত এজেন্ট লেয়ার, যা অভিন্ন প্রেক্ষাপট ও লক্ষ্যকে ঘিরে AIRA-র সক্ষমতাগুলোকে একত্র করে। বর্তমানে প্রিভিউ পর্যায়ে; রিলিজের সময় ঘোষণা করা হয়নি।",
+      devMeta: "অবস্থা: আর্কিটেকচার প্রিভিউ",
+      soon1Title: "স্ক্রিন ভিশন",
+      soon1Text: "অনুমতিভিত্তিক স্ক্রিন কনটেন্ট বোঝা। এখনো উপলব্ধ নয়।",
+      soon2Title: "ভবিষ্যতের AI সক্ষমতা",
+      soon2Text: "মাল্টিমোডাল বোঝাপড়া, সক্রিয় সহায়তা, গভীর অটোমেশন ও অন-ডিভাইস বুদ্ধিমত্তা নিয়ে অনুসন্ধানমূলক কাজ।",
+      soon2Meta: "অনুসন্ধানমূলক · রিলিজের তারিখ নেই",
+      note: "রোডম্যাপের বিষয়গুলো সম্ভাব্য দিকনির্দেশ মাত্র—কোনো প্রতিশ্রুতি বা নির্দিষ্ট সময়ের অঙ্গীকার নয়।"
+    },
+
+    updates: {
+      eyebrow: "সর্বশেষ আপডেট",
+      title: "AIRA-তে নতুন কী।",
+      lead: "ওয়েবসাইট, অ্যাপ ও আগামী রিলিজের ঘোষণা এখানে পাওয়া যাবে।",
+      u1: {
+        tag: "ওয়েবসাইট · লাইভ",
+        meta: "প্রাথমিক রিলিজ",
+        title: "AIRA AI-র অফিসিয়াল ওয়েবসাইট চালু",
+        text: "AIRA-র সক্ষমতা দেখুন, প্রতিটি ফিচারের বর্তমান অবস্থা জানুন, নিউরাল কোর ঘুরে দেখুন এবং এক দ্বিভাষিক ঠিকানা থেকে টিমের সাথে যোগাযোগ করুন—ইংরেজি ও বাংলায়।"
+      },
+      u2: {
+        tag: "অ্যাপ · রিলিজ নোট অপেক্ষমাণ",
+        meta: "প্লেসহোল্ডার",
+        title: "Android-এর জন্য AIRA—রিলিজের বিবরণ",
+        text: "অ্যাপের ভার্সন তথ্য, যাচাই করা APK ডাউনলোড লিংক ও অফিসিয়াল রিলিজ নোট পাওয়া ও যাচাই হওয়ার পর এখানে প্রকাশ করা হবে।"
+      }
+    },
+
+    developer: {
+      eyebrow: "ডেভেলপার তথ্য",
+      title: "একজন স্বাধীন নির্মাতার নিষ্ঠায় গড়া।",
+      text: "AIRA AI একটি স্বাধীন প্রোডাক্ট। অফিসিয়াল তথ্য দেওয়া না হওয়া পর্যন্ত ডেভেলপারের প্রোফাইল বিবরণ প্লেসহোল্ডার হিসেবে থাকবে।",
+      labels: {
+        name: "ডেভেলপার",
+        role: "ভূমিকা",
+        bio: "ডেভেলপার সম্পর্কে"
+      },
+      cta: "ডেভেলপারের সাথে যোগাযোগ"
+    },
+
+    contact: {
+      eyebrow: "যোগাযোগ ও সোশ্যাল",
+      title: "চলুন AIRA নিয়ে কথা বলি।",
+      lead: "প্রশ্ন, আইডিয়া, বাগ রিপোর্ট বা সহযোগিতার প্রস্তাব—আপনার পছন্দের মাধ্যমে যোগাযোগ করুন। অফিসিয়াল যোগাযোগের তথ্য চূড়ান্ত হচ্ছে, তাই নিচের বাটনগুলো আপাতত প্লেসহোল্ডার হিসেবে চিহ্নিত।",
+      whatsapp: {
+        label: "WhatsApp",
+        desc: "AIRA নিয়ে কথা বলুন, সমস্যা জানান বা প্রশ্ন করুন।",
+        action: "WhatsApp-এ মেসেজ করুন",
+        message: "হ্যালো AIRA AI টিম! আমি AIRA AI সম্পর্কে আরও জানতে চাই।"
+      },
+      telegram: {
+        label: "টেলিগ্রাম",
+        desc: "আপডেট ফলো করুন বা সরাসরি যোগাযোগ করুন।",
+        action: "টেলিগ্রাম খুলুন"
+      },
+      email: {
+        label: "ইমেইল",
+        desc: "বিস্তারিত ফিডব্যাক, ব্যবসায়িক বা প্রেস সংক্রান্ত যোগাযোগের জন্য।",
+        action: "ইমেইল পাঠান"
+      },
+      socialTitle: "AIRA-কে ফলো করুন",
+      socialNote: "অফিসিয়াল লিংক যোগ না হওয়া পর্যন্ত সোশ্যাল প্রোফাইলগুলো প্লেসহোল্ডার।",
+      social: {
+        x: "X (টুইটার)",
+        instagram: "ইনস্টাগ্রাম",
+        youtube: "ইউটিউব",
+        linkedin: "লিংকডইন",
+        github: "গিটহাব"
+      },
+      feedback: {
+        title: "ফিডব্যাক দিন",
+        lead: "আপনার মতামত, কী নেই বা কী আরও ভালো হতে পারে তা জানান। এই ফর্মটি আপনার নিজের মেইল অ্যাপে একটি ইমেইল তৈরি করে—এই ওয়েবসাইটে কিছুই সংরক্ষণ করা হয় না।",
+        name: "আপনার নাম",
+        namePh: "যেমন: আয়েশা রহমান",
+        email: "ইমেইল ঠিকানা",
+        emailPh: "you@example.com",
+        topic: "বিষয়",
+        topicPh: "একটি বিষয় বেছে নিন",
+        topicGeneral: "সাধারণ প্রশ্ন",
+        topicFeature: "ফিচারের প্রস্তাব",
+        topicBug: "বাগ রিপোর্ট",
+        topicFeedback: "ওয়েবসাইট ফিডব্যাক",
+        message: "বার্তা",
+        messagePh: "আপনার মতামত লিখুন…",
+        submit: "ফিডব্যাক ইমেইল তৈরি করুন",
+        note: "এগিয়ে গেলে আপনার মেইল অ্যাপে বার্তাটি পাঠানোর জন্য প্রস্তুত হয়ে খুলবে। পাঠাবেন কি না তা আপনার সিদ্ধান্ত।",
+        errName: "অনুগ্রহ করে আপনার নাম লিখুন।",
+        errEmail: "অনুগ্রহ করে সঠিক ইমেইল ঠিকানা লিখুন।",
+        errTopic: "অনুগ্রহ করে একটি বিষয় নির্বাচন করুন।",
+        errMessage: "অনুগ্রহ করে অন্তত ১০টি অক্ষর লিখুন।",
+        errMessageLong: "অনুগ্রহ করে বার্তা ১,০০০ অক্ষরের মধ্যে রাখুন।",
+        opening: "আপনার মেইল অ্যাপ খোলা হচ্ছে…",
+        mailSubject: "AIRA AI ফিডব্যাক — {topic}",
+        mailName: "নাম",
+        mailEmail: "ইমেইল",
+        mailTopic: "বিষয়",
+        mailMessage: "বার্তা"
+      }
+    },
+
+    faq: {
+      eyebrow: "সচরচর জিজ্ঞাসা",
+      title: "প্রশ্নগুলো, সহজ ভাষায় উত্তর।",
+      lead: "ডাউনলোড বা যোগাযোগের আগে AIRA AI সম্পর্কে যা জানা দরকার।",
+      ctaTitle: "আরও কিছু জানতে চান?",
+      ctaText: "যোগাযোগের মাধ্যমগুলোতে পৌঁছান বা সরাসরি ফিডব্যাক পাঠান।",
+      ctaBtn: "যোগাযোগ করুন",
+      items: [
+        {
+          q: "AIRA AI কী?",
+          a: "AIRA AI হলো Android-এর জন্য তৈরি একটি পারসোনাল AI অ্যাসিস্ট্যান্ট। চ্যাট, ভয়েস, মেমোরি, স্মার্ট টাস্ক, AI টুল, অ্যাপ লঞ্চিং ও WhatsApp সহায়তাকে এটি এক সঙ্গী-সুলভ অ্যাপে একত্র করে। সব সক্ষমতা এখনো উপলব্ধ নয়; এই সাইটে প্রতিটি ফিচারের বর্তমান অবস্থা স্পষ্টভাবে উল্লেখ করা আছে।"
+        },
+        {
+          q: "AIRA AI কী কী করতে পারে?",
+          a: "এই সাইটে উল্লিখিত ফিচার অনুযায়ী, AIRA কথোপকথন চালাতে, ভয়েস ইনপুট নিতে, প্রয়োজনীয় প্রেক্ষাপট মনে রাখতে, কাজ গোছাতে, AI টুল ব্যবহার করতে, অনুরোধে সমর্থিত Android অ্যাপ খুলতে এবং WhatsApp মেসেজ তৈরি করে আপনার রিভিউ ও পাঠানোর জন্য দিতে পারে। নিউরাল এজেন্ট সিস্টেম উন্নয়নাধীন, আর স্ক্রিন ভিশন ও ভবিষ্যতের সক্ষমতাগুলো এখনো উপলব্ধ নয়।"
+        },
+        {
+          q: "AIRA AI কি Android-এ পাওয়া যায়?",
+          a: "হ্যাঁ—AIRA AI Android-এর জন্য তৈরি। এই ওয়েবসাইটটি অফিসিয়াল Release APK রাখার জন্য প্রস্তুত, তবে যাচাই করা ডাউনলোড লিংক এখনো যোগ করা হয়নি। এখানে লিংক প্রকাশ না হওয়া পর্যন্ত এই সাইট থেকে কোনো APK বিতরণ করা হচ্ছে না।"
+        },
+        {
+          q: "AIRA AI কি ফ্রি?",
+          a: "এই ওয়েবসাইটে মূল্য ঘোষণা করা হয়নি, তাই AIRA AI ফ্রি হবে না পেইড—তা নিশ্চিত করে বলা যাচ্ছে না। অফিসিয়াল প্রাইসিং তথ্য পাওয়া গেলে এখানে এবং AIRA-র অফিসিয়াল চ্যানেলে প্রকাশ করা হবে।"
+        },
+        {
+          q: "AIRA AI কীভাবে ডাউনলোড করব?",
+          a: "যাচাই করা Release APK লিংক প্রকাশ হলে App সেকশনের “Download APK” বাটন ব্যবহার করুন। শুধু এই ওয়েবসাইটের অফিসিয়াল লিংক থেকে ইনস্টল করুন এবং অজানা সূত্রের পরিবর্তিত বা রিপ্যাকেজড APK এড়িয়ে চলুন।"
+        },
+        {
+          q: "AIRA AI ব্যবহারকারীর প্রাইভেসি কীভাবে সুরক্ষিত রাখে?",
+          a: "যাচাই না করা কোনো প্রাইভেসি দাবি আমরা করি না। এই ওয়েবসাইটে কোনো অ্যানালিটিক্স বা বিজ্ঞাপন ট্র্যাকার নেই এবং শুধু আপনার ভাষা ও মোশন পছন্দ ব্রাউজারে সংরক্ষণ করে। AIRA Android অ্যাপের পারমিশন, ডেটা হ্যান্ডলিং ও প্রাইভেসি চর্চা রিলিজের আগে আলাদাভাবে নথিভুক্ত করতে হবে; বর্তমান বিবরণের জন্য প্রাইভেসি পলিসি দেখুন।"
+        },
+        {
+          q: "ডেভেলপারের সাথে কীভাবে যোগাযোগ করব?",
+          a: "Contact সেকশনের WhatsApp, Telegram বা ইমেইল বাটন ব্যবহার করুন, অথবা ফর্মের মাধ্যমে ফিডব্যাক পাঠান। অফিসিয়াল যোগাযোগের তথ্য চূড়ান্ত হচ্ছে, তাই চ্যানেলগুলো আপাতত প্লেসহোল্ডার হিসেবে দেখানো হচ্ছে।"
+        }
+      ]
+    },
+
+    footer: {
+      tagline: "Android-এর জন্য এক পারসোনাল AI সঙ্গী—ভাবতে, পরিকল্পনা করতে ও কাজ শেষ করতে পাশে থাকার জন্য।",
+      explore: "ঘুরে দেখুন",
+      more: "আরও",
+      connect: "যোগাযোগ",
+      legalTitle: "আইনি তথ্য",
+      rights: "© {year} AIRA AI. সর্বস্বত্ব সংরক্ষিত।",
+      built: "Android-এর জন্য নির্মিত · English & বাংলা",
+      legal: "Android হলো Google LLC-র ট্রেডমার্ক। WhatsApp হলো Meta Platforms, Inc.-র ট্রেডমার্ক। AIRA AI একটি স্বাধীন প্রোডাক্ট।",
+      statusNote: "ফিচারের অবস্থা সততার সাথে উল্লেখ করা হয়েছে। যাচাই করা তথ্য না আসা পর্যন্ত প্লেসহোল্ডারগুলো চিহ্নিত।"
+    },
+
+    dialog: {
+      close: "বন্ধ করুন",
+      contact: "যোগাযোগে যান",
+      copy: "বার্তা কপি করুন",
+      copied: "ক্লিপবোর্ডে কপি হয়েছে",
+      copyFailed: "স্বয়ংক্রিয়ভাবে কপি করা যায়নি। অনুগ্রহ করে লেখাটি নির্বাচন করে কপি করুন।",
+      placeholderTitle: "এই লিংকটি এখনো প্রস্তুত নয়",
+      placeholderGeneric: "এই আইটেমটি এখনো প্লেসহোল্ডার হিসেবে রয়েছে। অফিসিয়াল তথ্য শীঘ্রই এখানে যোগ করা হবে।",
+      wa: "অফিসিয়াল WhatsApp নম্বর এখনো যোগ করা হয়নি। এটি সেট করা হলে এই বাটনটি প্রস্তুত বার্তাসহ wa.me খুলবে।",
+      tg: "অফিসিয়াল টেলিগ্রাম প্রোফাইল বা চ্যানেল এখনো যোগ করা হয়নি। সেট করা হলে এই বাটনটি সঠিক টেলিগ্রাম প্রোফাইল খুলবে।",
+      email: "অফিসিয়াল ইমেইল ঠিকানা এখনো যোগ করা হয়নি। সেট করা হলে এই বাটনটি নতুন বার্তাসহ আপনার মেইল অ্যাপ খুলবে।",
+      social: "এই সোশ্যাল প্রোফাইলটি এখনো যোগ করা হয়নি। অফিসিয়াল AIRA AI লিংক প্রস্তুত হলে এখানে দেখা যাবে।",
+      download: "যাচাই করা Release APK-এর লিংক এখনো যোগ করা হয়নি। রিলিজ বিল্ড যাচাই সম্পন্ন হলে এখানে ডাউনলোড পাওয়া যাবে। এই সাইট থেকে যাচাই না করা কোনো APK বিতরণ করা হয় না।",
+      feedbackTitle: "আপনার ফিডব্যাক প্রস্তুত",
+      feedbackBody: "অফিসিয়াল ইমেইল ঠিকানা এখনো সেট করা হয়নি, তাই আপনার মেইল অ্যাপ স্বয়ংক্রিয়ভাবে খোলা যায়নি। নিচের বার্তাটি কপি করে সংরক্ষণ করুন এবং যোগাযোগের মাধ্যম পাওয়া গেলে পাঠিয়ে দিন।",
+      feedbackCopy: "ফিডব্যাক কপি করুন",
+      feedbackCopied: "ফিডব্যাক ক্লিপবোর্ডে কপি হয়েছে"
+    },
+
+    legal: {
+      effective: "সর্বশেষ হালনাগাদ: {date}",
+      toc: "এই পৃষ্ঠায়",
+      disclaimerTitle: "প্রকাশের আগে",
+      privacyDisclaimer: "এই নীতিমালা বর্তমান ওয়েবসাইটের জন্য সদিচ্ছাপ্রণোদিত একটি স্বচ্ছ বিবরণ, আইনি পরামর্শ নয়। প্রকাশের আগে আইনজীবীর সাহায্যে রিভিউ করিয়ে নিন।",
+      termsDisclaimer: "এই শর্তাবলি বর্তমান ওয়েবসাইটের জন্য একটি সাধারণ টেমপ্লেট, আইনি পরামর্শ নয়। প্রকাশের আগে আইনজীবীর সাহায্যে রিভিউ করিয়ে নিন।"
+    },
+
+    privacy: {
+      metaTitle: "প্রাইভেসি পলিসি — AIRA AI",
+      metaDesc: "AIRA AI ওয়েবসাইট কীভাবে তথ্য সামলায়, আপনার ব্রাউজারে কী সংরক্ষিত থাকে এবং Android অ্যাপের জন্য কী নথিভুক্ত করা বাকি আছে।",
+      title: "প্রাইভেসি পলিসি",
+      intro: "এই নীতিমালা ব্যাখ্যা করে AIRA AI ওয়েবসাইট কীভাবে তথ্য সামলায়। এটি শুধু বর্তমানে যা সত্য তা-ই বর্ণনা করে এবং কী নথিভুক্ত করা বাকি আছে তা স্পষ্টভাবে চিহ্নিত করে।",
+      s1t: "১. পরিধি",
+      s1p: "এই প্রাইভেসি পলিসি AIRA AI-র তথ্যমূলক ওয়েবসাইটের জন্য প্রযোজ্য। এটি AIRA Android অ্যাপের ডেটা চর্চা বর্ণনা করে না; অ্যাপ প্রকাশের আগে সেগুলো আলাদাভাবে নথিভুক্ত ও যাচাই করতে হবে।",
+      s2t: "২. এই ওয়েবসাইট যে তথ্য সামলায়",
+      s2p: "এটি একটি স্ট্যাটিক ওয়েবসাইট। এখানে অ্যাকাউন্টের প্রয়োজন নেই এবং কোনো অ্যানালিটিক্স, বিজ্ঞাপন নেটওয়ার্ক বা ট্র্যাকিং কুকি ব্যবহার করা হয় না।",
+      s2l1: "ভাষা ও মোশন পছন্দ আপনার ব্রাউজারের লোকাল স্টোরেজে সংরক্ষিত থাকে, যাতে সাইটটি আপনার পছন্দ মনে রাখে। এগুলো আমাদের কাছে পাঠানো হয় না।",
+      s2l2: "সাইটটি কোনো তৃতীয় পক্ষের হোস্টিং প্রদানকারীর মাধ্যমে পরিচালিত হলে, তারা নিরাপত্তা ও নির্ভরযোগ্যতার জন্য সাধারণ টেকনিক্যাল লগ (যেমন IP ঠিকানা, ব্রাউজারের ধরন ও অনুরোধের সময়) নিজস্ব নীতি অনুযায়ী প্রক্রিয়া করতে পারে।",
+      s3t: "৩. ফিডব্যাক ফর্ম",
+      s3p: "ফিডব্যাক ফর্ম কোনো AIRA AI সার্ভারে ডেটা পাঠায় না। আপনি সাবমিট করলে আপনার ডিভাইস নিজের মেইল অ্যাপে একটি ইমেইল তৈরি করে; আপনি পাঠানোর সিদ্ধান্ত না নেওয়া পর্যন্ত কিছুই পাঠানো হয় না। অফিসিয়াল ইমেইল ঠিকানা সেট না থাকলে সাইটটি প্রস্তুত বার্তাটি কপি করার সুযোগ দেয়।",
+      s4t: "৪. যোগাযোগের লিংক ও সোশ্যাল প্ল্যাটফর্ম",
+      s4p: "WhatsApp, Telegram, ইমেইল ও সোশ্যাল মিডিয়া বাটন তৃতীয় পক্ষের সেবা খোলে। সেখানে আপনার কার্যক্রমের জন্য সেই সেবার নিজস্ব প্রাইভেসি পলিসি ও শর্ত প্রযোজ্য। অফিসিয়াল AIRA AI চ্যানেলে আপনি যা পাঠাবেন, তা আপনার ব্যবহৃত প্ল্যাটফর্মের নীতি ও ডেভেলপারের সাড়া দেওয়ার প্রক্রিয়া অনুযায়ী সামলানো হবে।",
+      s5t: "৫. AIRA Android অ্যাপের প্রাইভেসি",
+      s5p: "যাচাই করা Release APK লিংক দেওয়া না হওয়া পর্যন্ত এই সাইট থেকে AIRA Android অ্যাপ বিতরণ করা হয় না। রিলিজের আগে পারমিশন, ডেটা সংগ্রহ, সংরক্ষণ, শেয়ারিং, ধরে রাখার সময় ও ব্যবহারকারীর নিয়ন্ত্রণ সম্পর্কে যাচাই করা তথ্য দিয়ে এই অংশটি পূরণ করতে হবে। যাচাই না করা কোনো প্রাইভেসি চর্চার দাবি AIRA AI করে না।",
+      s5ph: "[APP_PRIVACY_DETAILS]",
+      s6t: "৬. আপনার পছন্দ",
+      s6p: "ব্রাউজারে এই সাইটের ডেটা মুছে দিয়ে যেকোনো সময় সংরক্ষিত ভাষা ও মোশন পছন্দ মুছে ফেলতে পারেন। তৃতীয় পক্ষের যোগাযোগ লিংক বা ইমেইলভিত্তিক ফিডব্যাক ফর্ম ব্যবহার না করার স্বাধীনতাও আপনার আছে।",
+      s7t: "৭. এই নীতিমালার পরিবর্তন",
+      s7p: "এই নীতিমালা পরিবর্তিত হলে নতুন কার্যকর তারিখসহ হালনাগাদ সংস্করণ এই পৃষ্ঠায় প্রকাশ করা হবে। গুরুত্বপূর্ণ পরিবর্তন কার্যকর হওয়ার আগে রিভিউ করা উচিত।",
+      s8t: "৮. যোগাযোগ",
+      s8p: "প্রাইভেসি সংক্রান্ত প্রশ্নের জন্য হোমপেজের Contact সেকশনে দেওয়া চ্যানেলগুলো ব্যবহার করুন। অফিসিয়াল যোগাযোগের তথ্য যোগ না হওয়া পর্যন্ত সেগুলো প্লেসহোল্ডার হিসেবে থাকবে।"
+    },
+
+    terms: {
+      metaTitle: "শর্তাবলি — AIRA AI",
+      metaDesc: "AIRA AI-র তথ্যমূলক ওয়েবসাইটে প্রযোজ্য শর্তাবলি—ফিচারের প্রাপ্যতা, প্লেসহোল্ডার, তৃতীয় পক্ষের লিংক ও দায়িত্বশীল ব্যবহার সম্পর্কে।",
+      title: "শর্তাবলি",
+      intro: "AIRA AI ওয়েবসাইটে প্রবেশ বা ব্যবহার করলে আপনি এই শর্তাবলিতে সম্মত হচ্ছেন। সম্মত না হলে অনুগ্রহ করে সাইটটি ব্যবহার করবেন না।",
+      s1t: "১. তথ্যমূলক উদ্দেশ্য",
+      s1p: "এই ওয়েবসাইট Android-এর জন্য একটি পারসোনাল AI অ্যাসিস্ট্যান্ট AIRA AI সম্পর্কে তথ্য দেয়। বিষয়বস্তু সাধারণ তথ্যের জন্য এবং নোটিশ ছাড়াই হালনাগাদ, সংশোধন বা পরিবর্তন করা হতে পারে।",
+      s2t: "২. ফিচারের প্রাপ্যতা ও প্লেসহোল্ডার",
+      s2p: "ফিচারের অবস্থা (উপলব্ধ, উন্নয়নাধীন, শীঘ্রই আসছে) বর্তমান পরিকল্পনা বোঝায়; নির্দিষ্ট তারিখে বা আদৌ কোনো ফিচার প্রকাশ পাবে—তা এর নিশ্চয়তা নয়। ভার্সনের বিবরণ, রিলিজ নোট, ডাউনলোড লিংক, স্ক্রিনশট, যোগাযোগের তথ্য এবং প্লেসহোল্ডার হিসেবে চিহ্নিত অন্য বিষয়গুলো চূড়ান্ত প্রস্তাব বা অঙ্গীকার নয়।",
+      s3t: "৩. মূল্য বা পেমেন্ট নেই",
+      s3p: "এই ওয়েবসাইটে কোনো মূল্য ঘোষণা করা হয়নি এবং সাইটটি পেমেন্ট প্রক্রিয়া করে না বা বিলিং তথ্য সংগ্রহ করে না। ভবিষ্যতে মূল্য নির্ধারিত হলে অফিসিয়াল চ্যানেলে প্রকাশ করা হবে।",
+      s4t: "৪. ডাউনলোড ও তৃতীয় পক্ষের সেবা",
+      s4p: "অফিসিয়াল APK লিংক দেওয়া হলে ডাউনলোডের ক্ষেত্রে অতিরিক্ত শর্ত বা প্ল্যাটফর্মের নিয়ম প্রযোজ্য হতে পারে। WhatsApp, Telegram, ইমেইল, সোশ্যাল নেটওয়ার্ক ও অন্যান্য তৃতীয় পক্ষের সেবা তাদের নিজস্ব শর্ত ও প্রাইভেসি পলিসি দ্বারা পরিচালিত। AIRA AI তৃতীয় পক্ষের সেবার জন্য দায়ী নয়।",
+      s5t: "৫. AI আউটপুট ও দায়িত্বশীল ব্যবহার",
+      s5p: "AI অ্যাসিস্ট্যান্ট ভুল করতে পারে অথবা অসম্পূর্ণ বা ভুল তথ্য দিতে পারে। বিশেষ করে চিকিৎসা, আইনি, আর্থিক বা নিরাপত্তা সংক্রান্ত বিষয়ে AI আউটপুটের ওপর নির্ভর করার আগে গুরুত্বপূর্ণ তথ্য যাচাই করুন। AIRA AI কীভাবে ব্যবহার করবেন এবং কী কনটেন্ট জমা দেবেন—তার দায়িত্ব আপনার।",
+      s6t: "৬. গ্রহণযোগ্য ব্যবহার",
+      s6p: "আপনি এই ওয়েবসাইটটি আইনসম্মত ও সম্মানজনকভাবে ব্যবহার করতে সম্মত হচ্ছেন। বিশেষ করে:",
+      s6l1: "বেআইনি উদ্দেশ্যে বা অন্যের ক্ষতি করে এই ওয়েবসাইট ব্যবহার করবেন না।",
+      s6l2: "সাইট বা এর অবকাঠামোতে ব্যাঘাত ঘটানো, অতিরিক্ত চাপ দেওয়া বা অনুমতিহীন প্রবেশের চেষ্টা করবেন না।",
+      s6l3: "AIRA AI-র সাথে নিজের সম্পর্ক ভুলভাবে উপস্থাপন করবেন না এবং পরিবর্তিত APK অফিসিয়াল রিলিজ হিসেবে পুনর্বিতরণ করবেন না।",
+      s7t: "৭. মেধাস্বত্ব",
+      s7p: "AIRA AI-র নাম, লোগো, ভিজ্যুয়াল ডিজাইন, লেখা ও ওয়েবসাইট কোড AIRA AI প্রকল্পের অংশ এবং প্রযোজ্য আইনে সুরক্ষিত—তৃতীয় পক্ষের ট্রেডমার্ক ও ওপেন-সোর্স উপকরণ ব্যতীত। ফন্ট SIL Open Font License-এর অধীনে ব্যবহৃত হয়েছে। অনুমতি ছাড়া সাইটের কনটেন্ট নিজের নামে কপি বা পুনর্বিতরণ করা যাবে না।",
+      s8t: "৮. দাবিত্যাগ ও দায়ের সীমা",
+      s8p: "প্রযোজ্য আইনের সীমার মধ্যে ওয়েবসাইটটি “যেমন আছে” ও “যেমন উপলব্ধ” ভিত্তিতে প্রদান করা হয়, কোনো ধরনের ওয়ারেন্টি ছাড়াই। ওয়েবসাইট বা তৃতীয় পক্ষের লিংক ব্যবহার থেকে বা ব্যবহারে অক্ষমতা থেকে উদ্ভূত পরোক্ষ বা আনুষঙ্গিক ক্ষতির জন্য AIRA AI ও এর ডেভেলপার দায়ী নন।",
+      s9t: "৯. এই শর্তাবলির পরিবর্তন",
+      s9p: "ওয়েবসাইট ও প্রোডাক্টের অগ্রগতির সাথে আমরা এই শর্তাবলি হালনাগাদ করতে পারি। পরিবর্তন প্রকাশের পর সাইট ব্যবহার চালিয়ে গেলে আপনি সংশোধিত শর্তাবলি মেনে নিচ্ছেন বলে ধরা হবে।",
+      s10t: "১০. যোগাযোগ",
+      s10p: "এই শর্তাবলি সম্পর্কে প্রশ্ন হোমপেজের যোগাযোগ চ্যানেলে পাঠাতে পারেন। অফিসিয়াল যোগাযোগের তথ্য যোগ না হওয়া পর্যন্ত সেগুলো প্লেসহোল্ডার হিসেবে থাকবে।",
+      trademark: "Android হলো Google LLC-র ট্রেডমার্ক। WhatsApp হলো Meta Platforms, Inc.-র ট্রেডমার্ক। AIRA AI একটি স্বাধীন প্রোডাক্ট এবং এই কোম্পানিগুলোর সাথে সম্পর্কিত বা তাদের দ্বারা অনুমোদিত নয়।"
+    },
+
+    notFound: {
+      metaTitle: "পৃষ্ঠা খুঁজে পাওয়া যায়নি — AIRA AI",
+      title: "নেটওয়ার্কে হারিয়ে গেছেন।",
+      text: "আপনি যে পৃষ্ঠাটি খুঁজছেন তা নেই বা সরিয়ে ফেলা হয়েছে। চলুন, AIRA-তে ফিরে যাই।",
+      cta: "হোমপেজে ফিরে যান"
+    }
+  };
+
+  window.AIRA_I18N = { en: en, bn: bn };
+})();

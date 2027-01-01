@@ -1,0 +1,8 @@
+# AIRA AI — robots.txt
+# Replace [YOUR_WEBSITE_URL] with your real https:// origin before publishing.
+
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: [YOUR_WEBSITE_URL]/sitemap.xml
