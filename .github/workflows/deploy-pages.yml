@@ -43,6 +43,10 @@ jobs:
           sed -i "s|\[YOUR_WEBSITE_URL\]|$SITE_URL|g" website-source/aira-ai/robots.txt website-source/aira-ai/sitemap.xml
           sed -i 's|siteUrl: "\[YOUR_WEBSITE_URL\]"|siteUrl: "https://alamin999bd.github.io/AIRA-AI-Website"|' website-source/aira-ai/assets/js/config.js
           sed -i 's|effectiveDate: "\[EFFECTIVE_DATE\]"|effectiveDate: "1 January 2027"|' website-source/aira-ai/assets/js/config.js
+          # Publish the owner-provided contact channels in the generated site.
+          sed -i 's|whatsapp: "\[YOUR_WHATSAPP_NUMBER\]"|whatsapp: "+8801611983452"|' website-source/aira-ai/assets/js/config.js
+          sed -i 's|telegram: "\[YOUR_TELEGRAM_USERNAME\]"|telegram: "@unknownperson999999"|' website-source/aira-ai/assets/js/config.js
+          sed -i 's|email: "\[YOUR_EMAIL_ADDRESS\]"|email: "mdalamin6757189000@gmail.com"|' website-source/aira-ai/assets/js/config.js
           sed -i 's|\[EFFECTIVE_DATE\]|1 January 2027|g' website-source/aira-ai/privacy.html website-source/aira-ai/terms.html website-source/aira-ai/assets/js/i18n.js
 
       - name: Configure GitHub Pages
