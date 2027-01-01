@@ -2,7 +2,7 @@
 
 A premium, static, bilingual (English / বাংলা) marketing website for **AIRA AI**, an Android personal AI assistant. Built with hand-written HTML, CSS and vanilla JavaScript — no frameworks, no build step, no external requests. Every visual (including the 3D neural core and neural brain) is rendered with HTML, CSS, SVG and JavaScript.
 
-> **Status:** deployed on GitHub Pages. The production site URL, sitemap, robots.txt, and WhatsApp / Telegram / email contact channels are configured. Product-specific details that have not yet been verified (APK release information, app privacy practices, original app screenshots, social profile URLs, and developer profile copy) remain clearly marked or pending.
+> **Status:** deployed on GitHub Pages. The production site URL, sitemap, robots.txt, and WhatsApp / Telegram / email contact channels are configured. Product-specific details that still need final verification (public APK delivery, physical-device privacy audit, original app screenshots, social profile URLs, and developer profile copy) remain clearly marked or pending. The current Android source has been reviewed for permissions and data flows.
 
 ---
 
@@ -66,7 +66,7 @@ Open **`assets/js/config.js`** and replace every placeholder. A value still wrap
 **Also update by hand (static crawler files):**
 
 - `robots.txt` and `sitemap.xml` already use the deployed GitHub Pages URL. Update them only if the production domain changes.
-- `privacy.html` section 5 now clearly states that Android-app privacy details are pending verification; replace that notice only after the app's actual permissions and data practices have been checked
+- `privacy.html` section 5 documents the current Android source permissions, local preferences/API-key storage, microphone and Accessibility data flows, and Google Gemini data handling. Re-check against the final APK and device behavior before public distribution.
 
 Placeholder tokens also appear in the HTML as initial fallback text for config-bound cells (e.g. `[APP_VERSION]`) and as page titles/meta tags; those are overwritten automatically at runtime from `config.js`, so `config.js` stays the only file you need to edit for contact, social, app, developer and legal-date values.
 
@@ -75,7 +75,7 @@ Placeholder tokens also appear in the HTML as initial fallback text for config-b
 - App panel: `app.apkUrl`, `app.version`, `app.minAndroid`, `app.apkSize`, `app.releaseDate`, 2 × `app.releaseNotes`
 - Developer card: `developer.name`, `developer.role`, `developer.bio`
 - Contact cards: `contact.whatsapp`, `contact.telegram`, `contact.email`
-- Legal pages: `legal.effectiveDate` is configured. The Android-app privacy notice remains pending until actual app permissions and data practices are verified.
+- Legal pages: `legal.effectiveDate` is configured. The Android privacy section is based on source review; final APK/device audit remains pending. Google Gemini API terms currently specify 18+ and professional/business use, not consumer use; review AIRA's distribution model before sale.
 - SEO files: production URLs are configured in `robots.txt` and `sitemap.xml`.
 - `social.*` handles: optional social profile URLs remain unconfigured; the site identifies these as pending rather than linking to guessed profiles.
 
@@ -161,7 +161,9 @@ Any static host works — no server-side code:
 - [ ] WhatsApp number checked in `wa.me` format; Telegram username checked at `t.me/<username>`; email checked with a test mail
 - [ ] Social URLs open the correct official profiles
 - [ ] Real app screenshots replace illustrative mockups, or the "illustrative preview" label stays
-- [ ] Privacy Policy Android-app section updated with verified permissions and actual data practices before distributing the app
+- [x] Privacy Policy Android-app section updated from current source review
+- [ ] Re-check permissions, storage, network data flows and Accessibility behavior against the final APK on a real device
+- [ ] Confirm AIRA's distribution model complies with current Google Gemini API terms before any consumer sale
 - [ ] `legal.effectiveDate` is set
 - [x] `robots.txt` + `sitemap.xml` use the deployed GitHub Pages URL; re-submit sitemap in Google Search Console when ready
 - [ ] Test on a real phone (Chrome + the in-app WebView), tablet and desktop; check both languages
