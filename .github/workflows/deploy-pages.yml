@@ -28,7 +28,7 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Validate website source
+      - name: Validate website source and configure public metadata
         shell: bash
         run: |
           test -f index.html
@@ -38,14 +38,16 @@ jobs:
           test -f assets/css/styles.css
           test -f assets/js/app.js
           for file in assets/js/*.js; do node --check "$file"; done
-          SITE_URL="https://alamin999bd.github.io/AIRA-AI-Website"
-          sed -i "s|\\[YOUR_WEBSITE_URL\\]|$SITE_URL|g" robots.txt sitemap.xml
-          sed -i 's|siteUrl: "\\[YOUR_WEBSITE_URL\\]"|siteUrl: "https://alamin999bd.github.io/AIRA-AI-Website"|' assets/js/config.js
-          sed -i 's|effectiveDate: "\\[EFFECTIVE_DATE\\]"|effectiveDate: "1 January 2027"|' assets/js/config.js
-          sed -i 's|whatsapp: "\\[YOUR_WHATSAPP_NUMBER\\]"|whatsapp: "+8801611983452"|' assets/js/config.js
-          sed -i 's|telegram: "\\[YOUR_TELEGRAM_USERNAME\\]"|telegram: "@unknownperson999999"|' assets/js/config.js
-          sed -i 's|email: "\\[YOUR_EMAIL_ADDRESS\\]"|email: "mdalamin6757189000@gmail.com"|' assets/js/config.js
-          sed -i 's|\\[EFFECTIVE_DATE\\]|1 January 2027|g' privacy.html terms.html assets/js/i18n.js
+          python3 - <<'PY'
+          from pathlib import Path
+          site = Path("https://alamin999bd.github.io/AIRA-AI-Website")
+          for name in ("robots.txt", "sitemap.xml"):
+              p = Path(name)
+              p.write_text(p.read_text().replace("[YOUR_WEBSITE_URL]", str(site)))
+          for name in ("privacy.html", "terms.html", "assets/js/i18n.js"):
+              p = Path(name)
+              p.write_text(p.read_text().replace("[EFFECTIVE_DATE]", "1 January 2027"))
+          PY
 
       - name: Verify configured website metadata and contact channels
         shell: bash
@@ -55,6 +57,7 @@ jobs:
           grep -Fq 'telegram: "@unknownperson999999"' assets/js/config.js
           grep -Fq 'email: "mdalamin6757189000@gmail.com"' assets/js/config.js
           grep -Fq 'siteUrl: "https://alamin999bd.github.io/AIRA-AI-Website"' assets/js/config.js
+          grep -Fq 'effectiveDate: "1 January 2027"' assets/js/config.js
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
