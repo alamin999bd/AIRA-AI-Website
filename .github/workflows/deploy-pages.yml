@@ -49,6 +49,16 @@ jobs:
           sed -i 's|email: "\[YOUR_EMAIL_ADDRESS\]"|email: "mdalamin6757189000@gmail.com"|' website-source/aira-ai/assets/js/config.js
           sed -i 's|\[EFFECTIVE_DATE\]|1 January 2027|g' website-source/aira-ai/privacy.html website-source/aira-ai/terms.html website-source/aira-ai/assets/js/i18n.js
 
+      - name: Verify configured website metadata and contact channels
+        shell: bash
+        run: |
+          node --check website-source/aira-ai/assets/js/config.js
+          grep -Fq 'whatsapp: "+8801611983452"' website-source/aira-ai/assets/js/config.js
+          grep -Fq 'telegram: "@unknownperson999999"' website-source/aira-ai/assets/js/config.js
+          grep -Fq 'email: "mdalamin6757189000@gmail.com"' website-source/aira-ai/assets/js/config.js
+          grep -Fq 'siteUrl: "https://alamin999bd.github.io/AIRA-AI-Website"' website-source/aira-ai/assets/js/config.js
+          ! grep -Eq '\\[YOUR_(WHATSAPP_NUMBER|TELEGRAM_USERNAME|EMAIL_ADDRESS)\\]' website-source/aira-ai/assets/js/config.js
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
         with:
