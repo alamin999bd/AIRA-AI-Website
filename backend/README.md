@@ -55,7 +55,7 @@ The approval response contains a one-time download URL. Send it privately to the
 ## Before enabling the website download button
 - Deploy and security-test the Worker.
 - Confirm the D1 schema and private R2 object.
-- Add a phone-friendly private admin interface (not yet included).
+- Confirm the published owner dashboard at `/admin/` is reachable and keep the admin token private.
 - Verify the signed APK checksum and release metadata.
 - Test pending, rejected, duplicate, expired, reused and concurrent download attempts.
 - Update the privacy policy and publish a clear support/refund policy.
