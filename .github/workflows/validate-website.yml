@@ -261,6 +261,19 @@ jobs:
           fi
           echo "Public site configuration, SEO URLs, and contact copy checks passed."
 
+      - name: Check manual Cloudflare deployment workflow
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s .github/workflows/deploy-worker.yml
+          grep -Fq 'workflow_dispatch:' .github/workflows/deploy-worker.yml
+          grep -Fq 'cloudflare/wrangler-action@v4' .github/workflows/deploy-worker.yml
+          grep -Fq 'CLOUDFLARE_API_TOKEN' .github/workflows/deploy-worker.yml
+          grep -Fq 'CLOUDFLARE_D1_DATABASE_ID' .github/workflows/deploy-worker.yml
+          grep -Fq 'AIRA_ADMIN_TOKEN' .github/workflows/deploy-worker.yml
+          grep -Fq 'd1 execute aira-orders --remote --file=schema.sql' .github/workflows/deploy-worker.yml
+          echo "Manual Cloudflare deployment workflow checks passed."
+
       - name: Check owner admin dashboard
         shell: bash
         run: |
