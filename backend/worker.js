@@ -67,7 +67,7 @@ async function handle(request, env) {
       return json({ id, status: "pending", price_bdt: PRICE_BDT }, 201, cors);
     }
 
-    const reject = url.pathname.match(/^\\/admin\\/orders\\/([0-9a-f-]+)\\/reject$/i);
+    const reject = url.pathname.match(/^\/admin\/orders\/([0-9a-f-]+)\/reject$/i);
     if (reject && request.method === "POST") {
       const updated = await env.DB.prepare(
         "UPDATE orders SET status = 'rejected', token_hash = NULL, expires_at = NULL WHERE id = ? AND status = 'pending'"
