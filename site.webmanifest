@@ -1,7 +1,7 @@
 {
   "name": "AIRA AI — Your Intelligent AI Companion",
   "short_name": "AIRA AI",
-  "description": "Personal AI assistant for Android. Explore AI chat, voice, memory, smart tasks, AI tools, app launching, WhatsApp assistance, and what's coming next.",
+  "description": "Voice-first personal AI assistant for Android. Speak naturally and explore voice interaction, memory, smart tasks, AI tools, app launching, WhatsApp assistance, and what's coming next.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
