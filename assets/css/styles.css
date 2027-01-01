@@ -3784,3 +3784,19 @@ html[lang="bn"] .hero-title { line-height: 1.3; }
 
 /* Neural visuals are rendered as SVG (vector, paints in every WebView). */
 .neural-svg { overflow: visible; pointer-events: none; }
+
+
+/* Small-device performance: reduce costly decorative repaints. */
+@media (max-width: 768px) {
+  .hero-glow, .neural-aurora, .about-glow, .app-glow, .contact-glow {
+    filter: none !important;
+    opacity: 0.22;
+  }
+  .about-orbit--3, .phone-orbit--c, .dev-avatar-ring, .scroll-mouse i {
+    animation: none !important;
+  }
+  .glass-card, .site-header.is-scrolled, .mobile-menu {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
