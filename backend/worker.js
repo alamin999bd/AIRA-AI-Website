@@ -1,6 +1,7 @@
 const SITE_ORIGIN = "https://alamin999bd.github.io";
 const PRICE_BDT = 1000;
-const APK_KEY = "releases/aira-latest.apk";
+const APK_ASSET_NAME = "AIRA-AI.apk";
+const GITHUB_API = "https://api.github.com";
 
 function json(data, status = 200, headers = {}) {
   return new Response(JSON.stringify(data), {
@@ -42,6 +43,34 @@ async function validAdmin(request, env) {
   return diff === 0;
 }
 
+function githubHeaders(env, accept = "application/vnd.github+json") {
+  return {
+    "Authorization": "Bearer " + env.GITHUB_RELEASES_TOKEN,
+    "Accept": accept,
+    "X-GitHub-Api-Version": "2022-11-28",
+    "User-Agent": "AIRA-Secure-Delivery"
+  };
+}
+
+async function findPrivateApk(env) {
+  if (!env.GITHUB_RELEASES_TOKEN || !env.GITHUB_OWNER || !env.GITHUB_REPO) {
+    throw new Error("Private GitHub release source is not configured.");
+  }
+  const releaseUrl = GITHUB_API + "/repos/" +
+    encodeURIComponent(env.GITHUB_OWNER) + "/" +
+    encodeURIComponent(env.GITHUB_REPO) + "/releases/latest";
+  const releaseResponse = await fetch(releaseUrl, { headers: githubHeaders(env) });
+  if (!releaseResponse.ok) {
+    throw new Error("Private GitHub release lookup failed (" + releaseResponse.status + ").");
+  }
+  const release = await releaseResponse.json();
+  const asset = (release.assets || []).find(item =>
+    item.name === APK_ASSET_NAME && item.state === "uploaded" && item.size > 0
+  );
+  if (!asset) throw new Error("The latest private GitHub release has no uploaded " + APK_ASSET_NAME + " asset.");
+  return asset;
+}
+
 async function handle(request, env) {
   const url = new URL(request.url);
   const origin = request.headers.get("origin") || "";
@@ -53,7 +82,12 @@ async function handle(request, env) {
   }
 
   if (url.pathname === "/health" && request.method === "GET") {
-    return json({ ok: true, service: "AIRA secure delivery", mode: "manual-approval" }, 200, cors);
+    return json({
+      ok: true,
+      service: "AIRA secure delivery",
+      mode: "manual-approval",
+      storage: "private-github-release"
+    }, 200, cors);
   }
 
   if (url.pathname.startsWith("/admin/")) {
@@ -92,6 +126,13 @@ async function handle(request, env) {
       if (!order) return json({ error: "Order not found" }, 404, cors);
       if (order.status !== "pending") return json({ error: "Only pending orders can be approved" }, 409, cors);
 
+      // Do not approve an order unless the private APK release is actually available.
+      try {
+        await findPrivateApk(env);
+      } catch (error) {
+        return json({ error: error.message || "Private APK release is not ready." }, 503, cors);
+      }
+
       const token = randomToken();
       const tokenHash = await sha256(token);
       const expiresAt = new Date(Date.now() + 24 * 60 * 60 * 1000).toISOString();
@@ -123,24 +164,39 @@ async function handle(request, env) {
       });
     }
 
-    const object = await env.RELEASES.get(APK_KEY);
-    if (!object) return new Response("The official APK is not available yet.", { status: 503 });
+    let asset;
+    let apkResponse;
+    try {
+      asset = await findPrivateApk(env);
+      apkResponse = await fetch(
+        GITHUB_API + "/repos/" + encodeURIComponent(env.GITHUB_OWNER) + "/" +
+        encodeURIComponent(env.GITHUB_REPO) + "/releases/assets/" + asset.id,
+        { headers: githubHeaders(env, "application/octet-stream"), redirect: "follow" }
+      );
+      if (!apkResponse.ok || !apkResponse.body) {
+        return new Response("The private APK could not be retrieved. Please contact the owner.", { status: 503 });
+      }
+    } catch {
+      return new Response("The private APK service is temporarily unavailable.", { status: 503 });
+    }
 
     const used = await env.DB.prepare(
       "UPDATE orders SET used_at = ? WHERE id = ? AND status = 'approved' AND used_at IS NULL AND expires_at > ?"
     ).bind(new Date().toISOString(), order.id, new Date().toISOString()).run();
     if (!used.meta || used.meta.changes !== 1) {
+      await apkResponse.body.cancel();
       return new Response("This download link has already been used.", { status: 410 });
     }
 
-    const headers = new Headers();
-    object.writeHttpMetadata(headers);
-    headers.set("content-type", "application/vnd.android.package-archive");
-    headers.set("content-disposition", 'attachment; filename="AIRA-AI.apk"');
-    headers.set("cache-control", "private, no-store, max-age=0");
-    headers.set("x-content-type-options", "nosniff");
-    headers.set("content-length", String(object.size));
-    return new Response(object.body, { headers });
+    return new Response(apkResponse.body, {
+      headers: {
+        "content-type": "application/vnd.android.package-archive",
+        "content-disposition": 'attachment; filename="AIRA-AI.apk"',
+        "cache-control": "private, no-store, max-age=0",
+        "x-content-type-options": "nosniff",
+        "content-length": String(asset.size)
+      }
+    });
   }
 
   return json({ error: "Not found" }, 404, cors);
