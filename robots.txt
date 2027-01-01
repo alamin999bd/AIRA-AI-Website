@@ -1,8 +1,8 @@
 # AIRA AI — robots.txt
-# Replace [YOUR_WEBSITE_URL] with your real https:// origin before publishing.
+# Public sitemap for the deployed AIRA AI website.
 
 User-agent: *
 Allow: /
 Disallow: /404.html
 
-Sitemap: [YOUR_WEBSITE_URL]/sitemap.xml
+Sitemap: https://alamin999bd.github.io/AIRA-AI-Website/sitemap.xml
