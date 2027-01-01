@@ -146,7 +146,7 @@ jobs:
                       raise SystemExit(f"Missing PWA icon file: {path}")
                   with path.open("rb") as image:
                       header = image.read(24)
-                  if len(header) < 24 or header[:8] != b"\\x89PNG\\r\\n\\x1a\\n":
+                  if len(header) < 24 or header[:8] != b"\x89PNG\r\n\x1a\n":
                       raise SystemExit(f"Invalid PNG icon: {path}")
                   width, height = struct.unpack(">II", header[16:24])
                   expected = int(size.split("x")[0])
