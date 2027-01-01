@@ -157,7 +157,7 @@ Any static host works — no server-side code:
 
 - [ ] `assets/js/config.js`: all placeholders replaced (grep for `[` + uppercase or `YOUR_` should only match comments / intentional fallbacks)
 - [ ] `app.apkUrl` points to a verified **Release** APK, and the file opens from an Android device
-- [ ] Before accepting orders, provide an owner-approved Nagad receiving number and secure private order/payment verification backend; never collect payment details on GitHub Pages
+- [ ] Before accepting orders, deploy and security-test the manual-contact order backend; buyers contact the owner first and receive private payment instructions; never collect payment details on GitHub Pages
 - [ ] WhatsApp number checked in `wa.me` format; Telegram username checked at `t.me/<username>`; email checked with a test mail
 - [ ] Social URLs open the correct official profiles
 - [ ] Real app screenshots replace illustrative mockups, or the "illustrative preview" label stays
