@@ -109,7 +109,7 @@
       desc: "Talk directly to AIRA using your voice. Ask a question or request a supported action without typing messages into a chat.",
       b1: "Hands-free questions and follow-ups",
       b2: "A faster way to capture a thought",
-      b3: "Stay hands-free while speaking with AIRA"
+      b3: "Keep interacting hands-free"
     },
 
     f3: {
@@ -257,7 +257,7 @@
 
     agents: {
       chat: {
-        name: "Conversation Agent",
+        name: "Voice Interaction Agent",
         role: "Voice Interaction",
         desc: "Handles spoken questions, drafting requests, brainstorming, and voice follow-ups with context.",
         status: "available"
@@ -271,7 +271,7 @@
       memory: {
         name: "Memory Agent",
         role: "AI Memory",
-        desc: "Keeps useful details available across conversations to reduce repetition and support continuity.",
+        desc: "Keeps useful details available across voice sessions to reduce repetition and support continuity.",
         status: "available"
       },
       tasks: {
@@ -1003,7 +1003,7 @@
         memory: {
           tab: "মেমোরি",
           title: "সাথে চলা প্রেক্ষাপট",
-          desc: "প্রয়োজনীয় তথ্য কাছেই থাকে, ফলে AIRA আপনার থামার জায়গা থেকেই আবার শুরু করতে পারে।"
+          desc: "প্রয়োজনীয় তথ্য ভয়েস সেশনজুড়ে থাকে, ফলে একই কথা বারবার বলতে হয় না।"
         }
       },
       dlTitle: "Android-এর জন্য AIRA ডাউনলোড করুন",
