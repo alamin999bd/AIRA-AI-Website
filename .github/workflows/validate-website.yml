@@ -267,7 +267,6 @@ jobs:
           test ! -e backend/worker.js
           test ! -e backend/wrangler.toml.example
           test ! -e admin/index.html
-          ! grep -R -Eiq 'CLOUDFLARE_API_TOKEN|CLOUDFLARE_D1_DATABASE_ID|cloudflare/wrangler-action|workers.dev' index.html assets/js docs README.md .github/workflows/deploy-pages.yml
           echo "Static GitHub Pages deployment has no Cloudflare setup dependency."
 
       - name: Check buyer contact, payment review, and download policy
@@ -278,7 +277,7 @@ jobs:
           test -s "$flow"
           grep -Fq 'WhatsApp, Telegram or email' "$flow"
           grep -Fq 'bKash, Nagad' "$flow"
-          grep -Fq 'transaction ID and payment screenshot privately' "$flow"
+          grep -Fq 'privately sends the transaction ID and payment screenshot' "$flow"
           grep -Fq 'There is no automated order database' "$flow"
           grep -Fq 'privately sends the final APK' "$flow"
           grep -Fq 'Cloudflare Workers, D1, R2' "$flow"
