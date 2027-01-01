@@ -271,8 +271,14 @@ jobs:
           grep -Fq 'CLOUDFLARE_API_TOKEN' .github/workflows/deploy-worker.yml
           grep -Fq 'CLOUDFLARE_D1_DATABASE_ID' .github/workflows/deploy-worker.yml
           grep -Fq 'AIRA_ADMIN_TOKEN' .github/workflows/deploy-worker.yml
+          grep -Fq 'GITHUB_RELEASES_TOKEN' .github/workflows/deploy-worker.yml
           grep -Fq 'd1 execute aira-orders --remote --file=schema.sql' .github/workflows/deploy-worker.yml
-          echo "Manual Cloudflare deployment workflow checks passed."
+          grep -Fq 'GITHUB_REPO = "AIRA-Private-Releases"' backend/wrangler.toml.example
+          if grep -Eiq 'r2_buckets|RELEASES\.get|R2 bucket' backend/worker.js backend/wrangler.toml.example backend/README.md; then
+            echo "Old R2 storage configuration remains in the GitHub-backed delivery backend."
+            exit 1
+          fi
+          echo "Manual Cloudflare + private GitHub Releases deployment checks passed."
 
       - name: Check owner admin dashboard
         shell: bash
@@ -299,7 +305,10 @@ jobs:
           grep -Fq 'token_hash' backend/worker.js
           grep -Fq 'expires_at' backend/worker.js
           grep -Fq 'used_at IS NULL' backend/worker.js
-          grep -Fq 'This backend is source code only' backend/README.md
+          grep -Fq 'releases/latest' backend/worker.js
+          grep -Fq 'application/octet-stream' backend/worker.js
+          grep -Fq 'GITHUB_RELEASES_TOKEN' backend/worker.js
+          grep -Fq 'This is a Cloudflare Workers + D1 + **private GitHub Releases** backend' backend/README.md
           echo "Staged backend source and one-time token checks passed."
 
       - name: Check buyer contact, payment review, and download policy
