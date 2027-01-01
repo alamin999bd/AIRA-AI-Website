@@ -6,6 +6,7 @@ on:
     paths:
       - "README.md"
       - "docs/**"
+      - "backend/**"
       - "index.html"
       - "privacy.html"
       - "terms.html"
@@ -258,6 +259,22 @@ jobs:
             exit 1
           fi
           echo "Public site configuration, SEO URLs, and contact copy checks passed."
+
+      - name: Check staged secure-delivery backend
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s backend/worker.js
+          test -s backend/schema.sql
+          test -s backend/wrangler.toml.example
+          node --check backend/worker.js
+          grep -Fq 'CREATE TABLE IF NOT EXISTS orders' backend/schema.sql
+          grep -Fq 'ADMIN_TOKEN' backend/worker.js
+          grep -Fq 'token_hash' backend/worker.js
+          grep -Fq 'expires_at' backend/worker.js
+          grep -Fq 'used_at IS NULL' backend/worker.js
+          grep -Fq 'The backend is source code only' backend/README.md
+          echo "Staged backend source and one-time token checks passed."
 
       - name: Check buyer contact, payment review, and download policy
         shell: bash
