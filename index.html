@@ -326,8 +326,8 @@
           <div class="filter-group" role="group" data-i18n-aria="features.filterLabel" aria-label="Filter features by availability">
             <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true"><span data-i18n="features.all">All features</span><span class="filter-count" data-count="10">10</span></button>
             <button class="filter-btn" type="button" data-filter="available" aria-pressed="false"><i class="status-dot status-dot--available" aria-hidden="true"></i><span data-i18n="status.available">Available</span><span class="filter-count" data-count="7">7</span></button>
-            <button class="filter-btn" type="button" data-filter="dev" aria-pressed="false"><i class="status-dot status-dot--dev" aria-hidden="true"></i><span data-i18n="status.dev">In Development</span><span class="filter-count" data-count="1">1</span></button>
-            <button class="filter-btn" type="button" data-filter="soon" aria-pressed="false"><i class="status-dot status-dot--soon" aria-hidden="true"></i><span data-i18n="status.soon">Coming Soon</span><span class="filter-count" data-count="2">2</span></button>
+            <button class="filter-btn" type="button" data-filter="dev" aria-pressed="false"><i class="status-dot status-dot--dev" aria-hidden="true"></i><span data-i18n="status.dev">In Development</span><span class="filter-count" data-count="2">2</span></button>
+            <button class="filter-btn" type="button" data-filter="soon" aria-pressed="false"><i class="status-dot status-dot--soon" aria-hidden="true"></i><span data-i18n="status.soon">Coming Soon</span><span class="filter-count" data-count="1">1</span></button>
           </div>
           <p class="filter-status" id="filter-status" role="status" aria-live="polite" data-i18n="features.showing">Showing 10 of 10 features</p>
         </div>
@@ -365,7 +365,7 @@
             </div>
           </article>
 
-          <!-- 02 · Voice Assistant · Available -->
+          <!-- 02 · Offline Wake Word · Available -->
           <article class="feature-card glass-card span-5" data-status="available" data-feature="voice" data-reveal style="--reveal-delay:80ms">
             <div class="feature-top">
               <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mic"/></svg></span>
@@ -397,11 +397,11 @@
             </div>
           </article>
 
-          <!-- 03 · AI Memory · Available -->
-          <article class="feature-card glass-card span-4" data-status="available" data-feature="memory" data-reveal>
+          <!-- 03 · AI Memory · In Development -->
+          <article class="feature-card glass-card span-4 feature-card--dev" data-status="dev" data-feature="memory" data-reveal>
             <div class="feature-top">
-              <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-memory"/></svg></span>
-              <span class="status status--available"><i aria-hidden="true"></i><span data-i18n="status.available">Available</span></span>
+              <span class="feature-icon feature-icon--dev"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-memory"/></svg></span>
+              <span class="status status--dev"><i aria-hidden="true"></i><span data-i18n="status.dev">In Development</span></span>
               <span class="feature-num" aria-hidden="true">03</span>
             </div>
             <h3 class="feature-title" data-i18n="f3.name">AI Memory</h3>
@@ -413,7 +413,7 @@
                 <div class="memory-item"><span class="memory-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-clock"/></svg></span><span data-i18n="demo.memory.m3">Evening reminders work best</span></div>
               </div>
               <div class="memory-spine"><i></i><i></i><i></i><span class="memory-node"></span></div>
-              <span class="fv-tag fv-tag--ok"><i class="pulse-dot"></i><span data-i18n="demo.memory.tag">Context ready</span></span>
+              <span class="fv-tag fv-tag--dev"><i class="pulse-dot pulse-dot--amber"></i><span data-i18n="demo.memory.tag">In Development</span></span>
             </div>
             <div class="benefits">
               <span class="benefits-label" data-i18n="features.benefits">Why it helps</span>
@@ -425,7 +425,7 @@
             </div>
           </article>
 
-          <!-- 04 · Smart Tasks · Available -->
+          <!-- 04 · Alarms & Timers · Available -->
           <article class="feature-card glass-card span-4" data-status="available" data-feature="tasks" data-reveal style="--reveal-delay:80ms">
             <div class="feature-top">
               <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tasks"/></svg></span>
@@ -451,7 +451,7 @@
             </div>
           </article>
 
-          <!-- 05 · AI Tools · Available -->
+          <!-- 05 · System Controls · Available -->
           <article class="feature-card glass-card span-4" data-status="available" data-feature="tools" data-reveal style="--reveal-delay:160ms">
             <div class="feature-top">
               <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-tools"/></svg></span>
@@ -462,12 +462,12 @@
             <p class="feature-desc" data-i18n="f5.desc">Go beyond a spoken reply. AIRA brings supported tools into your voice-led workflow — from searching and summarizing to translating — so one spoken request can lead to a useful result.</p>
             <div class="feature-visual fv fv-tools" aria-hidden="true">
               <div class="tool-grid">
-                <div class="tool-tile"><span class="tool-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-search"/></svg></span><span data-i18n="demo.tools.search">Search</span></div>
-                <div class="tool-tile"><span class="tool-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-pen"/></svg></span><span data-i18n="demo.tools.write">Write</span></div>
-                <div class="tool-tile"><span class="tool-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-translate"/></svg></span><span data-i18n="demo.tools.translate">Translate</span></div>
-                <div class="tool-tile"><span class="tool-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-summarize"/></svg></span><span data-i18n="demo.tools.summarize">Summarize</span></div>
-                <div class="tool-tile"><span class="tool-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-calculator"/></svg></span><span data-i18n="demo.tools.calculate">Calculate</span></div>
-                <div class="tool-tile"><span class="tool-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-more"/></svg></span><span data-i18n="demo.tools.more">More</span></div>
+                <div class="tool-tile"><span class="tool-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-settings"/></svg></span><span data-i18n="demo.tools.volume">Volume</span></div>
+                <div class="tool-tile"><span class="tool-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-music"/></svg></span><span data-i18n="demo.tools.media">Media</span></div>
+                <div class="tool-tile"><span class="tool-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-bolt"/></svg></span><span data-i18n="demo.tools.flashlight">Flashlight</span></div>
+                <div class="tool-tile"><span class="tool-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-phone"/></svg></span><span data-i18n="demo.tools.call">Call</span></div>
+                <div class="tool-tile"><span class="tool-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-clock"/></svg></span><span data-i18n="demo.tools.alarms">Alarms</span></div>
+                <div class="tool-tile"><span class="tool-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-globe"/></svg></span><span data-i18n="demo.tools.openUrl">Open URL</span></div>
               </div>
             </div>
             <div class="benefits">
@@ -583,11 +583,11 @@
             </div>
           </article>
 
-          <!-- 09 · Screen Vision · Coming Soon -->
-          <article class="feature-card glass-card span-6 feature-card--soon" data-status="soon" data-feature="vision" data-reveal>
+          <!-- 09 · Screen Control · Available -->
+          <article class="feature-card glass-card span-6" data-status="available" data-feature="vision" data-reveal>
             <div class="feature-top">
-              <span class="feature-icon feature-icon--soon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-eye"/></svg></span>
-              <span class="status status--soon"><i aria-hidden="true"></i><span data-i18n="status.soon">Coming Soon</span></span>
+              <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shield"/></svg></span>
+              <span class="status status--available"><i aria-hidden="true"></i><span data-i18n="status.available">Available</span></span>
               <span class="feature-num" aria-hidden="true">09</span>
             </div>
             <h3 class="feature-title" data-i18n="f9.name">Screen Vision</h3>
@@ -600,11 +600,11 @@
                 <div class="vision-card"><span class="vb vb--sm"></span><span class="vb vb--md"></span></div>
                 <div class="vision-row"><span class="vb vb--lg"></span><span class="vb vb--sm"></span></div>
                 <span class="scan-line"></span>
-                <div class="vision-lock"><span class="vision-lock-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-eye-off"/></svg></span><span data-i18n="demo.vision.lock">Not active yet</span></div>
+                <div class="vision-lock"><span class="vision-lock-ic"><svg class="icon" viewBox="0 0 24 24"><use href="#i-shield"/></svg></span><span data-i18n="demo.vision.lock">Accessibility required</span></div>
               </div>
               <div class="vision-side">
                 <span class="vision-orbit"><svg class="icon" viewBox="0 0 24 24"><use href="#i-lock"/></svg></span>
-                <span class="vision-side-label" data-i18n="demo.vision.note">Coming Soon</span>
+                <span class="vision-side-label" data-i18n="demo.vision.note">Permission-based</span>
                 <span class="vision-side-line"></span>
                 <span class="vision-side-line vision-side-line--short"></span>
               </div>
