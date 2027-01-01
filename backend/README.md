@@ -17,7 +17,7 @@ No PIN, OTP, bank login, card data, or payment screenshot is collected by this b
 - No D1 database, R2 bucket, Worker secrets, APK object, or public backend URL has been configured.
 - The website must not advertise automatic payment verification or active protected downloads yet.
 - Consumer distribution must remain paused until the Google Gemini API eligibility question is resolved and the final APK is approved for distribution.
-- A private owner dashboard is not included yet; the admin endpoints below are intended for a trusted owner-operated tool. Do not expose the admin token in website JavaScript or GitHub.
+- A phone-friendly owner dashboard source is included at `/admin/`. It asks for the Worker URL and admin token at runtime; the token is held only in page memory and is not written to browser storage. It is still only a UI until the Worker is deployed. Do not expose the admin token in website JavaScript or GitHub.
 
 ## Cloudflare setup (requires the owner's account)
 1. Create a Cloudflare account and a Worker named `aira-secure-delivery`.
@@ -29,7 +29,7 @@ No PIN, OTP, bank login, card data, or payment screenshot is collected by this b
 7. Deploy the Worker and test `GET /health`. Keep the Worker URL private until all tests pass.
 8. Add rate limiting/WAF rules in Cloudflare before public use.
 
-## Private admin API
+## Owner dashboard\nOpen `https://alamin999bd.github.io/AIRA-AI-Website/admin/` after deploying the Worker. Enter the Worker URL and `ADMIN_TOKEN` privately. The dashboard supports listing orders, creating pending orders after payment verification, approving or rejecting pending orders, and displaying the one-time link after approval. Do not share the dashboard URL as if it were secret; access is controlled by the backend token.\n\n## Private admin API
 All admin requests require `Authorization: Bearer $ADMIN_TOKEN`. Never place this token in frontend code, a public repository, screenshots, or a public link.
 
 Create an order after manually confirming the buyer's payment:
