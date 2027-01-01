@@ -11,7 +11,7 @@
   var en = {
     meta: {
       title: "AIRA AI — Your Intelligent AI Companion | Android Personal AI Assistant",
-      description: "Meet AIRA AI, a voice-first personal AI assistant for Android. Speak naturally with AIRA and explore memory, smart tasks, tools, app launching, and WhatsApp assistance."
+      description: "Meet AIRA AI, a voice-first Android assistant. Explore live voice, on-device wake-word activation, supported phone controls, app launching, and permission-based screen control. Persistent memory is in development."
     },
 
     a11y: {
@@ -60,13 +60,13 @@
       eyebrow: "Personal AI assistant · Built for Android",
       titleA: "Meet AIRA AI —",
       titleB: "Your Intelligent AI Companion.",
-      subtitle: "AIRA AI is a voice-first Android assistant. Speak to AIRA to access supported assistance, memory, everyday tasks, and tools — without a text-chat interface.",
+      subtitle: "AIRA AI is a voice-first Android assistant. Speak to AIRA for supported phone actions, alarms and timers, app launching, and screen control when enabled — without a text-chat interface. Persistent memory is in development.",
       explore: "Explore Features",
       download: "Download AIRA",
       contact: "Contact Us",
       meta1: "Android-first",
       meta2: "Voice-first",
-      meta3: "Memory-aware",
+      meta3: "System Controls",
       stageLabel: "AIRA Neural Core",
       stageHint: "A living network of capability",
       chipVoice: "Voice",
@@ -78,11 +78,11 @@
         chat: "Voice-led Dashboard",
         voice: "Voice Assistant",
         memory: "AI Memory",
-        tasks: "Smart Tasks",
-        tools: "AI Tools",
+        tasks: "Alarms & Timers",
+        tools: "System Controls",
         apps: "App Launching",
         whatsapp: "WhatsApp Assistance",
-        vision: "Screen Vision — Coming Soon"
+        vision: "Screen Control"
       }
     },
 
@@ -428,11 +428,11 @@
       colNow: "Available now",
       colDev: "In development",
       colSoon: "Coming soon",
-      devTitle: "Neural Agent System",
-      devText: "A coordinated agent layer that brings AIRA’s capabilities together around shared context and goals. Currently a preview; release timing is not announced.",
-      devMeta: "Status: Architecture preview",
-      soon1Title: "Screen Vision",
-      soon1Text: "Permission-based understanding of on-screen content. Not available yet.",
+      devTitle: "AI Memory & Neural Agent Architecture",
+      devText: "Persistent cross-session memory and a coordinated agent layer are in development. The current build does not yet provide a verified long-term memory profile; release timing is not announced.",
+      devMeta: "Status: In development",
+      soon1Title: "Image-based Visual Understanding",
+      soon1Text: "Richer image and camera understanding beyond the current screen-element controls. Not available in the current build.",
       soon2Title: "Future AI capabilities",
       soon2Text: "Exploratory work across multimodal understanding, proactive help, deeper automation, and on-device intelligence.",
       soon2Meta: "Exploratory · No release date",
@@ -684,7 +684,7 @@
   var bn = {
     meta: {
       title: "AIRA AI — আপনার বুদ্ধিমান AI সঙ্গী | Android পার্সোনাল AI অ্যাসিস্ট্যান্ট",
-      description: "AIRA AI-র সাথে পরিচিত হোন—Android-এর জন্য তৈরি একটি পার্সোনাল AI অ্যাসিস্ট্যান্ট। ভয়েস ইন্টারঅ্যাকশন, মেমোরি, স্মার্ট টাস্ক, টুলস, অ্যাপ লঞ্চিং, WhatsApp সহায়তা এবং আগামী সম্ভাবনাগুলো দেখুন।"
+      description: "AIRA AI-র সাথে পরিচিত হোন—Android-এর voice-first অ্যাসিস্ট্যান্ট। লাইভ ভয়েস, ডিভাইসে wake-word সক্রিয়করণ, সমর্থিত ফোন কন্ট্রোল, অ্যাপ লঞ্চিং ও অনুমতিভিত্তিক স্ক্রিন কন্ট্রোল দেখুন। স্থায়ী মেমোরি উন্নয়নাধীন।"
     },
 
     a11y: {
@@ -733,13 +733,13 @@
       eyebrow: "পার্সোনাল AI অ্যাসিস্ট্যান্ট · Android-এর জন্য",
       titleA: "AIRA AI-র সঙ্গে পরিচয় —",
       titleB: "আপনার বুদ্ধিমান AI সঙ্গী।",
-      subtitle: "AIRA AI হলো Android-এর জন্য একটি voice-first assistant। এখানে টাইপ করে নয়, সরাসরি কণ্ঠে AIRA-র সঙ্গে কথা বলে সমর্থিত কাজের অনুরোধ করতে পারবেন।",
+      subtitle: "AIRA AI হলো Android-এর voice-first অ্যাসিস্ট্যান্ট। কণ্ঠে সমর্থিত ফোনের কাজ, অ্যালার্ম ও টাইমারের অনুরোধ, অ্যাপ লঞ্চিং এবং অনুমতি চালু থাকলে স্ক্রিন কন্ট্রোল করুন—অ্যাপে টেক্সট চ্যাট নেই। স্থায়ী মেমোরি উন্নয়নাধীন।",
       explore: "ফিচারগুলো দেখুন",
       download: "AIRA ডাউনলোড করুন",
       contact: "যোগাযোগ করুন",
       meta1: "Android-কেন্দ্রিক",
       meta2: "শুধু ভয়েস",
-      meta3: "মেমোরি-সচেতন",
+      meta3: "সিস্টেম কন্ট্রোল",
       stageLabel: "AIRA নিউরাল কোর",
       stageHint: "সক্ষমতার এক জীবন্ত নেটওয়ার্ক",
       chipVoice: "ভয়েস",
@@ -751,18 +751,18 @@
         chat: "ভয়েস ইন্টারঅ্যাকশন",
         voice: "ভয়েস অ্যাসিস্ট্যান্ট",
         memory: "AI মেমোরি",
-        tasks: "স্মার্ট টাস্ক",
-        tools: "AI টুলস",
+        tasks: "অ্যালার্ম ও টাইমার",
+        tools: "সিস্টেম কন্ট্রোল",
         apps: "অ্যাপ লঞ্চিং",
         whatsapp: "WhatsApp সহায়তা",
-        vision: "স্ক্রিন ভিশন — শীঘ্রই আসছে"
+        vision: "স্ক্রিন কন্ট্রোল"
       }
     },
 
     features: {
       eyebrow: "সক্ষমতাসমূহ",
       title: "এক সঙ্গী। দিনকে এগিয়ে নেওয়ার অনেক উপায়।",
-      lead: "ছোট্ট একটি প্রশ্ন থেকে একাধিক ধাপের কাজ—দিনের প্রতিটি মুহূর্তে পাশে থাকার জন্যই AIRA। প্রতিটি ফিচারের বর্তমান অবস্থা এখানে স্পষ্টভাবে জানানো হয়েছে।",
+      lead: "কণ্ঠে করা প্রশ্ন থেকে সমর্থিত ফোনের কাজ—দিনের নানা মুহূর্তে সাহায্য করার জন্য AIRA। উন্নয়নাধীন ফিচারগুলো স্পষ্টভাবে চিহ্নিত করা হয়েছে।",
       filterLabel: "Availability অনুযায়ী ফিচার ফিল্টার করুন",
       all: "সব ফিচার",
       legend: "Availability নোট: In Development বা Coming Soon হিসেবে চিহ্নিত ফিচারগুলো এখনো সম্পূর্ণভাবে উপলব্ধ নয়। অ্যাপের ভার্সন ও অঞ্চলভেদে ফিচারের প্রাপ্যতা ভিন্ন হতে পারে।",
@@ -1101,11 +1101,11 @@
       colNow: "এখন উপলব্ধ",
       colDev: "উন্নয়নাধীন",
       colSoon: "শীঘ্রই আসছে",
-      devTitle: "নিউরাল এজেন্ট সিস্টেম",
-      devText: "একটি সমন্বিত এজেন্ট লেয়ার, যা অভিন্ন প্রেক্ষাপট ও লক্ষ্যকে ঘিরে AIRA-র সক্ষমতাগুলোকে একত্র করে। বর্তমানে প্রিভিউ পর্যায়ে; রিলিজের সময় ঘোষণা করা হয়নি।",
-      devMeta: "অবস্থা: আর্কিটেকচার প্রিভিউ",
-      soon1Title: "স্ক্রিন ভিশন",
-      soon1Text: "অনুমতিভিত্তিক স্ক্রিন কনটেন্ট বোঝা। এখনো উপলব্ধ নয়।",
+      devTitle: "AI মেমোরি ও নিউরাল এজেন্ট আর্কিটেকচার",
+      devText: "সেশনজুড়ে স্থায়ী মেমোরি ও সমন্বিত এজেন্ট লেয়ার উন্নয়নাধীন। বর্তমান বিল্ডে যাচাই করা দীর্ঘমেয়াদি মেমোরি প্রোফাইল নেই; রিলিজের সময় ঘোষণা করা হয়নি।",
+      devMeta: "অবস্থা: উন্নয়নাধীন",
+      soon1Title: "ছবি দেখে বোঝার সক্ষমতা",
+      soon1Text: "বর্তমান স্ক্রিন-উপাদান নিয়ন্ত্রণের বাইরে আরও উন্নত ছবি ও ক্যামেরা বোঝার কাজ। বর্তমান বিল্ডে উপলব্ধ নয়।",
       soon2Title: "ভবিষ্যতের AI সক্ষমতা",
       soon2Text: "মাল্টিমোডাল বোঝাপড়া, সক্রিয় সহায়তা, গভীর অটোমেশন ও অন-ডিভাইস বুদ্ধিমত্তা নিয়ে অনুসন্ধানমূলক কাজ।",
       soon2Meta: "অনুসন্ধানমূলক · রিলিজের তারিখ নেই",
