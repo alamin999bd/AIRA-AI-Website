@@ -1,0 +1,66 @@
+name: AIRA Website Package Check
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "AIRA-AI-Website.zip"
+      - ".github/workflows/validate-website.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Check for the website archive
+        id: archive
+        shell: bash
+        run: |
+          if [ ! -f "AIRA-AI-Website.zip" ]; then
+            echo "present=false" >> "$GITHUB_OUTPUT"
+            {
+              echo "## Waiting for website source archive"
+              echo "Upload `AIRA-AI-Website.zip` to the repository root. The workflow will validate it automatically."
+            } >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          echo "present=true" >> "$GITHUB_OUTPUT"
+
+      - name: Verify archive integrity and required files
+        if: steps.archive.outputs.present == 'true'
+        shell: bash
+        run: |
+          unzip -t AIRA-AI-Website.zip
+          mkdir -p website-source
+          unzip -q AIRA-AI-Website.zip -d website-source
+          test -f website-source/aira-ai/index.html
+          test -f website-source/aira-ai/privacy.html
+          test -f website-source/aira-ai/terms.html
+          test -f website-source/aira-ai/assets/css/styles.css
+          test -f website-source/aira-ai/assets/js/app.js
+          test -f website-source/aira-ai/assets/js/config.js
+          test -f website-source/aira-ai/assets/js/i18n.js
+          test -f website-source/aira-ai/assets/js/neural.js
+          echo "Required website files are present."
+
+      - name: Check JavaScript syntax
+        if: steps.archive.outputs.present == 'true'
+        shell: bash
+        run: |
+          for file in website-source/aira-ai/assets/js/*.js; do
+            node --check "$file"
+          done
+
+      - name: Summarize validation
+        if: steps.archive.outputs.present == 'true'
+        run: |
+          echo "## Website package checks passed" >> "$GITHUB_STEP_SUMMARY"
+          echo "- ZIP integrity: passed" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Required HTML, CSS and JS files: present" >> "$GITHUB_STEP_SUMMARY"
+          echo "- JavaScript syntax: passed" >> "$GITHUB_STEP_SUMMARY"
