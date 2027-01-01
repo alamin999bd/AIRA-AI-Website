@@ -29,7 +29,9 @@ No PIN, OTP, bank login, card data, or payment screenshot is collected by this b
 7. Deploy the Worker and test `GET /health`. Keep the Worker URL private until all tests pass.
 8. Add rate limiting/WAF rules in Cloudflare before public use.
 
-## Owner dashboard\nOpen `https://alamin999bd.github.io/AIRA-AI-Website/admin/` after deploying the Worker. Enter the Worker URL and `ADMIN_TOKEN` privately. The dashboard supports listing orders, creating pending orders after payment verification, approving or rejecting pending orders, and displaying the one-time link after approval. Do not share the dashboard URL as if it were secret; access is controlled by the backend token.\n\n## Private admin API
+## Owner dashboard
+
+Open `https://alamin999bd.github.io/AIRA-AI-Website/admin/` after deploying the Worker. Enter the Worker URL and `ADMIN_TOKEN` privately. The dashboard supports listing orders, creating pending orders after payment verification, approving or rejecting pending orders, and displaying the one-time link after approval. Do not share the dashboard URL as if it were secret; access is controlled by the backend token.\n\n## Private admin API
 All admin requests require `Authorization: Bearer $ADMIN_TOKEN`. Never place this token in frontend code, a public repository, screenshots, or a public link.
 
 Create an order after manually confirming the buyer's payment:
