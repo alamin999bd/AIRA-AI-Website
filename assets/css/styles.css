@@ -3938,3 +3938,63 @@ body {
 @media (prefers-reduced-motion: reduce) {
   body { animation: none; }
 }
+
+
+/* AIRA meteor shower — subtle animated streaks behind page content */
+body { position: relative; isolation: isolate; }
+.aira-meteor-field {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  contain: strict;
+}
+.aira-meteor {
+  position: absolute;
+  top: -18vh;
+  left: var(--meteor-x);
+  width: 2px;
+  height: var(--meteor-length);
+  opacity: 0;
+  border-radius: 999px;
+  transform: rotate(38deg);
+  transform-origin: top center;
+  background: linear-gradient(to bottom, rgba(220,250,255,0), rgba(91,220,255,.9) 55%, rgba(255,255,255,.98));
+  box-shadow: 0 0 7px rgba(63,224,255,.75), 0 0 18px rgba(47,125,255,.4);
+  animation: airaMeteorFall var(--meteor-speed) linear var(--meteor-delay) infinite;
+}
+.aira-meteor::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  transform: translateX(-50%);
+  background: #e8fcff;
+  box-shadow: 0 0 9px 3px rgba(111,232,255,.75);
+}
+@keyframes airaMeteorFall {
+  0% { opacity: 0; transform: translate3d(0,0,0) rotate(38deg); }
+  7% { opacity: var(--meteor-opacity); }
+  68% { opacity: var(--meteor-opacity); }
+  100% { opacity: 0; transform: translate3d(48vw,125vh,0) rotate(38deg); }
+}
+.aira-meteor:nth-child(1) { --meteor-x: 8%; --meteor-length: 110px; --meteor-speed: 9s; --meteor-delay: -2s; --meteor-opacity: .55; }
+.aira-meteor:nth-child(2) { --meteor-x: 24%; --meteor-length: 78px; --meteor-speed: 13s; --meteor-delay: -8s; --meteor-opacity: .42; }
+.aira-meteor:nth-child(3) { --meteor-x: 43%; --meteor-length: 125px; --meteor-speed: 11s; --meteor-delay: -5s; --meteor-opacity: .5; }
+.aira-meteor:nth-child(4) { --meteor-x: 61%; --meteor-length: 88px; --meteor-speed: 15s; --meteor-delay: -11s; --meteor-opacity: .4; }
+.aira-meteor:nth-child(5) { --meteor-x: 78%; --meteor-length: 115px; --meteor-speed: 10s; --meteor-delay: -6s; --meteor-opacity: .52; }
+.aira-meteor:nth-child(6) { --meteor-x: 92%; --meteor-length: 72px; --meteor-speed: 14s; --meteor-delay: -12s; --meteor-opacity: .38; }
+.aira-meteor:nth-child(7) { --meteor-x: 34%; --meteor-length: 65px; --meteor-speed: 17s; --meteor-delay: -15s; --meteor-opacity: .32; }
+.aira-meteor:nth-child(8) { --meteor-x: 70%; --meteor-length: 82px; --meteor-speed: 16s; --meteor-delay: -3s; --meteor-opacity: .34; }
+body > :not(.aira-meteor-field) { position: relative; z-index: 1; }
+@media (max-width: 768px) {
+  .aira-meteor:nth-child(n+5) { display: none; }
+  .aira-meteor { box-shadow: 0 0 5px rgba(63,224,255,.55); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .aira-meteor-field { display: none; }
+}
