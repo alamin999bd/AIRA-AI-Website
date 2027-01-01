@@ -3800,3 +3800,108 @@ html[lang="bn"] .hero-title { line-height: 1.3; }
     backdrop-filter: none;
   }
 }
+
+
+/* ==========================================================================
+   AIRA visual polish — refined premium finish (lightweight CSS only)
+   ========================================================================== */
+:root {
+  --line: rgba(127, 180, 255, 0.18);
+  --line-strong: rgba(127, 205, 255, 0.34);
+}
+
+/* A little more depth and clearer hierarchy without adding heavy effects. */
+.section-head .section-title::after {
+  content: "";
+  display: block;
+  width: 58px;
+  height: 3px;
+  margin-top: 17px;
+  border-radius: 99px;
+  background: linear-gradient(90deg, var(--blue), var(--cyan), transparent);
+  box-shadow: 0 0 16px rgba(63, 224, 255, 0.28);
+}
+.eyebrow {
+  color: #a9dfff;
+}
+.eyebrow-line {
+  box-shadow: 0 0 12px rgba(63, 224, 255, 0.5);
+}
+
+/* Cleaner, more tactile cards. */
+.feature-card,
+.update-card,
+.channel-card,
+.pillar-card,
+.feedback-card,
+.developer-card {
+  border-color: rgba(127, 180, 255, 0.17);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.055), 0 18px 46px -34px rgba(0,0,0,0.9);
+}
+.feature-card:hover,
+.update-card:hover,
+.channel-card:hover,
+.pillar-card:hover {
+  border-color: rgba(91, 220, 255, 0.42);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.08), 0 24px 54px -34px rgba(0,0,0,0.95), 0 0 28px -22px rgba(63,224,255,0.5);
+}
+.channel-card,
+.update-card,
+.pillar-card {
+  transition: border-color 0.28s ease, box-shadow 0.28s ease, transform 0.28s var(--ease);
+}
+.channel-card:hover,
+.update-card:hover,
+.pillar-card:hover {
+  transform: translateY(-3px);
+}
+
+/* Give the main call-to-action a crisp premium edge. */
+.btn-primary {
+  border-color: rgba(190, 246, 255, 0.32);
+  text-shadow: 0 1px 0 rgba(255,255,255,0.18);
+}
+.btn-glass:hover,
+.btn-ghost:hover {
+  box-shadow: 0 10px 28px -18px rgba(63,224,255,0.55);
+}
+
+/* Navigation states are easier to notice while remaining understated. */
+.nav-link.is-current {
+  background: rgba(63, 170, 255, 0.09);
+}
+.nav-link.is-current::after {
+  box-shadow: 0 0 10px rgba(63, 224, 255, 0.55);
+}
+
+/* Form controls feel consistent with the glass interface. */
+.feedback-form input:focus,
+.feedback-form select:focus,
+.feedback-form textarea:focus {
+  border-color: rgba(63, 224, 255, 0.62);
+  box-shadow: 0 0 0 3px rgba(63, 224, 255, 0.09), 0 8px 24px -18px rgba(63, 224, 255, 0.6);
+}
+
+/* Subtle section separators add rhythm to the long landing page. */
+.section + .section {
+  border-top: 1px solid rgba(127, 180, 255, 0.055);
+}
+
+@media (max-width: 768px) {
+  .section-head .section-title::after {
+    width: 44px;
+    margin-top: 12px;
+  }
+  .channel-card:hover,
+  .update-card:hover,
+  .pillar-card:hover {
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .channel-card,
+  .update-card,
+  .pillar-card {
+    transition: none;
+  }
+}
