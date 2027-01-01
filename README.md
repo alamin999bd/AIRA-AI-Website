@@ -130,14 +130,14 @@ The original decorative `<canvas>` elements (`#hero-stars`, `#hero-neural`, `#br
 All pages reference styles and scripts with a version query, currently:
 
 ```
-assets/css/styles.css?v=20270103
-assets/js/config.js?v=20270103
-assets/js/i18n.js?v=20270103
-assets/js/neural.js?v=20270103
-assets/js/app.js?v=20270103
+assets/css/styles.css?v=20270108
+assets/js/config.js?v=20270108
+assets/js/i18n.js?v=20270108
+assets/js/neural.js?v=20270108
+assets/js/app.js?v=20270108
 ```
 
-Whenever you change CSS or JS, bump `20270103` to a new value in **all four HTML files** (`index.html`, `privacy.html`, `terms.html`, `404.html`) so returning visitors get the update immediately. `config.js` holds your personal data — editing its values does not require a version bump, but if you edit it through a CDN with long caching, bump it too.
+Whenever you change CSS or JS, bump `20270108` to a new value in **all four HTML files** (`index.html`, `privacy.html`, `terms.html`, `404.html`) so returning visitors get the update immediately. `config.js` holds your personal data — editing its values does not require a version bump, but if you edit it through a CDN with long caching, bump it too.
 
 ---
 
