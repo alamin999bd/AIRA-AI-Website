@@ -24,7 +24,7 @@ Opening `index.html` directly from disk also works, but a local server is recomm
 
 | Page / file | Purpose |
 | --- | --- |
-| `index.html` | Home page: hero with animated neural core, 10 feature cards with status filters, interactive 3D neural brain (8 agent nodes), About, app showcase (illustrative phone mockups + preview tabs + download panel + release notes), bilingual pricing section (৳1,000 offer / ৳1,450 reference price with manual-contact and Gemini API eligibility notice), roadmap, latest updates, developer info, contact channels, feedback form, 7-question FAQ, footer |
+| `index.html` | Home page: hero with animated neural core, 10 feature cards with status filters, interactive 3D neural brain (8 agent nodes), About, app showcase (illustrative phone mockups + preview tabs + download panel + release notes), bilingual pricing section (৳1,000 offer / ৳1,450 reference price with manual private-delivery and Gemini API eligibility notice), roadmap, latest updates, developer info, contact channels, feedback form, 7-question FAQ, footer |
 | `privacy.html` | Privacy Policy with sticky table of contents and disclaimer |
 | `terms.html` | Terms & Conditions with sticky table of contents and disclaimer |
 | `404.html` | Branded "lost in the network" page with helpful links |
@@ -94,7 +94,7 @@ Nothing unfinished is presented as working. Each of the 10 feature cards carries
 | **Coming Soon** | 1 | Future AI Capabilities |
 
 - **Screen Control** is available only after the user enables Android Accessibility. It reads screen element labels and performs supported interactions; sensitive fields are masked and known financial/credential apps are blocked. It is not image-based visual understanding.
-- Pricing is displayed transparently as a ৳1,000 launch offer against a ৳1,450 reference price. The site does not process payments or promise automatic APK delivery; buyers must confirm availability and verified payment instructions directly with the developer. No fake statistics, testimonials, or invented privacy guarantees.
+- Pricing is displayed transparently as a ৳1,000 launch offer against a ৳1,450 reference price. The site does not process payments or promise automatic APK delivery; buyers must contact the developer, pay using privately confirmed instructions, and receive the APK directly after the payment is verified. No fake statistics, testimonials, or invented privacy guarantees.
 - The roadmap states that items are indicative, not commitments, and deliberately omits dates.
 
 ---
@@ -157,7 +157,7 @@ Any static host works — no server-side code:
 
 - [ ] `assets/js/config.js`: all placeholders replaced (grep for `[` + uppercase or `YOUR_` should only match comments / intentional fallbacks)
 - [ ] `app.apkUrl` points to a verified **Release** APK, and the file opens from an Android device
-- [ ] Before accepting orders, deploy and security-test the manual-contact order backend; buyers contact the owner first and receive private payment instructions; never collect payment details on GitHub Pages
+- [ ] Before accepting orders, verify the signed APK and distribution eligibility; manually verify each payment and privately send the APK
 - [ ] WhatsApp number checked in `wa.me` format; Telegram username checked at `t.me/<username>`; email checked with a test mail
 - [ ] Social URLs open the correct official profiles
 - [ ] Real app screenshots replace illustrative mockups, or the "illustrative preview" label stays
