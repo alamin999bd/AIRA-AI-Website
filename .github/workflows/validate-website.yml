@@ -52,11 +52,21 @@ jobs:
           grep -Fq '@unknownperson999999' assets/js/config.js
           grep -Fq 'mdalamin6757189000@gmail.com' assets/js/config.js
           grep -Fq '1 January 2027' assets/js/config.js
-          if grep -Fq '[YOUR_WEBSITE_URL]' index.html privacy.html terms.html 404.html; then
+          if grep -Fq '[YOUR_WEBSITE_URL]' index.html privacy.html terms.html 404.html robots.txt sitemap.xml; then
             echo "Unreplaced public website URL placeholder found."
             exit 1
           fi
-          echo "Public site configuration checks passed."
+          grep -Fq 'Sitemap: https://alamin999bd.github.io/AIRA-AI-Website/sitemap.xml' robots.txt
+          grep -Fq 'https://alamin999bd.github.io/AIRA-AI-Website/' sitemap.xml
+          if grep -Fq '[APP_PRIVACY_DETAILS]' privacy.html assets/js/i18n.js; then
+            echo "Unreplaced app privacy placeholder found."
+            exit 1
+          fi
+          if grep -Eiq 'official contact details are being finalized|official contact details are placeholders|যোগাযোগের তথ্য চূড়ান্ত হচ্ছে|যোগাযোগের তথ্য যোগ না হওয়া পর্যন্ত' index.html assets/js/i18n.js; then
+            echo "Stale contact placeholder copy found."
+            exit 1
+          fi
+          echo "Public site configuration, SEO URLs, and contact copy checks passed."
 
       - name: Summarize validation
         run: |
