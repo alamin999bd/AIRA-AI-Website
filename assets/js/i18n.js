@@ -340,14 +340,14 @@
       tabsLabel: "Choose an interface preview",
       tabs: {
         chat: {
-          tab: "Chat",
+          tab: "Dashboard",
           title: "Your AIRA home dashboard",
           desc: "A quick view of AIRA’s voice assistant, shortcuts, and supported features — designed to help you get started by speaking."
         },
         voice: {
           tab: "Voice",
-          title: "Talk when typing can wait",
-          desc: "A focused voice space for quick questions, reminders, and hands-free follow-ups."
+          title: "Speak naturally with AIRA",
+          desc: "A focused voice space for questions, reminders, and hands-free follow-ups."
         },
         tasks: {
           tab: "Tasks",
@@ -383,8 +383,8 @@
       suggestion1: "Plan my evening",
       suggestion2: "Summarize a note",
       suggestion3: "Set a reminder",
-      chatUser: "Remind me to call home at 8 PM.",
-      chatAi: "Done — I’ve set a reminder for 8:00 PM.",
+      chatUser: "Voice assistant ready",
+      chatAi: "Tap the microphone and speak to AIRA.",
       input: "Tap to speak to AIRA",
       listening: "Listening…",
       voiceLine: "“What’s on my list for tomorrow?”",
@@ -980,7 +980,7 @@
     app: {
       eyebrow: "AIRA-র ভেতরে",
       title: "সক্ষম সহায়কের জন্য এক শান্ত ইন্টারফেস।",
-      lead: "AIRA-র প্রধান অভিজ্ঞতাগুলোর চিত্রণমূলক প্রিভিউ দেখুন। অফিসিয়াল অ্যাপ স্ক্রিনশট যোগ না হওয়া পর্যন্ত এগুলো প্লেসহোল্ডার হিসেবে স্পষ্টভাবে চিহ্নিত ইন্টারফেস মকআপ।",
+      lead: "AIRA-র ভয়েস-ভিত্তিক অভিজ্ঞতা, ব্যক্তিগত মেমোরি, স্মার্ট টাস্ক এবং সহায়ক টুলগুলো সম্পর্কে জানুন।",
       previewNote: "চিত্রণমূলক প্রিভিউ—প্রকৃত অ্যাপ স্ক্রিনশট নয়।",
       previewOf: "{total}-টির মধ্যে প্রিভিউ {n}",
       tabsLabel: "একটি ইন্টারফেস প্রিভিউ বেছে নিন",
@@ -992,8 +992,8 @@
         },
         voice: {
           tab: "ভয়েস",
-          title: "টাইপিংয়ের অপেক্ষা না রেখে কথা বলুন",
-          desc: "দ্রুত প্রশ্ন, রিমাইন্ডার ও হাত ছাড়া ফলো-আপের জন্য গোছানো ভয়েস অভিজ্ঞতা।"
+          title: "স্বাভাবিকভাবে AIRA-র সঙ্গে কথা বলুন",
+          desc: "প্রশ্ন, রিমাইন্ডার ও হাত ছাড়া ফলো-আপের জন্য গোছানো ভয়েস অভিজ্ঞতা।"
         },
         tasks: {
           tab: "টাস্ক",
@@ -1029,9 +1029,9 @@
       suggestion1: "সন্ধ্যা সাজাও",
       suggestion2: "নোটের সারাংশ",
       suggestion3: "রিমাইন্ডার দাও",
-      chatUser: "রাত ৮টায় বাসায় ফোন করার কথা মনে করিয়ে দিও।",
-      chatAi: "হয়ে গেছে—রাত ৮:০০টার জন্য রিমাইন্ডার সেট করেছি।",
-      input: "AIRA-কে মেসেজ করুন…",
+      chatUser: "ভয়েস অ্যাসিস্ট্যান্ট প্রস্তুত",
+      chatAi: "মাইক্রোফোনে ট্যাপ করে AIRA-র সঙ্গে কথা বলুন।",
+      input: "AIRA-র সঙ্গে কথা বলতে ট্যাপ করুন",
       listening: "শুনছে…",
       voiceLine: "“আগামীকালের তালিকায় কী আছে?”",
       voiceHint: "কথা বলতে অর্বে ট্যাপ করুন",
