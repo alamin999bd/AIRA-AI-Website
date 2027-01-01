@@ -130,7 +130,7 @@ The original decorative `<canvas>` elements (`#hero-stars`, `#hero-neural`, `#br
 All pages reference styles and scripts with a version query, currently:
 
 ```
-assets/css/styles.css?v=20270113
+assets/css/styles.css?v=20270114
 assets/js/config.js?v=20270112
 assets/js/i18n.js?v=20270112
 assets/js/neural.js?v=20270112
