@@ -1,46 +1,38 @@
-# AIRA AI — Buyer Contact, Payment Review and Download Flow
+# AIRA AI — Buyer Contact, Manual Payment Review and Delivery
 
 ## Current commercial display
 - Offer price: BDT 1,000
 - Reference price: BDT 1,450
-- Displayed saving: BDT 450
 - Contact before payment: WhatsApp, Telegram or email
-- Payment methods: bKash, Nagad, or another method explicitly confirmed by the owner for that order
-- No public receiving number is published or assumed.
+- Payment methods: bKash, Nagad, or another method explicitly confirmed by the owner.
+- No public receiving number is published.
 
-## Intended buyer journey
-1. Buyer opens the AIRA AI website and reviews the product information, price and current availability notice.
-2. Buyer contacts the owner privately through one of the published channels:
-   - WhatsApp: +8801611983452
-   - Telegram: @unknownperson999999
-   - Email: mdalamin6757189000@gmail.com
-3. The owner replies with availability, final price and the specific verified payment method/details for that buyer. The buyer must not send money to an unverified number or account.
-4. Buyer pays through the confirmed bKash, Nagad or other app.
-5. Buyer sends the transaction ID and payment screenshot privately to the owner through the agreed contact channel. The website must never request a payment PIN or OTP.
-6. The owner checks the transaction in the official receiving account and approves or rejects it. A screenshot or transaction ID alone is not proof of payment.
-7. After approval, and only after the app is cleared for distribution, the buyer receives access to the official website download. The preferred final experience is a unique, time-limited download link issued by a secure backend and then opened from the website.
-8. Pending, rejected, duplicate or unverifiable payments receive no download access.
+## Buyer journey without a backend
+1. Buyer reviews AIRA AI details and price on the website.
+2. Buyer contacts the owner privately through WhatsApp, Telegram or email.
+3. Owner confirms availability, final price and payment instructions privately.
+4. Buyer pays using the agreed method and privately sends the transaction ID and payment screenshot.
+5. Owner checks the actual receiving account. A screenshot or transaction ID alone is not proof.
+6. After payment is confirmed and distribution is cleared, the owner sends the official signed APK directly to the buyer through the agreed private channel.
+7. Unverified, duplicate or rejected payments receive no APK.
 
-## Security and privacy requirements
-- Never ask for, collect, or store a payment PIN, OTP, password or banking login.
-- Never trust a buyer-submitted transaction ID or screenshot without checking the receiving account.
-- Do not expose the APK URL publicly before the order is approved.
-- Do not store buyer details or payment evidence in public GitHub Pages, client-side JavaScript, URL query strings, or public repository files.
-- Use HTTPS, server-side validation, rate limiting, admin authentication, audit logs, retention/deletion rules, and one-time or expiring download tokens.
-- Keep merchant/API credentials server-side only. Use official provider APIs and documentation if automated payment verification is introduced.
-- Update the Privacy Policy before collecting buyer name, contact details, sender number, transaction reference or payment evidence in a backend.
+## Security and privacy
+- The website does not collect payment details, screenshots, PINs, OTPs or banking credentials.
+- Never publish a payment receiving number unless the owner deliberately chooses to do so.
+- Never put the APK download URL or private repository credentials in public website code.
+- Keep the source APK repository private.
+- Do not claim that payment is automatically verified or that a website download unlocks automatically.
+- The owner must verify payment in the receiving account before sending the APK.
 
-## Current implementation status
-- The website provides WhatsApp, Telegram and email contact links.
-- The pricing copy describes the buyer contacting the owner first, paying only through a method confirmed by the owner, and sending transaction details privately for manual review.
-- The website is static GitHub Pages. It cannot securely receive private order submissions, verify payments, store admin approvals, or unlock a protected download by itself.
-- No secure payment-verification/download backend is currently connected. Therefore the site must not claim that payment verification or automatic download unlocking is live.
-- The public APK link remains disabled until the signed Release APK is verified, distribution is cleared, and a secure delivery method is available.
+## Implementation status
+- GitHub Pages remains a static website.
+- Cloudflare Workers, D1, R2, the Worker deployment workflow and the web admin dashboard are not used.
+- There is no automated order database, payment verification or protected download endpoint.
+- Delivery is manual: the owner verifies payment and privately sends the final APK.
+- The website download control must remain unavailable until a genuinely public distribution link is intentionally configured and approved.
 
-## Required before this flow can go live
-1. Confirm that the intended AIRA distribution and AI-provider use comply with the applicable provider terms and laws.
-2. Select and configure a private backend with authenticated owner/admin access.
-3. Decide what buyer information is genuinely necessary and publish a matching privacy notice and retention policy.
-4. Verify the final signed Release APK, version, file size and checksum.
-5. Implement and test payment review, duplicate detection, approval/rejection, and expiring download access end-to-end.
-6. Test the complete purchase journey on a phone before enabling sales.
+## Important release checks
+1. Resolve Google Gemini API eligibility and distribution terms before consumer sales.
+2. Verify the final signed Release APK, version, size and checksum.
+3. Test installation and core features on a real Android phone.
+4. Publish accurate privacy, terms, support and refund information before taking orders.
