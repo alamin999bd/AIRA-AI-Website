@@ -31,6 +31,7 @@
       neural: "Neural Core",
       about: "About",
       app: "App",
+      pricing: "Pricing",
       roadmap: "Roadmap",
       faq: "FAQ",
       contact: "Contact",
@@ -403,6 +404,40 @@
       memNote: "Context ready for your next voice session"
     },
 
+    pricing: {
+      eyebrow: "Simple launch offer",
+      title: "A clear price. A direct conversation.",
+      lead: "Review the current AIRA AI offer and contact the developer before making any payment.",
+      offer: "Launch offer",
+      save: "Save ৳450",
+      oneTime: "One-time offer price",
+      contact: "Ask about purchasing",
+      step1Title: "Contact first",
+      step1Text: "Message the developer on WhatsApp to confirm availability and the current purchase process.",
+      step2Title: "Verify payment details",
+      step2Text: "If a Nagad payment is requested, use only the receiving number confirmed directly by the developer.",
+      step3Title: "Wait for confirmation",
+      step3Text: "The payment must be checked manually before any app delivery is arranged.",
+      safety: "Important: this website does not accept payments or automatically deliver APK files. Never share your Nagad PIN or OTP. Do not send money until the official payment details have been confirmed."
+    },
+
+    pricing: {
+      eyebrow: "বিশেষ লঞ্চ অফার",
+      title: "দাম স্পষ্ট। যোগাযোগ সরাসরি।",
+      lead: "বর্তমান AIRA AI অফারটি দেখে পেমেন্টের আগে ডেভেলপারের সঙ্গে যোগাযোগ করুন।",
+      offer: "লঞ্চ অফার",
+      save: "সাশ্রয় ৳৪৫০",
+      oneTime: "এককালীন অফার মূল্য",
+      contact: "কেনার বিষয়ে জানতে যোগাযোগ করুন",
+      step1Title: "আগে যোগাযোগ করুন",
+      step1Text: "অ্যাপের প্রাপ্যতা ও কেনার বর্তমান পদ্ধতি নিশ্চিত করতে WhatsApp-এ মেসেজ দিন।",
+      step2Title: "পেমেন্টের তথ্য যাচাই করুন",
+      step2Text: "Nagad-এ পেমেন্ট চাইলে শুধু ডেভেলপারের কাছ থেকে সরাসরি নিশ্চিত করা নম্বর ব্যবহার করুন।",
+      step3Title: "নিশ্চিতকরণের জন্য অপেক্ষা করুন",
+      step3Text: "অ্যাপ দেওয়ার ব্যবস্থা করার আগে পেমেন্ট হাতে-কলমে যাচাই করা হবে।",
+      safety: "গুরুত্বপূর্ণ: এই ওয়েবসাইটে পেমেন্ট নেওয়া বা স্বয়ংক্রিয়ভাবে APK পাঠানোর ব্যবস্থা নেই। কখনো Nagad PIN বা OTP শেয়ার করবেন না। অফিসিয়াল পেমেন্টের তথ্য নিশ্চিত না হয়ে টাকা পাঠাবেন না।"
+    },
+
     roadmap: {
       eyebrow: "Feature Roadmap",
       title: "Where AIRA is today — and where it’s headed.",
@@ -677,6 +712,7 @@
       neural: "নিউরাল কোর",
       about: "পরিচিতি",
       app: "অ্যাপ",
+      pricing: "মূল্য",
       roadmap: "রোডম্যাপ",
       faq: "প্রশ্নোত্তর",
       contact: "যোগাযোগ",
