@@ -67,6 +67,15 @@ async function handle(request, env) {
       return json({ id, status: "pending", price_bdt: PRICE_BDT }, 201, cors);
     }
 
+    const reject = url.pathname.match(/^\\/admin\\/orders\\/([0-9a-f-]+)\\/reject$/i);
+    if (reject && request.method === "POST") {
+      const updated = await env.DB.prepare(
+        "UPDATE orders SET status = 'rejected', token_hash = NULL, expires_at = NULL WHERE id = ? AND status = 'pending'"
+      ).bind(reject[1]).run();
+      if (!updated.meta || updated.meta.changes !== 1) return json({ error: "Order not found or no longer pending" }, 409, cors);
+      return json({ id: reject[1], status: "rejected" }, 200, cors);
+    }
+
     const approve = url.pathname.match(/^\/admin\/orders\/([0-9a-f-]+)\/approve$/i);
     if (approve && request.method === "POST") {
       const id = approve[1];
