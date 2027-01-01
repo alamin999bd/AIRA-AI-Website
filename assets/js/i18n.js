@@ -11,7 +11,7 @@
   var en = {
     meta: {
       title: "AIRA AI — Your Intelligent AI Companion | Android Personal AI Assistant",
-      description: "Meet AIRA AI, a personal AI assistant built for Android. Explore AI chat, voice, memory, smart tasks, tools, app launching, WhatsApp assistance, and what's coming next."
+      description: "Meet AIRA AI, a voice-first personal AI assistant for Android. Speak naturally with AIRA and explore memory, smart tasks, tools, app launching, and WhatsApp assistance."
     },
 
     a11y: {
@@ -59,12 +59,12 @@
       eyebrow: "Personal AI assistant · Built for Android",
       titleA: "Meet AIRA AI —",
       titleB: "Your Intelligent AI Companion.",
-      subtitle: "AIRA AI brings conversation, voice, memory, and everyday task support into one focused Android experience — so you can think, plan, and get things done with less friction.",
+      subtitle: "AIRA AI is a voice-first Android assistant. Speak to AIRA to access supported assistance, memory, everyday tasks, and tools — without a text-voice interaction interface.",
       explore: "Explore Features",
       download: "Download AIRA",
       contact: "Contact Us",
       meta1: "Android-first",
-      meta2: "Voice + text",
+      meta2: "Voice-first",
       meta3: "Memory-aware",
       stageLabel: "AIRA Neural Core",
       stageHint: "A living network of capability",
@@ -74,7 +74,7 @@
       chipTasks: "Tasks",
       scroll: "Scroll to explore",
       ticker: {
-        chat: "AI Smart Chat",
+        voice interaction: "Voice Interaction",
         voice: "Voice Assistant",
         memory: "AI Memory",
         tasks: "Smart Tasks",
@@ -97,16 +97,16 @@
     },
 
     f1: {
-      name: "AI Smart Chat",
-      desc: "Ask questions, brainstorm ideas, draft text, or think through a problem in a natural conversation. AIRA keeps the exchange focused and easy to follow, from a single question to a longer discussion.",
+      name: "Voice Interaction",
+      desc: "Speak naturally to AIRA to ask questions and request supported actions. AIRA is designed around voice interaction; this app does not provide text voice interaction.",
       b1: "Clear, context-aware replies",
       b2: "Help with writing, learning, and planning",
-      b3: "A conversation that follows your flow"
+      b3: "Hands-free voice interaction"
     },
 
     f2: {
       name: "Voice Assistant",
-      desc: "Talk to AIRA when typing is not convenient. Use your voice to ask a question, set something in motion, or continue a conversation while your hands are busy.",
+      desc: "Talk directly to AIRA using your voice. Ask a question or request a supported action without typing messages into a voice interaction.",
       b1: "Hands-free questions and follow-ups",
       b2: "A faster way to capture a thought",
       b3: "Switch between speaking and typing"
@@ -114,8 +114,8 @@
 
     f3: {
       name: "AI Memory",
-      desc: "Keep useful context available across conversations. AIRA can hold onto details you choose to share, so you spend less time repeating yourself and more time moving forward.",
-      b1: "Less repetition across chats",
+      desc: "Keep useful context available across voice sessions. AIRA can hold onto details you choose to share, so you spend less time repeating yourself and more time moving forward.",
+      b1: "Less repetition across sessions",
       b2: "Personal context that stays useful",
       b3: "Built to support continuity"
     },
@@ -130,7 +130,7 @@
 
     f5: {
       name: "AI Tools",
-      desc: "Go beyond a single reply. AIRA brings useful tools into the conversation — from searching and summarizing to translating and drafting — so one request can lead to a finished result.",
+      desc: "Go beyond a spoken reply. AIRA brings supported tools into your voice-led workflow — from searching and summarizing to translating — so one spoken request can lead to a useful result.",
       b1: "Purpose-built helpers on demand",
       b2: "Fewer app switches mid-task",
       b3: "From question to finished output"
@@ -138,7 +138,7 @@
 
     f6: {
       name: "Neural Agent System",
-      desc: "AIRA’s agent layer is being built to coordinate specialized capabilities — conversation, voice, memory, tasks, tools, apps, and messaging — around a single goal. It is shown here as a transparent architecture preview, not a finished release.",
+      desc: "AIRA’s agent layer is being built to coordinate specialized capabilities — voice, memory, tasks, tools, apps, and messaging — around a single goal. It is shown here as a transparent architecture preview, not a finished release.",
       b1: "Shared context across capabilities",
       b2: "Coordinated, goal-focused workflows",
       b3: "Designed for transparent handoffs",
@@ -178,7 +178,7 @@
     },
 
     demo: {
-      chat: {
+      voice interaction: {
         user: "Plan a relaxed weekend in Dhaka",
         ai: "Here’s a simple two-day plan with food stops, quiet places, and time to rest.",
         input: "Ask AIRA anything…",
@@ -241,7 +241,7 @@
     neural: {
       eyebrow: "Neural Core",
       title: "A living map of your AI companion.",
-      lead: "Eight capability nodes, one connected core. Explore how AIRA’s assistant architecture brings conversation, voice, memory, tasks, tools, apps, messaging, and future vision together. Tap a node to see what it does.",
+      lead: "Eight capability nodes, one connected core. Explore how AIRA’s assistant architecture brings voice, memory, tasks, tools, apps, messaging, and future vision together. Tap a node to see what it does.",
       statusTitle: "Core status",
       statusVoice: "Voice",
       statusMemory: "Memory",
@@ -256,22 +256,22 @@
     },
 
     agents: {
-      chat: {
-        name: "Conversation Agent",
-        role: "AI Smart Chat",
-        desc: "Handles natural-language questions, drafting, brainstorming, and follow-up conversation with context.",
+      voice interaction: {
+        name: "Voice interaction Agent",
+        role: "Voice Interaction",
+        desc: "Handles natural-language questions, drafting, brainstorming, and follow-up voice interaction with context.",
         status: "available"
       },
       voice: {
         name: "Voice Agent",
         role: "Voice Assistant",
-        desc: "Turns speech into action and replies in a conversational flow, so you can interact without typing.",
+        desc: "Turns speech into action and replies in a voice interactional flow, so you can interact without typing.",
         status: "available"
       },
       memory: {
         name: "Memory Agent",
         role: "AI Memory",
-        desc: "Keeps useful details available across conversations to reduce repetition and support continuity.",
+        desc: "Keeps useful details available across voice interactions to reduce repetition and support continuity.",
         status: "available"
       },
       tasks: {
@@ -310,7 +310,7 @@
       eyebrow: "About AIRA",
       title: "More than answers. A companion built around your day.",
       lead: "AIRA AI is a personal AI assistant designed for Android — a single, calm place to ask, plan, remember, and act. It is built to make everyday technology feel more natural and less fragmented.",
-      p1: "Too many everyday tasks are scattered across apps, notes, reminders, and chat windows. AIRA was created to close that gap: one intelligent companion that understands what you need and helps you move to the next step.",
+      p1: "Too many everyday tasks are scattered across apps, notes, and reminders. AIRA was created to close that gap: one intelligent companion that understands what you need and helps you move to the next step.",
       p2: "The vision is simple: an assistant that is genuinely useful, honest about what it can do, and respectful of the person using it. The future roadmap focuses on deeper understanding, smoother automation, and experiences that make Android feel more personal.",
       statement: "Designed with intent. Labeled with honesty.",
       orbit: {
@@ -321,7 +321,7 @@
       },
       pillars: {
         p1t: "What AIRA is",
-        p1d: "A personal AI assistant for Android that brings conversation, voice, memory, tasks, tools, app launching, and WhatsApp assistance into one connected experience.",
+        p1d: "A voice-first personal AI assistant for Android that brings voice interaction, memory, tasks, tools, app launching, and WhatsApp assistance into one connected experience.",
         p2t: "Why it was created",
         p2d: "To reduce the friction between having an intention and getting it done — and to make helpful AI feel approachable in everyday life, not complicated.",
         p3t: "The vision",
@@ -334,14 +334,14 @@
     app: {
       eyebrow: "Inside AIRA",
       title: "A calm interface for a capable assistant.",
-      lead: "Explore illustrative previews of AIRA’s core experiences. These are interface mockups, clearly labeled as placeholders until official app screenshots are added.",
+      lead: "Explore AIRA’s core experiences. Official app screenshots will be shown here when supplied.",
       previewNote: "Illustrative preview — not an actual app screenshot.",
       previewOf: "Preview {n} of {total}",
       tabsLabel: "Choose an interface preview",
       tabs: {
-        chat: {
-          tab: "Chat",
-          title: "Chat that keeps up",
+        voice interaction: {
+          tab: "Voice",
+          title: "Voice that keeps up",
           desc: "Ask naturally, build on previous messages, and move from a question to a useful answer without losing the thread."
         },
         voice: {
@@ -383,8 +383,8 @@
       suggestion1: "Plan my evening",
       suggestion2: "Summarize a note",
       suggestion3: "Set a reminder",
-      chatUser: "Remind me to call home at 8 PM.",
-      chatAi: "Done — I’ve set a reminder for 8:00 PM.",
+      voice interactionUser: "Remind me to call home at 8 PM.",
+      voice interactionAi: "Done — I’ve set a reminder for 8:00 PM.",
       input: "Message AIRA…",
       listening: "Listening…",
       voiceLine: "“What’s on my list for tomorrow?”",
@@ -400,7 +400,7 @@
       mem1: "Prefers concise answers",
       mem2: "Planning a weekend trip",
       mem3: "Evening reminders work best",
-      memNote: "Context ready for your next chat"
+      memNote: "Context ready for your next voice interaction"
     },
 
     roadmap: {
@@ -457,7 +457,7 @@
       lead: "Questions, ideas, bug reports, or collaboration proposals — choose the channel that works for you. Official contact details are being finalized, so the buttons below are clearly labeled as placeholders for now.",
       whatsapp: {
         label: "WhatsApp",
-        desc: "Chat about AIRA, report an issue, or ask a question.",
+        desc: "Contact the developer about AIRA, report an issue, or ask a question.",
         action: "Message on WhatsApp",
         message: "Hello AIRA AI team! I’d like to know more about AIRA AI."
       },
@@ -521,11 +521,11 @@
       items: [
         {
           q: "What is AIRA AI?",
-          a: "AIRA AI is a personal AI assistant designed for Android. It brings chat, voice, memory, smart tasks, AI tools, app launching, and WhatsApp assistance into one companion-style app. Not every capability is available yet, and each feature on this site is labeled with its current status."
+          a: "AIRA AI is a voice-first personal assistant designed for Android. Users interact with AIRA by speaking; the app does not offer text voice interaction. It also includes memory, smart tasks, AI tools, app launching, and WhatsApp assistance. Each feature is labeled with its current status."
         },
         {
           q: "What can AIRA AI do?",
-          a: "Based on the features listed on this site, AIRA can hold conversations, take voice input, remember useful context, help organize tasks, use AI tools, open supported Android apps on request, and prepare WhatsApp messages for you to review and send. The Neural Agent System is in development, while Screen Vision and future capabilities are not yet available."
+          a: "Based on the features listed on this site, AIRA can respond to voice input, remember useful context, help organize tasks, use AI tools, open supported Android apps on request, and prepare WhatsApp messages for you to review and send. AIRA is voice-first and does not provide text voice interaction. The Neural Agent System is in development, while Screen Vision and future capabilities are not yet available."
         },
         {
           q: "Is AIRA AI available for Android?",
@@ -720,7 +720,7 @@
       chipTasks: "টাস্ক",
       scroll: "আরও দেখতে স্ক্রল করুন",
       ticker: {
-        chat: "AI স্মার্ট চ্যাট",
+        voice interaction: "AI স্মার্ট চ্যাট",
         voice: "ভয়েস অ্যাসিস্ট্যান্ট",
         memory: "AI মেমোরি",
         tasks: "স্মার্ট টাস্ক",
@@ -824,7 +824,7 @@
     },
 
     demo: {
-      chat: {
+      voice interaction: {
         user: "ঢাকায় আরামদায়ক এক সপ্তাহান্তের পরিকল্পনা করো",
         ai: "খাবারের জায়গা, শান্ত পরিবেশ আর বিশ্রামের সময়সহ সহজ দুই দিনের একটি পরিকল্পনা এখানে।",
         input: "AIRA-কে যা কিছু জিজ্ঞাসা করুন…",
@@ -902,7 +902,7 @@
     },
 
     agents: {
-      chat: {
+      voice interaction: {
         name: "কথোপকথন এজেন্ট",
         role: "AI স্মার্ট চ্যাট",
         desc: "প্রেক্ষাপট মাথায় রেখে স্বাভাবিক ভাষার প্রশ্ন, লেখা, ব্রেইনস্টর্মিং ও ফলো-আপ কথোপকথন সামলায়।",
@@ -985,7 +985,7 @@
       previewOf: "{total}-টির মধ্যে প্রিভিউ {n}",
       tabsLabel: "একটি ইন্টারফেস প্রিভিউ বেছে নিন",
       tabs: {
-        chat: {
+        voice interaction: {
           tab: "চ্যাট",
           title: "সাথে সাথে এগোনো চ্যাট",
           desc: "স্বাভাবিকভাবে প্রশ্ন করুন, আগের মেসেজের সূত্রে এগিয়ে যান এবং প্রসঙ্গ না হারিয়ে প্রশ্ন থেকে কাজের উত্তর পান।"
@@ -1029,8 +1029,8 @@
       suggestion1: "সন্ধ্যা সাজাও",
       suggestion2: "নোটের সারাংশ",
       suggestion3: "রিমাইন্ডার দাও",
-      chatUser: "রাত ৮টায় বাসায় ফোন করার কথা মনে করিয়ে দিও।",
-      chatAi: "হয়ে গেছে—রাত ৮:০০টার জন্য রিমাইন্ডার সেট করেছি।",
+      voice interactionUser: "রাত ৮টায় বাসায় ফোন করার কথা মনে করিয়ে দিও।",
+      voice interactionAi: "হয়ে গেছে—রাত ৮:০০টার জন্য রিমাইন্ডার সেট করেছি।",
       input: "AIRA-কে মেসেজ করুন…",
       listening: "শুনছে…",
       voiceLine: "“আগামীকালের তালিকায় কী আছে?”",
